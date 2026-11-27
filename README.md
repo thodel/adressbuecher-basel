@@ -11,7 +11,10 @@ Tooling (ATR, Vokabular-Register, Graph-Bauer) kommt aus
 
 Der Plan mit Befund, Pipeline und Abnahmekriterien steht in [PLAN.md](PLAN.md).
 
-Kontrollseite der Datensätze (Flagging, Analysen, Telefonbuch): https://thodel.github.io/adressbuecher-basel/ · Karte (Gebäude und Strassen): https://thodel.github.io/adressbuecher-basel/karte.html
+Suche über alle Bände (Liste, Karte, Facetten, Zeitstrahl) mit Seite je Eintrag: https://thodel.github.io/adressbuecher-basel/
+(`scripts/89_suche.py` mit dem gemeinsamen `scripts/site_search.py`; `make suche` baut alles nach `_site/`) ·
+Korrekturmodus (Kontrollseite der Datensätze: Flagging, Analysen, Telefonbuch): https://thodel.github.io/adressbuecher-basel/korrektur/ ·
+Karte (Gebäude und Strassen): https://thodel.github.io/adressbuecher-basel/karte.html
 
 Schwesterprojekt Aarau: Kontrollseite https://thodel.github.io/adressbuecher-aarau/ ·
 Karte https://thodel.github.io/adressbuecher-aarau/karte.html ·
@@ -23,7 +26,7 @@ Repo https://github.com/thodel/adressbuecher-aarau
   Läufe werden über den MCP-ATR-Server von agentic_historian gestartet (siehe PLAN.md, Welle 1).
 - `make fullrun-fetch fullrun-lines fullrun-parse geo geojson erstblick karte` holt fertige Läufe, parst alle
   Abschnitte, verortet die Gebäude über das HGB und baut die Kontrollseite `web/index.html`;
-  GitHub Pages baut dieselbe Seite bei jedem Push, der `data/csv/` oder `data/review/` berührt.
+  GitHub Pages baut sie bei jedem Push, der `data/csv/` oder `data/review/` berührt, unter `korrektur/`; die Startseite ist die Suche.
 - Flags von der Kontrollseite: CSV exportieren, `make flags-merge FILE=…`, committen.
 - Abnahme des Parsers: `make abnahme` vergleicht die Parser-Ausgabe der GT-Seiten mit den
   handgeprüften Gold-Tabellen in `data/gt/entries_*.csv`, `buildings_*.csv`, `residents_*.csv`.

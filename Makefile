@@ -53,6 +53,12 @@ geo:  ## Gebäude über das HGB verorten → 05_buildings_geo.csv
 erstblick:  ## Kontrollseite aus den Welle-2-CSV (OUT=...)
 	$(PY) scripts/90_erstblick.py --out $(or $(OUT),web/index.html)
 
+.PHONY: suche
+suche:  ## Startseite mit Suche über alle Bände + Eintragsseiten + Korrekturmodus nach _site/ (wie Pages)
+	$(PY) scripts/90_erstblick.py --out _site/korrektur/index.html
+	$(PY) scripts/92_karte.py --out _site/karte.html
+	$(PY) scripts/89_suche.py --out _site
+
 flags-merge:  ## exportierte Flags einmischen (FILE=...)
 	$(PY) scripts/91_merge_flags.py $(FILE)
 
