@@ -145,22 +145,22 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-157,1841,Fischmarkt,157,157,HGB_1_204_030;HGB_1_204_031;HGB_1_204_033,"Stadthausgasse Theil von 25 neben Fischmarkt | Stadthausgasse Theil v. 25, Mittelhaus | Stadthausgasse Theil von 25, Mittelhaus u. Hinterhaus",old_no_multi,3,2611143.4,1267600.3,47.559021,7.586692,medium,,gb
 1841-B-GB-158,1841,Fischmarkt,158,158,HGB_1_056_013,Fischmarkt 7,old_no,1,2611169.8,1267602.2,47.559037,7.587042,high,,gb
 1841-B-GB-159,1841,Fischmarkt,159,159,HGB_1_056_036,Fischmarkt 8,old_no,1,2611163.6,1267601.6,47.559032,7.586961,high,,gb
-1841-B-GB-160,1841,Fischmarkt,160,160,HGB_1_204_060,Stadthausgasse 22,old_no,1,2611159.4,1267592.4,47.558950,7.586904,high,,gb
-1841-B-GB-161,1841,Fischmarkt,161,161,HGB_1_204_032;HGB_1_204_034,"Stadthausgasse Theil von 25, Hnterhaus | Stadthausgasse Theil von 25 neben 23",old_no_multi,2,2611138.7,1267595.8,47.558981,7.586630,medium,,gb
-1841-B-GB-162,1841,Fischmarkt,162,162,HGB_1_204_059,Stadthausgasse 20,old_no,1,2611159.3,1267587.1,47.558901,7.586903,high,,gb
-1841-B-GB-163,1841,Fischmarkt,163,163,HGB_1_204_029,Stadthausgasse 23,old_no,1,2611146.1,1267588.2,47.558912,7.586728,high,,gb
-1841-B-GB-164,1841,Fischmarkt,164,164,HGB_1_204_028,Stadthausgasse 21,old_no,1,2611146.4,1267583.3,47.558868,7.586732,high,,gb
-1841-B-GB-165,1841,Fischmarkt,165,165,HGB_1_204_058,Stadthausgasse 18,old_no,1,2611158.9,1267582.4,47.558860,7.586898,high,,gb
-1841-B-GB-166,1841,Fischmarkt,166,166,HGB_1_204_055;HGB_1_204_057,"Stadthausgasse 12, 14, 16 | Stadthausgasse 16",old_no_multi,2,2611158.1,1267577.2,47.558813,7.586887,medium,,gb
-1841-B-GB-167,1841,Fischmarkt,167,167,HGB_1_204_026;HGB_1_204_027,"Stadthausgasse 17, 19 | Stadthausgasse 19",old_no_multi,2,2611146.1,1267578.8,47.558828,7.586727,medium,,gb
-1841-B-GB-168,1841,Fischmarkt,168,168,HGB_1_204_025;HGB_1_204_026,"Stadthausgasse 17 | Stadthausgasse 17, 19",old_no_multi,2,2611146.1,1267577.2,47.558813,7.586727,medium,,gb
-1841-B-GB-169,1841,Fischmarkt,169,169,HGB_1_204_024,Stadthausgasse 15,old_no,1,2611146.1,1267572.7,47.558773,7.586727,high,,gb
-1841-B-GB-170,1841,Fischmarkt,170,170,HGB_1_204_055;HGB_1_204_056,"Stadthausgasse 12, 14, 16 | Stadthausgasse 14",old_no_multi,2,2611158.2,1267575.7,47.558799,7.586888,medium,,gb
-1841-B-GB-171,1841,Fischmarkt,171,171,HGB_1_204_054;HGB_1_204_055,"Stadthausgasse 12 | Stadthausgasse 12, 14, 16",old_no_multi,2,2611158.1,1267574.1,47.558785,7.586886,medium,,gb
-1841-B-GB-172a,1841,Fischmarkt,172a,172a,HGB_1_204_050,Stadthausgasse 8,old_no,1,2611165.0,1267560.1,47.558659,7.586978,high,,gb
-1841-B-GB-172b,1841,Fischmarkt,172b,172b,HGB_1_204_046,Stadthausgasse 6,old_no,1,2611169.6,1267560.1,47.558659,7.587040,high,,gb
-1841-B-GB-172c,1841,Fischmarkt,172c,172c,HGB_1_204_042,Stadthausgasse 4,old_no,1,2611174.7,1267560.7,47.558664,7.587107,high,,gb
-1841-B-GB-173,1841,Fischmarkt,173,173,HGB_1_204_020,Stadthausgasse 13,old_no,1,2611146.2,1267562.9,47.558684,7.586728,high,,gb
+1841-B-GB-160,1841,Storchengasse,160,160,HGB_1_204_060,Stadthausgasse 22,old_no,1,2611159.4,1267592.4,47.558950,7.586904,high,,gb
+1841-B-GB-161,1841,Storchengasse,161,161,HGB_1_204_032;HGB_1_204_034,"Stadthausgasse Theil von 25, Hnterhaus | Stadthausgasse Theil von 25 neben 23",old_no_multi,2,2611138.7,1267595.8,47.558981,7.586630,medium,,gb
+1841-B-GB-162,1841,Storchengasse,162,162,HGB_1_204_059,Stadthausgasse 20,old_no,1,2611159.3,1267587.1,47.558901,7.586903,high,,gb
+1841-B-GB-163,1841,Storchengasse,163,163,HGB_1_204_029,Stadthausgasse 23,old_no,1,2611146.1,1267588.2,47.558912,7.586728,high,,gb
+1841-B-GB-164,1841,Storchengasse,164,164,HGB_1_204_028,Stadthausgasse 21,old_no,1,2611146.4,1267583.3,47.558868,7.586732,high,,gb
+1841-B-GB-165,1841,Storchengasse,165,165,HGB_1_204_058,Stadthausgasse 18,old_no,1,2611158.9,1267582.4,47.558860,7.586898,high,,gb
+1841-B-GB-166,1841,Storchengasse,166,166,HGB_1_204_055;HGB_1_204_057,"Stadthausgasse 12, 14, 16 | Stadthausgasse 16",old_no_multi,2,2611158.1,1267577.2,47.558813,7.586887,medium,,gb
+1841-B-GB-167,1841,Storchengasse,167,167,HGB_1_204_026;HGB_1_204_027,"Stadthausgasse 17, 19 | Stadthausgasse 19",old_no_multi,2,2611146.1,1267578.8,47.558828,7.586727,medium,,gb
+1841-B-GB-168,1841,Storchengasse,168,168,HGB_1_204_025;HGB_1_204_026,"Stadthausgasse 17 | Stadthausgasse 17, 19",old_no_multi,2,2611146.1,1267577.2,47.558813,7.586727,medium,,gb
+1841-B-GB-169,1841,Storchengasse,169,169,HGB_1_204_024,Stadthausgasse 15,old_no,1,2611146.1,1267572.7,47.558773,7.586727,high,,gb
+1841-B-GB-170,1841,Storchengasse,170,170,HGB_1_204_055;HGB_1_204_056,"Stadthausgasse 12, 14, 16 | Stadthausgasse 14",old_no_multi,2,2611158.2,1267575.7,47.558799,7.586888,medium,,gb
+1841-B-GB-171,1841,Storchengasse,171,171,HGB_1_204_054;HGB_1_204_055,"Stadthausgasse 12 | Stadthausgasse 12, 14, 16",old_no_multi,2,2611158.1,1267574.1,47.558785,7.586886,medium,,gb
+1841-B-GB-172a,1841,Storchengasse,172a,172a,HGB_1_204_050,Stadthausgasse 8,old_no,1,2611165.0,1267560.1,47.558659,7.586978,high,,gb
+1841-B-GB-172b,1841,Storchengasse,172b,172b,HGB_1_204_046,Stadthausgasse 6,old_no,1,2611169.6,1267560.1,47.558659,7.587040,high,,gb
+1841-B-GB-172c,1841,Storchengasse,172c,172c,HGB_1_204_042,Stadthausgasse 4,old_no,1,2611174.7,1267560.7,47.558664,7.587107,high,,gb
+1841-B-GB-173,1841,Storchengasse,173,173,HGB_1_204_020,Stadthausgasse 13,old_no,1,2611146.2,1267562.9,47.558684,7.586728,high,,gb
 1841-B-GB-174,1841,Brunngäßli,174,174,HGB_1_146_016,Petersberg 1,old_no,1,2611118.9,1267659.6,47.559555,7.586368,high,,gb
 1841-B-GB-175,1841,Brunngäßli,175,175,HGB_1_146_017,Petersberg 3,old_no,1,2611135.0,1267653.3,47.559498,7.586581,high,,gb
 1841-B-GB-176,1841,Brunngäßli,176,176,HGB_1_146_018;HGB_1_146_019,"Petersberg 5 | Petersberg 5, 9",old_no_multi,2,2611141.9,1267651.8,47.559484,7.586674,medium,,gb
@@ -205,16 +205,16 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-215u,1841,Im Winkel,215u,215u,,,no_location,0,,,,,,,gb
 1841-B-GB-217,1841,Im Winkel,217,217,HGB_1_147_043;HGB_1_147_044,"Petersgasse 20 | Petersgasse 20, 22",old_no_multi,2,2611088.9,1267814.7,47.560950,7.585973,medium,,gb
 1841-B-GB-218,1841,Im Winkel,218,218,HGB_1_147_044;HGB_1_147_045,"Petersgasse 20, 22 | Petersgasse 22",old_no_multi,2,2611094.9,1267812.4,47.560929,7.586053,medium,,gb
-1841-B-GB-219,1841,Im Winkel,219,219,HGB_1_147_046;HGB_1_147_049,"Petersgasse 24, 26, 28, 30 | Petersgasse 26",old_no_multi,2,2611114.7,1267796.8,47.560788,7.586316,medium,,gb
-1841-B-GB-220,1841,Im Winkel,220,220,HGB_1_147_012,Petersgasse 5,old_no,1,2611127.2,1267794.0,47.560763,7.586481,high,,gb
-1841-B-GB-221,1841,Im Winkel,221,221,HGB_1_147_013,Petersgasse 7,old_no,1,2611126.5,1267782.0,47.560655,7.586472,high,,gb
-1841-B-GB-222,1841,Im Winkel,222,222,HGB_1_147_046;HGB_1_147_047;HGB_1_147_048,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28 | Petersgasse 24, 28, 30",old_no_multi,3,2611114.6,1267796.5,47.560785,7.586315,medium,,gb
-1841-B-GB-223,1841,Im Winkel,223,223,HGB_1_147_046;HGB_1_147_048;HGB_1_147_050,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28, 30 | Petersgasse 30",old_no_multi,3,2611101.9,1267796.4,47.560785,7.586146,medium,,gb
-1841-B-GB-224,1841,Im Winkel,224,224,HGB_1_147_051,"Petersgasse 32, 34",old_no,1,2611111.4,1267773.4,47.560578,7.586271,high,,gb
-1841-B-GB-225,1841,Im Winkel,225,225,HGB_1_147_014;HGB_1_147_015,"Petersgasse 9 | Petersgasse 9, 11",old_no_multi,2,2611124.2,1267768.8,47.560537,7.586441,medium,,gb
-1841-B-GB-226,1841,Im Winkel,226,226,HGB_1_147_015;HGB_1_147_016,"Petersgasse 9, 11 | Petersgasse 11",old_no_multi,2,2611123.6,1267765.8,47.560509,7.586434,medium,,gb
-1841-B-GB-227,1841,Im Winkel,227,227,HGB_1_147_018,"Petersgasse 13, 15",old_no,1,2611122.1,1267755.6,47.560417,7.586413,high,,gb
-1841-B-GB-228,1841,Im Winkel,228,228,HGB_1_147_053,"Petersgasse 36, 38",old_no,1,2611109.1,1267744.9,47.560322,7.586241,high,,gb
+1841-B-GB-219,1841,Schwarze Pfahlgasse,219,219,HGB_1_147_046;HGB_1_147_049,"Petersgasse 24, 26, 28, 30 | Petersgasse 26",old_no_multi,2,2611114.7,1267796.8,47.560788,7.586316,medium,,gb
+1841-B-GB-220,1841,Schwarze Pfahlgasse,220,220,HGB_1_147_012,Petersgasse 5,old_no,1,2611127.2,1267794.0,47.560763,7.586481,high,,gb
+1841-B-GB-221,1841,Schwarze Pfahlgasse,221,221,HGB_1_147_013,Petersgasse 7,old_no,1,2611126.5,1267782.0,47.560655,7.586472,high,,gb
+1841-B-GB-222,1841,Schwarze Pfahlgasse,222,222,HGB_1_147_046;HGB_1_147_047;HGB_1_147_048,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28 | Petersgasse 24, 28, 30",old_no_multi,3,2611114.6,1267796.5,47.560785,7.586315,medium,,gb
+1841-B-GB-223,1841,Schwarze Pfahlgasse,223,223,HGB_1_147_046;HGB_1_147_048;HGB_1_147_050,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28, 30 | Petersgasse 30",old_no_multi,3,2611101.9,1267796.4,47.560785,7.586146,medium,,gb
+1841-B-GB-224,1841,Schwarze Pfahlgasse,224,224,HGB_1_147_051,"Petersgasse 32, 34",old_no,1,2611111.4,1267773.4,47.560578,7.586271,high,,gb
+1841-B-GB-225,1841,Schwarze Pfahlgasse,225,225,HGB_1_147_014;HGB_1_147_015,"Petersgasse 9 | Petersgasse 9, 11",old_no_multi,2,2611124.2,1267768.8,47.560537,7.586441,medium,,gb
+1841-B-GB-226,1841,Schwarze Pfahlgasse,226,226,HGB_1_147_015;HGB_1_147_016,"Petersgasse 9, 11 | Petersgasse 11",old_no_multi,2,2611123.6,1267765.8,47.560509,7.586434,medium,,gb
+1841-B-GB-227,1841,Schwarze Pfahlgasse,227,227,HGB_1_147_018,"Petersgasse 13, 15",old_no,1,2611122.1,1267755.6,47.560417,7.586413,high,,gb
+1841-B-GB-228,1841,Schwarze Pfahlgasse,228,228,HGB_1_147_053,"Petersgasse 36, 38",old_no,1,2611109.1,1267744.9,47.560322,7.586241,high,,gb
 1841-B-GB-229,1841,Oberer Herbergberg,229,229,HGB_1_147_054,Petersgasse,old_no_multi,1,2611096.2,1267720.9,47.560106,7.586068,medium,,gb
 1841-B-GB-230,1841,Oberer Herbergberg,230,230,HGB_1_146_037,Petersberg 27,old_no,1,2611111.8,1267697.8,47.559898,7.586274,high,,gb
 1841-B-GB-231,1841,Oberer Herbergberg,231,231,HGB_1_147_056;HGB_1_147_057,"Petersgasse 40, 42 | Petersgasse 40, 42, 44",old_no_multi,2,2611089.0,1267684.9,47.559783,7.585972,medium,,gb
@@ -394,24 +394,24 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-393,1841,Bei St. Leonhard,393,393,,,no_location,0,,,,,,,gb
 1841-B-GB-394,1841,Bei St. Leonhard,394,394,HGB_1_078_029,Heuberg 29,old_no,1,2611195.9,1267243.8,47.555814,7.587380,high,,gb
 1841-B-GB-395,1841,Bei St. Leonhard,395,395,HGB_1_078_069,Heuberg 46,old_no,1,2611190.1,1267240.1,47.555780,7.587303,high,,gb
-1841-B-GB-396,1841,Bei St. Leonhard,396,396,HGB_1_078_068;HGB_1_113_019,Heuberg 44 | Leonhardsgraben 61,old_no_multi,2,2611180.3,1267234.3,47.555728,7.587173,medium,,gb
-1841-B-GB-397,1841,Bei St. Leonhard,397,397,HGB_1_078_067,Heuberg 42,old_no,1,2611179.0,1267244.8,47.555823,7.587156,high,,gb
-1841-B-GB-398,1841,Bei St. Leonhard,398,398,HGB_1_078_028,Heuberg 27,old_no,1,2611183.7,1267250.5,47.555874,7.587219,high,,gb
-1841-B-GB-399,1841,Bei St. Leonhard,399,399,HGB_1_079_037,"Unterer Heuberg 29, 31 (laut Löffelschem Stadtplan 31, 33)",old_no,1,2611185.1,1267261.8,47.555976,7.587237,high,,gb
-1841-B-GB-399a,1841,Bei St. Leonhard,399a,399a,HGB_1_079_037,"Unterer Heuberg 29, 31 (laut Löffelschem Stadtplan 31, 33)",old_no,1,2611185.1,1267261.8,47.555976,7.587237,high,,gb
-1841-B-GB-399b,1841,Bei St. Leonhard,399b,399b,HGB_1_064_032;HGB_1_079_036,"Gerbergässlein 24 u. unt. Heuberg 27 | Unterer Heuberg 27 (laut Löffelschem Stadtplan 27, 29)",old_no_multi,2,2611226.6,1267267.6,47.556027,7.587790,medium,,gb
-1841-B-GB-400,1841,Bei St. Leonhard,400,400,HGB_1_078_026;HGB_1_079_044;HGB_1_079_045,"Heuberg 25, unt. Heuberg 18 | Unterer Heuberg 16, 18 | Unterer Heuberg 18",old_no_multi,3,2611175.2,1267268.9,47.556040,7.587107,medium,,gb
-1841-B-GB-401,1841,Bei St. Leonhard,401,401,HGB_1_079_032;HGB_1_079_033,"Unterer Heuberg 23, 25 | Unterer Heuberg 25",old_no_multi,2,2611190.5,1267275.7,47.556101,7.587310,medium,,gb
-1841-B-GB-401d,1841,Bei St. Leonhard,401d,401d,HGB_1_079_032;HGB_1_079_033,"Unterer Heuberg 23, 25 | Unterer Heuberg 25",old_no_base,2,2611190.5,1267275.7,47.556101,7.587310,low,,gb
-1841-B-GB-401abce,1841,Bei St. Leonhard,401abce,401abce,HGB_1_079_032;HGB_1_079_033,"Unterer Heuberg 23, 25 | Unterer Heuberg 25",old_no_base,2,2611190.5,1267275.7,47.556101,7.587310,low,,gb
-1841-B-GB-402,1841,Bei St. Leonhard,402,402,HGB_1_079_030;HGB_1_079_032,"Unterer Heuberg 23 | Unterer Heuberg 23, 25",old_no_multi,2,2611191.9,1267279.1,47.556131,7.587329,medium,,gb
-1841-B-GB-403,1841,Bei St. Leonhard,403,403,HGB_1_079_029,Unterer Heuberg 21,old_no,1,2611193.7,1267287.3,47.556204,7.587352,high,,gb
-1841-B-GB-404,1841,Bei St. Leonhard,404,404,HGB_1_079_028,Unterer Heuberg 17,old_no,1,2611192.7,1267291.8,47.556245,7.587340,high,,gb
-1841-B-GB-404,1841,Bei St. Leonhard,404,404,HGB_1_079_028,Unterer Heuberg 17,old_no,1,2611192.7,1267291.8,47.556245,7.587340,high,,gb
-1841-B-GB-405,1841,Bei St. Leonhard,405,405,HGB_1_079_014;HGB_1_079_021;HGB_1_079_024,"Unterer Heuberg 5, 7, 9, 11, 13 | Unterer Heuberg 13 | Unterer Heuberg 13, 15",old_no_multi,3,2611173.2,1267303.1,47.556348,7.587080,medium,,gb
-1841-B-GB-406,1841,Bei St. Leonhard,406,406,HGB_1_079_014;HGB_1_079_015;HGB_1_079_017,"Unterer Heuberg 5, 7, 9, 11, 13 | Unterer Heuberg 5, 7, 9, 11 | Unterer Heuberg 11",old_no_multi,3,2611163.3,1267307.7,47.556389,7.586949,medium,,gb
-1841-B-GB-407,1841,Bei St. Leonhard,407,407,HGB_1_079_013;HGB_1_079_014;HGB_1_079_015,"Unterer Heuberg 5, 7, 9 | Unterer Heuberg 5, 7, 9, 11, 13 | Unterer Heuberg 5, 7, 9, 11",old_no_multi,3,2611159.5,1267309.5,47.556405,7.586899,medium,,gb
-1841-B-GB-408,1841,Bei St. Leonhard,408,408,HGB_1_079_011,Unterer Heuberg 3,old_no,1,2611143.6,1267316.5,47.556468,7.586688,high,,gb
+1841-B-GB-396,1841,Heuberg,396,396,HGB_1_078_068;HGB_1_113_019,Heuberg 44 | Leonhardsgraben 61,old_no_multi,2,2611180.3,1267234.3,47.555728,7.587173,medium,,gb
+1841-B-GB-397,1841,Heuberg,397,397,HGB_1_078_067,Heuberg 42,old_no,1,2611179.0,1267244.8,47.555823,7.587156,high,,gb
+1841-B-GB-398,1841,Heuberg,398,398,HGB_1_078_028,Heuberg 27,old_no,1,2611183.7,1267250.5,47.555874,7.587219,high,,gb
+1841-B-GB-399,1841,Heuberg,399,399,HGB_1_079_037,"Unterer Heuberg 29, 31 (laut Löffelschem Stadtplan 31, 33)",old_no,1,2611185.1,1267261.8,47.555976,7.587237,high,,gb
+1841-B-GB-399a,1841,Heuberg,399a,399a,HGB_1_079_037,"Unterer Heuberg 29, 31 (laut Löffelschem Stadtplan 31, 33)",old_no,1,2611185.1,1267261.8,47.555976,7.587237,high,,gb
+1841-B-GB-399b,1841,Heuberg,399b,399b,HGB_1_064_032;HGB_1_079_036,"Gerbergässlein 24 u. unt. Heuberg 27 | Unterer Heuberg 27 (laut Löffelschem Stadtplan 27, 29)",old_no_multi,2,2611226.6,1267267.6,47.556027,7.587790,medium,,gb
+1841-B-GB-400,1841,Heuberg,400,400,HGB_1_078_026;HGB_1_079_044;HGB_1_079_045,"Heuberg 25, unt. Heuberg 18 | Unterer Heuberg 16, 18 | Unterer Heuberg 18",old_no_multi,3,2611175.2,1267268.9,47.556040,7.587107,medium,,gb
+1841-B-GB-401,1841,Heuberg,401,401,HGB_1_079_032;HGB_1_079_033,"Unterer Heuberg 23, 25 | Unterer Heuberg 25",old_no_multi,2,2611190.5,1267275.7,47.556101,7.587310,medium,,gb
+1841-B-GB-401d,1841,Heuberg,401d,401d,HGB_1_079_032;HGB_1_079_033,"Unterer Heuberg 23, 25 | Unterer Heuberg 25",old_no_base,2,2611190.5,1267275.7,47.556101,7.587310,low,,gb
+1841-B-GB-401abce,1841,Heuberg,401abce,401abce,HGB_1_079_032;HGB_1_079_033,"Unterer Heuberg 23, 25 | Unterer Heuberg 25",old_no_base,2,2611190.5,1267275.7,47.556101,7.587310,low,,gb
+1841-B-GB-402,1841,Heuberg,402,402,HGB_1_079_030;HGB_1_079_032,"Unterer Heuberg 23 | Unterer Heuberg 23, 25",old_no_multi,2,2611191.9,1267279.1,47.556131,7.587329,medium,,gb
+1841-B-GB-403,1841,Heuberg,403,403,HGB_1_079_029,Unterer Heuberg 21,old_no,1,2611193.7,1267287.3,47.556204,7.587352,high,,gb
+1841-B-GB-404,1841,Heuberg,404,404,HGB_1_079_028,Unterer Heuberg 17,old_no,1,2611192.7,1267291.8,47.556245,7.587340,high,,gb
+1841-B-GB-404-2,1841,Heuberg,404,404,HGB_1_079_028,Unterer Heuberg 17,old_no,1,2611192.7,1267291.8,47.556245,7.587340,high,,gb
+1841-B-GB-405,1841,Heuberg,405,405,HGB_1_079_014;HGB_1_079_021;HGB_1_079_024,"Unterer Heuberg 5, 7, 9, 11, 13 | Unterer Heuberg 13 | Unterer Heuberg 13, 15",old_no_multi,3,2611173.2,1267303.1,47.556348,7.587080,medium,,gb
+1841-B-GB-406,1841,Heuberg,406,406,HGB_1_079_014;HGB_1_079_015;HGB_1_079_017,"Unterer Heuberg 5, 7, 9, 11, 13 | Unterer Heuberg 5, 7, 9, 11 | Unterer Heuberg 11",old_no_multi,3,2611163.3,1267307.7,47.556389,7.586949,medium,,gb
+1841-B-GB-407,1841,Heuberg,407,407,HGB_1_079_013;HGB_1_079_014;HGB_1_079_015,"Unterer Heuberg 5, 7, 9 | Unterer Heuberg 5, 7, 9, 11, 13 | Unterer Heuberg 5, 7, 9, 11",old_no_multi,3,2611159.5,1267309.5,47.556405,7.586899,medium,,gb
+1841-B-GB-408,1841,Heuberg,408,408,HGB_1_079_011,Unterer Heuberg 3,old_no,1,2611143.6,1267316.5,47.556468,7.586688,high,,gb
 1841-B-GB-409,1841,Trillengäßlein,409,409,HGB_1_079_012;HGB_1_224_007,Unterer Heuberg 3 u. Trillengässl. 5 | Trillengässlein 5,old_no_multi,2,2611150.8,1267328.9,47.556580,7.586783,medium,,gb
 1841-B-GB-410,1841,Trillengäßlein,410,410,HGB_1_183_021;HGB_1_183_022,"Schnabelgasse 10 mit Einschluss von Trillengässlein 3 | Schnabelgasse 10, 12 mit Einschluss von Trillengässlein 3",old_no_multi,2,2611170.0,1267349.0,47.556760,7.587039,medium,,gb
 1841-B-GB-411,1841,Trillengäßlein,411,411,HGB_1_224_010;HGB_1_224_011,"Trillengässlein 4, 6 | Trillengässlein 6",old_no_multi,2,2611151.2,1267340.5,47.556684,7.586789,medium,,gb
@@ -456,14 +456,14 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-448,1841,Oberer Spahlenberg,448,448,HGB_1_078_034,Heuberg 2,old_no,1,2611022.8,1267332.9,47.556618,7.585083,high,,gb
 1841-B-GB-449,1841,Oberer Spahlenberg,449,449,HGB_1_194_052,Spalenberg 51,old_no,1,2611018.3,1267336.9,47.556654,7.585024,high,,gb
 1841-B-GB-450,1841,Oberer Spahlenberg,450,450,HGB_1_194_053,Spalenberg 53,old_no,1,2611012.3,1267341.4,47.556695,7.584944,high,,gb
-1841-B-GB-451,1841,Oberer Spahlenberg,451,451,HGB_1_194_054,Spalenberg 55,old_no,1,2611005.7,1267346.6,47.556741,7.584857,high,,gb
-1841-B-GB-452,1841,Oberer Spahlenberg,452,452,HGB_1_194_055,Spalenberg 57,old_no,1,2611001.7,1267349.7,47.556769,7.584804,high,,gb
-1841-B-GB-453,1841,Oberer Spahlenberg,453,453,HGB_1_194_056,Spalenberg 59,old_no,1,2610997.5,1267352.6,47.556796,7.584747,high,,gb
-1841-B-GB-454,1841,Oberer Spahlenberg,454,454,HGB_1_194_057,Spalenberg 61,old_no,1,2610993.1,1267355.8,47.556825,7.584689,high,,gb
-1841-B-GB-455,1841,Oberer Spahlenberg,455,455,HGB_1_194_058,Spalenberg 63,old_no,1,2610985.5,1267359.4,47.556857,7.584588,high,,gb
-1841-B-GB-456,1841,Oberer Spahlenberg,456,456,HGB_1_194_061;HGB_1_194_062,Spalenberg 65 | Spalenberg,old_no_multi,2,2610983.2,1267364.3,47.556901,7.584558,medium,,gb
-1841-B-GB-457a,1841,Oberer Spahlenberg,457a,457a,HGB_1_172_020,"Rosshofgasse 14 = Petersgraben 57 laut Adressbuch, 55 laut Löffelschem Plan",old_no_base,1,2610976.4,1267382.4,47.557064,7.584468,low,,gb
-1841-B-GB-458,1841,Oberer Spahlenberg,458,458,HGB_1_172_018,Rosshofgasse 10,old_no,1,2610974.4,1267398.4,47.557208,7.584442,high,,gb
+1841-B-GB-451,1841,Beim Spahlenthurm,451,451,HGB_1_194_054,Spalenberg 55,old_no,1,2611005.7,1267346.6,47.556741,7.584857,high,,gb
+1841-B-GB-452,1841,Beim Spahlenthurm,452,452,HGB_1_194_055,Spalenberg 57,old_no,1,2611001.7,1267349.7,47.556769,7.584804,high,,gb
+1841-B-GB-453,1841,Beim Spahlenthurm,453,453,HGB_1_194_056,Spalenberg 59,old_no,1,2610997.5,1267352.6,47.556796,7.584747,high,,gb
+1841-B-GB-454,1841,Beim Spahlenthurm,454,454,HGB_1_194_057,Spalenberg 61,old_no,1,2610993.1,1267355.8,47.556825,7.584689,high,,gb
+1841-B-GB-455,1841,Beim Spahlenthurm,455,455,HGB_1_194_058,Spalenberg 63,old_no,1,2610985.5,1267359.4,47.556857,7.584588,high,,gb
+1841-B-GB-456,1841,Beim Spahlenthurm,456,456,HGB_1_194_061;HGB_1_194_062,Spalenberg 65 | Spalenberg,old_no_multi,2,2610983.2,1267364.3,47.556901,7.584558,medium,,gb
+1841-B-GB-457a,1841,Beim Spahlenthurm,457a,457a,HGB_1_172_020,"Rosshofgasse 14 = Petersgraben 57 laut Adressbuch, 55 laut Löffelschem Plan",old_no_base,1,2610976.4,1267382.4,47.557064,7.584468,low,,gb
+1841-B-GB-458,1841,Beim Spahlenthurm,458,458,HGB_1_172_018,Rosshofgasse 10,old_no,1,2610974.4,1267398.4,47.557208,7.584442,high,,gb
 1841-B-GB-459,1841,Hinter dem Spahlenthurm,459,459,HGB_1_172_012,Rosshofgasse 9,old_no,1,2610984.1,1267404.7,47.557265,7.584571,high,,gb
 1841-B-GB-460,1841,Hinter dem Spahlenthurm,460,460,HGB_1_172_013,Rosshofgasse 11,old_no,1,2610985.9,1267390.3,47.557135,7.584594,high,,gb
 1841-B-GB-461,1841,Hinter dem Spahlenthurm,461,461,HGB_1_172_014;HGB_1_172_015,"Rosshofgasse 13 | Rosshofgasse 13, 15",old_no_multi,2,2610986.7,1267383.6,47.557074,7.584605,medium,,gb
@@ -549,19 +549,19 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-542,1841,Imbergäßlein,542,542,HGB_1_086_025,Imbergässlein 4,old_no,1,2611119.1,1267491.4,47.558042,7.586367,high,,gb
 1841-B-GB-543,1841,Imbergäßlein,543,543,HGB_1_086_026,Imbergässlein 6,old_no,1,2611112.2,1267498.6,47.558107,7.586275,high,,gb
 1841-B-GB-544u,1841,Imbergäßlein,544u,544u,HGB_1_086_029;HGB_1_086_030,"Imbergässlein 26 (Im Löffelschen Stadtplan No. 24) | Imbergässlein 26, 28 (Im Löffelschen Stadtplan No. 24/ 26)",old_no_base,2,2611093.9,1267490.5,47.558034,7.586032,low,,gb
-1841-B-GB-546,1841,Imbergäßlein,546,546,HGB_1_137_027;HGB_1_137_028,"Nadelberg 17, 19 | Nadelberg 19",old_no_multi,2,2611059.6,1267495.9,47.558083,7.585577,medium,,gb
-1841-B-GB-547,1841,Imbergäßlein,547,547,HGB_1_013_008,"Andreasplatz 7, 8, 10, 11, 12, 13",old_no,1,2611093.9,1267505.1,47.558166,7.586032,high,,gb
-1841-B-GB-547abc,1841,Imbergäßlein,547abc,547abc,HGB_1_013_008,"Andreasplatz 7, 8, 10, 11, 12, 13",old_no_base,1,2611093.9,1267505.1,47.558166,7.586032,low,,gb
-1841-B-GB-548,1841,Imbergäßlein,548,548,HGB_1_137_063,Nadelberg 12,old_no,1,2611049.2,1267491.9,47.558047,7.585437,high,,gb
-1841-B-GB-549,1841,Imbergäßlein,549,549,HGB_1_137_062,Nadelberg 10,old_no,1,2611049.7,1267504.1,47.558157,7.585445,high,,gb
-1841-B-GB-550,1841,Imbergäßlein,550,550,HGB_1_137_020;HGB_1_137_023,"Nadelberg 15 | Nadelberg 15, 17",old_no_multi,2,2611061.6,1267512.3,47.558230,7.585603,medium,,gb
-1841-B-GB-551,1841,Imbergäßlein,551,551,HGB_1_137_060,Nadelberg 8,old_no,1,2611050.1,1267518.7,47.558289,7.585450,high,,gb
-1841-B-GB-552,1841,Imbergäßlein,552,552,HGB_1_137_056;HGB_1_137_057,"Nadelberg 6 | Nadelberg 6, 8",old_no_multi,2,2611051.1,1267529.8,47.558388,7.585464,medium,,gb
-1841-B-GB-553,1841,Imbergäßlein,553,553,HGB_1_137_055,Nadelberg 4,old_no,1,2611055.3,1267569.2,47.558742,7.585521,high,,gb
-1841-B-GB-554,1841,Imbergäßlein,554,554,HGB_1_137_018,Nadelberg 7,old_no,1,2611067.5,1267565.6,47.558710,7.585683,high,,gb
-1841-B-GB-555,1841,Imbergäßlein,555,555,HGB_1_137_017,Nadelberg 5,old_no,1,2611083.4,1267580.9,47.558847,7.585894,high,,gb
-1841-B-GB-556,1841,Imbergäßlein,556,556,HGB_1_137_014,Nadelberg 3,old_no,1,2611079.3,1267584.5,47.558880,7.585841,high,,gb
-1841-B-GB-557,1841,Imbergäßlein,557,557,HGB_1_137_013;HGB_1_137_057,"Nadelberg 1 | Nadelberg 6, 8",old_no_multi,2,2611059.0,1267560.8,47.558667,7.585569,medium,,gb
+1841-B-GB-546,1841,Adelberg,546,546,HGB_1_137_027;HGB_1_137_028,"Nadelberg 17, 19 | Nadelberg 19",old_no_multi,2,2611059.6,1267495.9,47.558083,7.585577,medium,,gb
+1841-B-GB-547,1841,Adelberg,547,547,HGB_1_013_008,"Andreasplatz 7, 8, 10, 11, 12, 13",old_no,1,2611093.9,1267505.1,47.558166,7.586032,high,,gb
+1841-B-GB-547abc,1841,Adelberg,547abc,547abc,HGB_1_013_008,"Andreasplatz 7, 8, 10, 11, 12, 13",old_no_base,1,2611093.9,1267505.1,47.558166,7.586032,low,,gb
+1841-B-GB-548,1841,Adelberg,548,548,HGB_1_137_063,Nadelberg 12,old_no,1,2611049.2,1267491.9,47.558047,7.585437,high,,gb
+1841-B-GB-549,1841,Adelberg,549,549,HGB_1_137_062,Nadelberg 10,old_no,1,2611049.7,1267504.1,47.558157,7.585445,high,,gb
+1841-B-GB-550,1841,Adelberg,550,550,HGB_1_137_020;HGB_1_137_023,"Nadelberg 15 | Nadelberg 15, 17",old_no_multi,2,2611061.6,1267512.3,47.558230,7.585603,medium,,gb
+1841-B-GB-551,1841,Adelberg,551,551,HGB_1_137_060,Nadelberg 8,old_no,1,2611050.1,1267518.7,47.558289,7.585450,high,,gb
+1841-B-GB-552,1841,Adelberg,552,552,HGB_1_137_056;HGB_1_137_057,"Nadelberg 6 | Nadelberg 6, 8",old_no_multi,2,2611051.1,1267529.8,47.558388,7.585464,medium,,gb
+1841-B-GB-553,1841,Adelberg,553,553,HGB_1_137_055,Nadelberg 4,old_no,1,2611055.3,1267569.2,47.558742,7.585521,high,,gb
+1841-B-GB-554,1841,Adelberg,554,554,HGB_1_137_018,Nadelberg 7,old_no,1,2611067.5,1267565.6,47.558710,7.585683,high,,gb
+1841-B-GB-555,1841,Adelberg,555,555,HGB_1_137_017,Nadelberg 5,old_no,1,2611083.4,1267580.9,47.558847,7.585894,high,,gb
+1841-B-GB-556,1841,Adelberg,556,556,HGB_1_137_014,Nadelberg 3,old_no,1,2611079.3,1267584.5,47.558880,7.585841,high,,gb
+1841-B-GB-557,1841,Adelberg,557,557,HGB_1_137_013;HGB_1_137_057,"Nadelberg 1 | Nadelberg 6, 8",old_no_multi,2,2611059.0,1267560.8,47.558667,7.585569,medium,,gb
 1841-B-GB-558,1841,St. Petersstiftsgasse,558,558,HGB_1_217_008,Stiftsgasse 3,old_no,1,2611030.4,1267568.0,47.558732,7.585190,high,,gb
 1841-B-GB-559,1841,St. Petersstiftsgasse,559,559,HGB_1_217_009,Stiftsgasse 5,old_no,1,2611017.7,1267567.1,47.558724,7.585021,high,,gb
 1841-B-GB-560,1841,St. Petersstiftsgasse,560,560,,,no_location,0,,,,,,,gb
@@ -625,11 +625,11 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-619,1841,Hinter der Rümlinsmühle,619,619,HGB_1_079_024;HGB_1_079_025;HGB_1_176_010,"Unterer Heuberg 13, 15 | Unterer Heuberg 15 | Rümelinsplatz 5",old_no_multi,3,2611190.3,1267309.1,47.556401,7.587308,medium,,gb
 1841-B-GB-620,1841,Hinter der Rümlinsmühle,620,620,HGB_1_176_009,Rümelinsplatz 3,old_no,1,2611211.4,1267327.7,47.556568,7.587588,high,,gb
 1841-B-GB-621,1841,Hinter der Rümlinsmühle,621,621,HGB_1_176_008,Rümelinsplatz 1,old_no,1,2611218.7,1267325.9,47.556551,7.587685,high,,gb
-1841-B-GB-622,1841,Hinter der Rümlinsmühle,622,622,HGB_1_068_007,Grünpfahlgasse 5,old_no,1,2611245.2,1267334.8,47.556631,7.588038,high,,gb
-1841-B-GB-623,1841,Hinter der Rümlinsmühle,623,623,HGB_1_068_006,Grünpfahlgasse 1,old_no,1,2611255.4,1267340.0,47.556678,7.588173,high,,gb
-1841-B-GB-624,1841,Hinter der Rümlinsmühle,624,624,HGB_1_063_093;HGB_1_063_096,"Gerbergasse 30 | Gerbergasse 30, 32, 34",old_no_multi,2,2611277.6,1267340.9,47.556686,7.588468,medium,,gb
-1841-B-GB-625u,1841,Hinter der Rümlinsmühle,625u,625u,HGB_1_064_019,Gerbergässlein Theil von 2 neben Rümelinsplatz,old_no_base,1,2611227.8,1267320.5,47.556503,7.587806,low,,gb
-1841-B-GB-627,1841,Hinter der Rümlinsmühle,627,627,HGB_1_064_021,Gerbergässlein 4,old_no,1,2611232.5,1267314.1,47.556445,7.587869,high,,gb
+1841-B-GB-622,1841,Grün-Pfahlgäßlein beim Kaufhaus,622,622,HGB_1_068_007,Grünpfahlgasse 5,old_no,1,2611245.2,1267334.8,47.556631,7.588038,high,,gb
+1841-B-GB-623,1841,Grün-Pfahlgäßlein beim Kaufhaus,623,623,HGB_1_068_006,Grünpfahlgasse 1,old_no,1,2611255.4,1267340.0,47.556678,7.588173,high,,gb
+1841-B-GB-624,1841,Grün-Pfahlgäßlein beim Kaufhaus,624,624,HGB_1_063_093;HGB_1_063_096,"Gerbergasse 30 | Gerbergasse 30, 32, 34",old_no_multi,2,2611277.6,1267340.9,47.556686,7.588468,medium,,gb
+1841-B-GB-625u,1841,Grün-Pfahlgäßlein beim Kaufhaus,625u,625u,HGB_1_064_019,Gerbergässlein Theil von 2 neben Rümelinsplatz,old_no_base,1,2611227.8,1267320.5,47.556503,7.587806,low,,gb
+1841-B-GB-627,1841,Grün-Pfahlgäßlein beim Kaufhaus,627,627,HGB_1_064_021,Gerbergässlein 4,old_no,1,2611232.5,1267314.1,47.556445,7.587869,high,,gb
 1841-B-GB-628,1841,Gerbergäßlein,628,628,HGB_1_064_009,Gerbergässlein 1,old_no,1,2611236.6,1267319.2,47.556491,7.587923,high,,gb
 1841-B-GB-629,1841,Gerbergäßlein,629,629,HGB_1_064_022,Gerbergässlein 6,old_no,1,2611235.1,1267309.7,47.556406,7.587904,high,,gb
 1841-B-GB-630,1841,Gerbergäßlein,630,630,HGB_1_064_023,Gerbergässlein 8,old_no,1,2611238.2,1267306.2,47.556374,7.587945,high,,gb
@@ -713,12 +713,12 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-709,1841,Hinterer St. Leonhardsberg,709,709,HGB_1_118_006;HGB_1_118_007,"Lohnhofgässlein 4 | Lohnhofgässlein 4, 6",old_no_multi,2,2611283.4,1267147.2,47.554943,7.588540,medium,,gb
 1841-B-GB-709u,1841,Hinterer St. Leonhardsberg,709u,709u,HGB_1_118_006;HGB_1_118_007,"Lohnhofgässlein 4 | Lohnhofgässlein 4, 6",old_no_base,2,2611283.4,1267147.2,47.554943,7.588540,low,,gb
 1841-B-GB-711,1841,Hinterer St. Leonhardsberg,711,711,HGB_1_118_009,Lohnhofgässlein 8,old_no,1,2611277.6,1267158.4,47.555044,7.588463,high,,gb
-1841-B-GB-712,1841,Hinterer St. Leonhardsberg,712,712,HGB_1_024_052,Barfüsserplatz 25,old_no,1,2611312.0,1267150.2,47.554970,7.588920,high,,gb
-1841-B-GB-713,1841,Hinterer St. Leonhardsberg,713,713,HGB_1_024_112,Barfüsserplatz 26,old_no,1,2611319.6,1267149.7,47.554965,7.589021,high,,gb
-1841-B-GB-714,1841,Hinterer St. Leonhardsberg,714,714,HGB_1_024_065,Barfüsserplatz 27,old_no,1,2611323.6,1267149.3,47.554962,7.589075,high,,gb
-1841-B-GB-715,1841,Hinterer St. Leonhardsberg,715,715,HGB_1_024_115,Barfüsserplatz 28,old_no,1,2611327.6,1267149.1,47.554960,7.589128,high,,gb
-1841-B-GB-716,1841,Hinterer St. Leonhardsberg,716,716,HGB_1_024_066,Barfüsserplatz 29,old_no,1,2611333.4,1267149.2,47.554961,7.589205,high,,gb
-1841-B-GB-717,1841,Hinterer St. Leonhardsberg,717,717,HGB_1_024_116;HGB_1_024_117,"Barfüsserplatz 30 | Barfüsserplatz 30, 31",old_no_multi,2,2611333.6,1267158.8,47.555046,7.589208,medium,,gb
+1841-B-GB-712,1841,Barfüsserplatz,712,712,HGB_1_024_052,Barfüsserplatz 25,old_no,1,2611312.0,1267150.2,47.554970,7.588920,high,,gb
+1841-B-GB-713,1841,Barfüsserplatz,713,713,HGB_1_024_112,Barfüsserplatz 26,old_no,1,2611319.6,1267149.7,47.554965,7.589021,high,,gb
+1841-B-GB-714,1841,Barfüsserplatz,714,714,HGB_1_024_065,Barfüsserplatz 27,old_no,1,2611323.6,1267149.3,47.554962,7.589075,high,,gb
+1841-B-GB-715,1841,Barfüsserplatz,715,715,HGB_1_024_115,Barfüsserplatz 28,old_no,1,2611327.6,1267149.1,47.554960,7.589128,high,,gb
+1841-B-GB-716,1841,Barfüsserplatz,716,716,HGB_1_024_066,Barfüsserplatz 29,old_no,1,2611333.4,1267149.2,47.554961,7.589205,high,,gb
+1841-B-GB-717,1841,Barfüsserplatz,717,717,HGB_1_024_116;HGB_1_024_117,"Barfüsserplatz 30 | Barfüsserplatz 30, 31",old_no_multi,2,2611333.6,1267158.8,47.555046,7.589208,medium,,gb
 1841-B-GB-718,1841,Hinter dem Stöcklein,718,718,HGB_1_024_072;HGB_1_024_117,"Barfüsserplatz 31 | Barfüsserplatz 30, 31",old_no_multi,2,2611331.5,1267160.6,47.555063,7.589180,medium,,gb
 1841-B-GB-719,1841,Hinter dem Stöcklein,719,719,HGB_1_024_118;HGB_1_024_119,"Barfüsserplatz 32, 33, 34, 35, 24 | Barfüsserplatz 32",old_no_multi,2,2611322.8,1267165.3,47.555105,7.589065,medium,,gb
 1841-B-GB-720,1841,Hinter dem Stöcklein,720,720,HGB_1_024_073;HGB_1_024_118,"Barfüsserplatz 33 | Barfüsserplatz 32, 33, 34, 35, 24",old_no_multi,2,2611321.4,1267166.2,47.555114,7.589045,medium,,gb
@@ -777,8 +777,8 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-764,1841,Vordere Steinen-Vorstadt,764,764,HGB_1_215_060,Steinenvorstadt 8,old_no,1,2611306.1,1267013.5,47.553740,7.588838,high,,gb
 1841-B-GB-765,1841,Vordere Steinen-Vorstadt,765,765,HGB_1_215_061,Steinenvorstadt 10,old_no,1,2611306.2,1267004.9,47.553663,7.588839,high,,gb
 1841-B-GB-766,1841,Vordere Steinen-Vorstadt,766,766,HGB_1_215_062,Steinenvorstadt 12,old_no_multi,1,2611305.9,1266995.1,47.553575,7.588836,medium,,gb
-1841-B-GB-767,1841,Vordere Steinen-Vorstadt,767,767,HGB_1_208_022,Steinenbachgässlein 10,old_no,1,2611286.7,1266999.3,47.553613,7.588581,high,,gb
-1841-B-GB-768,1841,Vordere Steinen-Vorstadt,768,768,HGB_1_208_023,Steinenbachgässlein 12,old_no_multi,1,2611283.5,1266986.2,47.553495,7.588538,medium,,gb
+1841-B-GB-767,1841,Hinterer Bach,767,767,HGB_1_208_022,Steinenbachgässlein 10,old_no,1,2611286.7,1266999.3,47.553613,7.588581,high,,gb
+1841-B-GB-768,1841,Hinterer Bach,768,768,HGB_1_208_023,Steinenbachgässlein 12,old_no_multi,1,2611283.5,1266986.2,47.553495,7.588538,medium,,gb
 1841-B-GB-769,1841,Vordere Steinen-Vorstadt,769,769,HGB_1_215_063,Steinenvorstadt 14,old_no,1,2611307.7,1266980.2,47.553440,7.588859,high,,gb
 1841-B-GB-770,1841,Vordere Steinen-Vorstadt,770,770,HGB_1_215_064,Steinenvorstadt 16,old_no_multi,1,2611305.2,1266971.2,47.553360,7.588825,medium,,gb
 1841-B-GB-771,1841,Vordere Steinen-Vorstadt,771,771,HGB_1_215_065,Steinenvorstadt 18,old_no,1,2611303.4,1266964.5,47.553300,7.588802,high,,gb
@@ -830,13 +830,13 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-818,1841,Vordere Steinen-Vorstadt,818,818,HGB_1_215_023,Steinenvorstadt 19,old_no,1,2611321.6,1266971.1,47.553359,7.589043,high,,gb
 1841-B-GB-819,1841,Kurzer Steg,819,819,HGB_1_215_022,Steinenvorstadt 17,old_no,1,2611322.5,1266978.3,47.553423,7.589056,high,,gb
 1841-B-GB-820,1841,Kurzer Steg,820,820,HGB_1_215_021,Steinenvorstadt 15,old_no,1,2611342.0,1266978.3,47.553423,7.589315,high,,gb
-1841-B-GB-821,1841,Kurzer Steg,821,821,HGB_1_215_018,Steinenvorstadt 13,old_no,1,2611323.4,1266989.0,47.553520,7.589068,high,,gb
-1841-B-GB-822,1841,Kurzer Steg,822,822,HGB_1_215_017,Steinenvorstadt 11,old_no,1,2611323.3,1266996.0,47.553583,7.589067,high,,gb
-1841-B-GB-823,1841,Kurzer Steg,823,823,HGB_1_215_016,Steinenvorstadt 9,old_no,1,2611323.4,1267002.9,47.553645,7.589069,high,,gb
-1841-B-GB-824,1841,Kurzer Steg,824,824,HGB_1_215_015,Steinenvorstadt 7,old_no,1,2611323.8,1267009.4,47.553703,7.589074,high,,gb
-1841-B-GB-825,1841,Kurzer Steg,825,825,HGB_1_215_014,Steinenvorstadt 5,old_no,1,2611323.7,1267014.5,47.553749,7.589073,high,,gb
-1841-B-GB-826,1841,Kurzer Steg,826,826,HGB_1_215_013,Steinenvorstadt 3,old_no,1,2611324.0,1267019.2,47.553791,7.589077,high,,gb
-1841-B-GB-827,1841,Kurzer Steg,827,827,HGB_1_215_012,Steinenvorstadt 1,old_no,1,2611324.5,1267025.8,47.553851,7.589083,high,,gb
+1841-B-GB-821,1841,Vordere Steinen-Vorstadt,821,821,HGB_1_215_018,Steinenvorstadt 13,old_no,1,2611323.4,1266989.0,47.553520,7.589068,high,,gb
+1841-B-GB-822,1841,Vordere Steinen-Vorstadt,822,822,HGB_1_215_017,Steinenvorstadt 11,old_no,1,2611323.3,1266996.0,47.553583,7.589067,high,,gb
+1841-B-GB-823,1841,Vordere Steinen-Vorstadt,823,823,HGB_1_215_016,Steinenvorstadt 9,old_no,1,2611323.4,1267002.9,47.553645,7.589069,high,,gb
+1841-B-GB-824,1841,Vordere Steinen-Vorstadt,824,824,HGB_1_215_015,Steinenvorstadt 7,old_no,1,2611323.8,1267009.4,47.553703,7.589074,high,,gb
+1841-B-GB-825,1841,Vordere Steinen-Vorstadt,825,825,HGB_1_215_014,Steinenvorstadt 5,old_no,1,2611323.7,1267014.5,47.553749,7.589073,high,,gb
+1841-B-GB-826,1841,Vordere Steinen-Vorstadt,826,826,HGB_1_215_013,Steinenvorstadt 3,old_no,1,2611324.0,1267019.2,47.553791,7.589077,high,,gb
+1841-B-GB-827,1841,Vordere Steinen-Vorstadt,827,827,HGB_1_215_012,Steinenvorstadt 1,old_no,1,2611324.5,1267025.8,47.553851,7.589083,high,,gb
 1841-B-GB-828,1841,Blömlein,828,828,,,no_location,0,,,,,,,gb
 1841-B-GB-828a,1841,Blömlein,828a,828a,HGB_1_220_007,Theaterstrasse 5,old_no,1,2611426.3,1267012.6,47.553730,7.590435,high,,gb
 1841-B-GB-829,1841,Blömlein,829,829,HGB_1_220_008,Theaterstrasse 7,old_no,1,2611405.0,1267005.6,47.553668,7.590152,high,,gb
@@ -952,7 +952,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-946,1841,Aeschen-Vorstadt,946,946,HGB_1_002_095,Aeschenvorstadt 16,old_no,1,2611601.1,1266941.9,47.553091,7.592756,high,,gb
 1841-B-GB-947,1841,Aeschen-Vorstadt,947,947,HGB_1_002_096,Aeschenvorstadt 18,old_no,1,2611605.9,1266934.0,47.553020,7.592819,high,,gb
 1841-B-GB-948,1841,Aeschen-Vorstadt,948,948,HGB_1_002_094;HGB_1_002_097,"Aeschenvorstadt 20, 22 | Aeschenvorstadt 20",old_no_multi,2,2611611.0,1266924.5,47.552934,7.592887,medium,,gb
-1841-B-GB-949,1841,Aeschen-Vorstadt,949,949,HGB_1_002_094,"Aeschenvorstadt 20, 22",old_no,1,2611612.6,1266921.8,47.552910,7.592908,high,,gb
+1841-B-GB-949-2,1841,Aeschen-Vorstadt,949,949,HGB_1_002_094,"Aeschenvorstadt 20, 22",old_no,1,2611612.6,1266921.8,47.552910,7.592908,high,,gb
 1841-B-GB-950,1841,Aeschen-Vorstadt,950,950,HGB_1_002_094,"Aeschenvorstadt 20, 22",old_no,1,2611612.6,1266921.8,47.552910,7.592908,high,,gb
 1841-B-GB-951,1841,Aeschen-Vorstadt,951,951,HGB_1_002_100,Aeschenvorstadt 24,old_no,1,2611614.3,1266909.1,47.552796,7.592931,high,,gb
 1841-B-GB-952,1841,Aeschen-Vorstadt,952,952,HGB_1_002_101;HGB_1_002_103,"Aeschenvorstadt 26 | Aeschenvorstadt 26, 28",old_no_multi,2,2611619.0,1266905.7,47.552766,7.592992,medium,,gb
@@ -1001,23 +1001,23 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-1000,1841,Hinter der Ringmauer,1000,1000,HGB_1_004_007,St. Albanthorgraben 3,old_no,1,2611773.2,1266784.8,47.551675,7.595038,high,,gb
 1841-B-GB-1001,1841,Hinter der Ringmauer,1001,1001,HGB_1_004_006,St. Albanthorgraben 1,old_no,1,2611761.6,1266783.7,47.551666,7.594884,high,,gb
 1841-B-GB-1002,1841,Hinter der Ringmauer,1002,1002,HGB_1_002_082;HGB_1_002_083,"Aeschenvorstadt 79 | Aeschenvorstadt 79, 77",old_no_multi,2,2611748.2,1266784.3,47.551672,7.594707,medium,,gb
-1841-B-GB-1003,1841,Hinter der Ringmauer,1003,1003,HGB_1_002_083;HGB_1_002_084,"Aeschenvorstadt 79, 77 | Aeschenvorstadt 77",old_no_multi,2,2611741.1,1266787.5,47.551700,7.594612,medium,,gb
-1841-B-GB-1004,1841,Hinter der Ringmauer,1004,1004,HGB_1_002_078;HGB_1_002_081,"Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 75",old_no_multi,2,2611727.0,1266800.9,47.551821,7.594425,medium,,gb
-1841-B-GB-1005,1841,Hinter der Ringmauer,1005,1005,HGB_1_002_078;HGB_1_002_079;HGB_1_002_080,"Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 73, 71 | Aeschenvorstadt 73",old_no_multi,3,2611723.2,1266804.7,47.551855,7.594374,medium,,gb
-1841-B-GB-1006,1841,Hinter der Ringmauer,1006,1006,HGB_1_002_077;HGB_1_002_078;HGB_1_002_079;HGB_1_035_012,"Aeschenvorstadt 71 | Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 73, 71",old_no_multi,4,2611747.0,1266819.3,47.551986,7.594690,medium,,gb
-1841-B-GB-1006g,1841,Hinter der Ringmauer,1006g,1006g,HGB_1_002_077;HGB_1_002_078;HGB_1_002_079;HGB_1_035_012,"Aeschenvorstadt 71 | Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 73, 71",old_no_base,4,2611747.0,1266819.3,47.551986,7.594690,low,,gb
-1841-B-GB-1007,1841,Hinter der Ringmauer,1007,1007,HGB_1_002_076,Aeschenvorstadt 69,old_no,1,2611710.4,1266817.8,47.551973,7.594205,high,,gb
-1841-B-GB-1008,1841,Hinter der Ringmauer,1008,1008,HGB_1_002_071,Aeschenvorstadt 67,old_no,1,2611702.2,1266825.4,47.552042,7.594096,high,,gb
-1841-B-GB-1009,1841,Hinter der Ringmauer,1009,1009,HGB_1_002_070,Aeschenvorstadt 65,old_no,1,2611696.3,1266830.6,47.552089,7.594018,high,,gb
-1841-B-GB-1010,1841,Hinter der Ringmauer,1010,1010,HGB_1_002_068,Aeschenvorstadt 63,old_no,1,2611693.5,1266833.9,47.552118,7.593980,high,,gb
-1841-B-GB-1011,1841,Hinter der Ringmauer,1011,1011,HGB_1_002_066;HGB_1_002_066,"Aeschenvorstadt 61, 59 | Aeschenvorstadt 61, 59",old_no_multi,2,2611688.8,1266838.7,47.552161,7.593919,medium,,gb
-1841-B-GB-1012,1841,Hinter der Ringmauer,1012,1012,HGB_1_002_063;HGB_1_002_066,"Aeschenvorstadt 57 | Aeschenvorstadt 61, 59",old_no_multi,2,2611685.3,1266841.9,47.552191,7.593872,medium,,gb
-1841-B-GB-1013,1841,Hinter der Ringmauer,1013,1013,HGB_1_002_055;HGB_1_002_063,Aeschenvorstadt 55 | Aeschenvorstadt 57,old_no_multi,2,2611677.4,1266850.0,47.552263,7.593768,medium,,gb
-1841-B-GB-1014,1841,Hinter der Ringmauer,1014,1014,HGB_1_002_055;HGB_1_002_055,Aeschenvorstadt 55 | Aeschenvorstadt 55,old_no_multi,2,2611673.1,1266854.8,47.552307,7.593711,medium,,gb
-1841-B-GB-1015,1841,Hinter der Ringmauer,1015,1015,HGB_1_002_054,Aeschenvorstadt 53,old_no,1,2611665.5,1266864.1,47.552391,7.593610,high,,gb
-1841-B-GB-1016,1841,Hinter der Ringmauer,1016,1016,HGB_1_002_053,Aeschenvorstadt 51,old_no,1,2611662.7,1266867.4,47.552420,7.593572,high,,gb
-1841-B-GB-1017,1841,Hinter der Ringmauer,1017,1017,HGB_1_002_052,Aeschenvorstadt 49,old_no,1,2611660.1,1266870.4,47.552447,7.593538,high,,gb
-1841-B-GB-1018,1841,Hinter der Ringmauer,1018,1018,HGB_1_002_051,Aeschenvorstadt 47,old_no,1,2611657.4,1266874.6,47.552485,7.593503,high,,gb
+1841-B-GB-1003,1841,Aeschen-Vorstadt,1003,1003,HGB_1_002_083;HGB_1_002_084,"Aeschenvorstadt 79, 77 | Aeschenvorstadt 77",old_no_multi,2,2611741.1,1266787.5,47.551700,7.594612,medium,,gb
+1841-B-GB-1004,1841,Aeschen-Vorstadt,1004,1004,HGB_1_002_078;HGB_1_002_081,"Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 75",old_no_multi,2,2611727.0,1266800.9,47.551821,7.594425,medium,,gb
+1841-B-GB-1005,1841,Aeschen-Vorstadt,1005,1005,HGB_1_002_078;HGB_1_002_079;HGB_1_002_080,"Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 73, 71 | Aeschenvorstadt 73",old_no_multi,3,2611723.2,1266804.7,47.551855,7.594374,medium,,gb
+1841-B-GB-1006,1841,Aeschen-Vorstadt,1006,1006,HGB_1_002_077;HGB_1_002_078;HGB_1_002_079;HGB_1_035_012,"Aeschenvorstadt 71 | Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 73, 71",old_no_multi,4,2611747.0,1266819.3,47.551986,7.594690,medium,,gb
+1841-B-GB-1006g,1841,Aeschen-Vorstadt,1006g,1006g,HGB_1_002_077;HGB_1_002_078;HGB_1_002_079;HGB_1_035_012,"Aeschenvorstadt 71 | Aeschenvorstadt 75, 73, 71 | Aeschenvorstadt 73, 71",old_no_base,4,2611747.0,1266819.3,47.551986,7.594690,low,,gb
+1841-B-GB-1007,1841,Aeschen-Vorstadt,1007,1007,HGB_1_002_076,Aeschenvorstadt 69,old_no,1,2611710.4,1266817.8,47.551973,7.594205,high,,gb
+1841-B-GB-1008,1841,Aeschen-Vorstadt,1008,1008,HGB_1_002_071,Aeschenvorstadt 67,old_no,1,2611702.2,1266825.4,47.552042,7.594096,high,,gb
+1841-B-GB-1009,1841,Aeschen-Vorstadt,1009,1009,HGB_1_002_070,Aeschenvorstadt 65,old_no,1,2611696.3,1266830.6,47.552089,7.594018,high,,gb
+1841-B-GB-1010,1841,Aeschen-Vorstadt,1010,1010,HGB_1_002_068,Aeschenvorstadt 63,old_no,1,2611693.5,1266833.9,47.552118,7.593980,high,,gb
+1841-B-GB-1011,1841,Aeschen-Vorstadt,1011,1011,HGB_1_002_066;HGB_1_002_066,"Aeschenvorstadt 61, 59 | Aeschenvorstadt 61, 59",old_no_multi,2,2611688.8,1266838.7,47.552161,7.593919,medium,,gb
+1841-B-GB-1012,1841,Aeschen-Vorstadt,1012,1012,HGB_1_002_063;HGB_1_002_066,"Aeschenvorstadt 57 | Aeschenvorstadt 61, 59",old_no_multi,2,2611685.3,1266841.9,47.552191,7.593872,medium,,gb
+1841-B-GB-1013,1841,Aeschen-Vorstadt,1013,1013,HGB_1_002_055;HGB_1_002_063,Aeschenvorstadt 55 | Aeschenvorstadt 57,old_no_multi,2,2611677.4,1266850.0,47.552263,7.593768,medium,,gb
+1841-B-GB-1014,1841,Aeschen-Vorstadt,1014,1014,HGB_1_002_055;HGB_1_002_055,Aeschenvorstadt 55 | Aeschenvorstadt 55,old_no_multi,2,2611673.1,1266854.8,47.552307,7.593711,medium,,gb
+1841-B-GB-1015,1841,Aeschen-Vorstadt,1015,1015,HGB_1_002_054,Aeschenvorstadt 53,old_no,1,2611665.5,1266864.1,47.552391,7.593610,high,,gb
+1841-B-GB-1016,1841,Aeschen-Vorstadt,1016,1016,HGB_1_002_053,Aeschenvorstadt 51,old_no,1,2611662.7,1266867.4,47.552420,7.593572,high,,gb
+1841-B-GB-1017,1841,Aeschen-Vorstadt,1017,1017,HGB_1_002_052,Aeschenvorstadt 49,old_no,1,2611660.1,1266870.4,47.552447,7.593538,high,,gb
+1841-B-GB-1018,1841,Aeschen-Vorstadt,1018,1018,HGB_1_002_051,Aeschenvorstadt 47,old_no,1,2611657.4,1266874.6,47.552485,7.593503,high,,gb
 1841-B-GB-1019,1841,Brunngäßlein,1019,1019,HGB_1_035_009,Brunngässlein 4,old_no,1,2611690.3,1266893.0,47.552650,7.593940,high,,gb
 1841-B-GB-1020,1841,Brunngäßlein,1020,1020,HGB_1_035_010,"Brunngässlein 6, 8 + Theil v. Aeschenvorstadt 55 (Ecke im Gässlein)",old_no,1,2611717.3,1266904.6,47.552754,7.594298,high,,gb
 1841-B-GB-1021,1841,Brunngäßlein,1021,1021,,,no_location,0,,,,,,,gb
@@ -1103,19 +1103,19 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-1104,1841,Streitgasse,1104,1104,HGB_1_218_026,Streitgasse 16,old_no,1,2611410.3,1267181.1,47.555246,7.590227,high,,gb
 1841-B-GB-1105,1841,Streitgasse,1105,1105,HGB_1_218_027,"Streitgasse 18, Ringgässlein 3",old_no,1,2611401.6,1267193.8,47.555360,7.590112,high,,gb
 1841-B-GB-1106,1841,Streitgasse,1106,1106,HGB_1_218_028,Streitgasse 20,old_no,1,2611399.3,1267178.5,47.555223,7.590081,high,,gb
-1841-B-GB-1107,1841,Weiße Gasse,1107,1107,HGB_1_218_029;HGB_1_218_030,Streitgasse 20 und 22 (Theil von Weissegasse 21) | Streitgasse 22 (Theil von Weissegasse 21),old_no_multi,2,2611389.5,1267179.6,47.555233,7.589951,medium,,gb
-1841-B-GB-1108,1841,Weiße Gasse,1108,1108,,,,0,,,,,,,gb
-1841-B-GB-1109,1841,Weiße Gasse,1109,1109,HGB_1_169_007,Ringgässlein [7],old_no,1,2611383.3,1267200.6,47.555422,7.589870,high,,gb
+1841-B-GB-1107,1841,Weiße Gasse,1107,1107,HGB_1_229_024,Weisse Gasse 21,old_no,1,2611386.2,1267180.0,47.555237,7.589908,high,,gb
+1841-B-GB-1108,1841,Weiße Gasse,1108,1108,HGB_1_229_022,Weisse Gasse 19,old_no,1,2611385.7,1267190.4,47.555330,7.589901,high,,gb
+1841-B-GB-1109,1841,Weiße Gasse,1109,1109,HGB_1_229_019,Weisse Gasse 17,old_no,1,2611383.3,1267200.6,47.555422,7.589870,high,,gb
 1841-B-GB-1110,1841,Ringgäßlein,1110,1110,HGB_1_169_006,Ringgässlein 5,old_no,1,2611392.2,1267204.5,47.555457,7.589988,high,,gb
 1841-B-GB-1111,1841,Ringgäßlein,1111,1111,HGB_1_216_019;HGB_1_218_027,"Sternengasse 33 | Streitgasse 18, Ringgässlein 3",old_no_multi,2,2611465.7,1266941.9,47.553094,7.590957,medium,,gb
-1841-B-GB-1112,1841,Weiße Gasse,1112,1112,,,,0,,,,,,,gb
-1841-B-GB-1113,1841,Weiße Gasse,1113,1113,,,,0,,,,,,,gb
-1841-B-GB-1114,1841,Weiße Gasse,1114,1114,,,,0,,,,,,,gb
-1841-B-GB-1115,1841,Weiße Gasse,1115,1115,,,,0,,,,,,,gb
+1841-B-GB-1112,1841,Weiße Gasse,1112,1112,HGB_1_229_016;HGB_1_229_018,"Weisse Gasse 11, 13, 15 | Weisse Gasse 15",old_no_multi,2,2611380.2,1267213.9,47.555542,7.589829,medium,,gb
+1841-B-GB-1113,1841,Weiße Gasse,1113,1113,HGB_1_229_015;HGB_1_229_016;HGB_1_229_017,"Weisse Gasse 11, 13 | Weisse Gasse 11, 13, 15 | Weisse Gasse 13",old_no_multi,3,2611378.0,1267217.6,47.555575,7.589800,medium,,gb
+1841-B-GB-1114,1841,Weiße Gasse,1114,1114,HGB_1_229_014;HGB_1_229_015;HGB_1_229_016,"Weisse Gasse 11 | Weisse Gasse 11, 13 | Weisse Gasse 11, 13, 15",old_no_multi,3,2611377.7,1267219.4,47.555591,7.589796,medium,,gb
+1841-B-GB-1115,1841,Weiße Gasse,1115,1115,HGB_1_229_013,Weisse Gasse 7,old_no,1,2611372.0,1267234.2,47.555724,7.589720,high,,gb
 1841-B-GB-1116,1841,Weiße Gasse,1116,1116,,,,0,,,,,,,gb
-1841-B-GB-1117,1841,Weiße Gasse,1117,1117,,,,0,,,,,,,gb
-1841-B-GB-1118,1841,Weiße Gasse,1118,1118,,,,0,,,,,,,gb
-1841-B-GB-1119,1841,Weiße Gasse,1119,1119,,,,0,,,,,,,gb
+1841-B-GB-1117,1841,Weiße Gasse,1117,1117,HGB_1_229_011;HGB_1_229_012,"Weisse Gasse 3, 5 | Weisse Gasse 5",old_no_multi,2,2611369.9,1267244.6,47.555818,7.589692,medium,,gb
+1841-B-GB-1118,1841,Weiße Gasse,1118,1118,HGB_1_229_010;HGB_1_229_011,"Weisse Gasse 3 | Weisse Gasse 3, 5",old_no_multi,2,2611368.1,1267248.3,47.555851,7.589668,medium,,gb
+1841-B-GB-1119,1841,Weiße Gasse,1119,1119,HGB_1_229_009,"Weisse Gasse Theil von 1, Ecke",old_no,1,2611362.5,1267262.1,47.555975,7.589595,high,,gb
 1841-B-GB-1120,1841,Pfluggasse,1120,1120,HGB_1_151_016,Pfluggässlein 4,old_no,1,2611363.9,1267276.1,47.556101,7.589614,high,,gb
 1841-B-GB-1121,1841,Pfluggasse,1121,1121,HGB_1_151_017,Pfluggässlein 6,old_no,1,2611357.9,1267274.0,47.556083,7.589534,high,,gb
 1841-B-GB-1122,1841,Pfluggasse,1122,1122,HGB_1_151_018,Pfluggässlein 8,old_no,1,2611352.4,1267272.3,47.556067,7.589460,high,,gb
@@ -1127,42 +1127,42 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-1128,1841,Weißgäßlein,1128,1128,HGB_1_151_011;HGB_1_151_012,"Pfluggässlein 7 | Pfluggässlein 7, 9",old_no_multi,2,2611333.2,1267260.9,47.555965,7.589205,medium,,gb
 1841-B-GB-1129,1841,Weißgäßlein,1129,1129,HGB_1_151_010,Pfluggässlein 5,old_no,1,2611338.7,1267262.0,47.555975,7.589278,high,,gb
 1841-B-GB-1130,1841,Weiße Gasse,1130,1130,HGB_1_151_008,Pfluggässlein 3,old_no,1,2611346.0,1267263.5,47.555988,7.589376,high,,gb
-1841-B-GB-1131,1841,Weiße Gasse,1131,1131,HGB_1_151_009,Pfluggässlein 3 u. Weissegasse 1131 = 2,old_no,1,2611349.9,1267260.3,47.555959,7.589428,high,,gb
-1841-B-GB-1132,1841,Weiße Gasse,1132,1132,,,,0,,,,,,,gb
-1841-B-GB-1133,1841,Weiße Gasse,1133,1133,,,,0,,,,,,,gb
-1841-B-GB-1134,1841,Weiße Gasse,1134,1134,,,,0,,,,,,,gb
-1841-B-GB-1135,1841,Weiße Gasse,1135,1135,,,,0,,,,,,,gb
-1841-B-GB-1136,1841,Weiße Gasse,1136,1136,,,,0,,,,,,,gb
-1841-B-GB-1137,1841,Weiße Gasse,1137,1137,,,,0,,,,,,,gb
-1841-B-GB-1138,1841,Weiße Gasse,1138,1138,,,,0,,,,,,,gb
-1841-B-GB-1139,1841,Weiße Gasse,1139,1139,,,,0,,,,,,,gb
-1841-B-GB-1140,1841,Weiße Gasse,1140,1140,,,,0,,,,,,,gb
-1841-B-GB-1141,1841,Weiße Gasse,1141,1141,,,,0,,,,,,,gb
-1841-B-GB-1142,1841,Weiße Gasse,1142,1142,,,,0,,,,,,,gb
-1841-B-GB-1143,1841,Weiße Gasse,1143,1143,,,,0,,,,,,,gb
+1841-B-GB-1131,1841,Weiße Gasse,1131,1131,HGB_1_151_009;HGB_1_229_026,Pfluggässlein 3 u. Weissegasse 1131 = 2 | Weisse Gasse 2,old_no_multi,2,2611351.9,1267258.7,47.555945,7.589453,medium,,gb
+1841-B-GB-1132,1841,Weiße Gasse,1132,1132,HGB_1_229_027;HGB_1_229_028,"Weisse Gasse 4 | Weisse Gasse 4, 6",old_no_multi,2,2611355.7,1267251.3,47.555878,7.589504,medium,,gb
+1841-B-GB-1133,1841,Weiße Gasse,1133,1133,HGB_1_229_028;HGB_1_229_029,"Weisse Gasse 4, 6 | Weisse Gasse 6",old_no_multi,2,2611356.6,1267249.1,47.555859,7.589515,medium,,gb
+1841-B-GB-1134,1841,Weiße Gasse,1134,1134,HGB_1_229_030,Weisse Gasse 8,old_no,1,2611358.3,1267244.1,47.555813,7.589538,high,,gb
+1841-B-GB-1135,1841,Weiße Gasse,1135,1135,HGB_1_229_031;HGB_1_229_032,"Weisse Gasse 10 | Weisse Gasse 10, 12",old_no_multi,2,2611360.4,1267239.2,47.555769,7.589567,medium,,gb
+1841-B-GB-1136,1841,Weiße Gasse,1136,1136,HGB_1_229_032;HGB_1_229_033,"Weisse Gasse 10, 12 | Weisse Gasse 12",old_no_multi,2,2611361.2,1267237.0,47.555750,7.589577,medium,,gb
+1841-B-GB-1137,1841,Weiße Gasse,1137,1137,HGB_1_229_034,Weisse Gasse 14,old_no,1,2611363.3,1267231.3,47.555698,7.589605,high,,gb
+1841-B-GB-1138,1841,Weiße Gasse,1138,1138,HGB_1_229_035,Weisse Gasse 16,old_no,1,2611365.4,1267226.5,47.555655,7.589632,high,,gb
+1841-B-GB-1139,1841,Weiße Gasse,1139,1139,HGB_1_229_036,Weisse Gasse 18,old_no,1,2611366.7,1267221.7,47.555612,7.589649,high,,gb
+1841-B-GB-1140,1841,Weiße Gasse,1140,1140,HGB_1_229_037,Weisse Gasse 20,old_no,1,2611368.6,1267217.0,47.555569,7.589674,high,,gb
+1841-B-GB-1141,1841,Weiße Gasse,1141,1141,HGB_1_229_038,Weisse Gasse 22,old_no,1,2611370.1,1267211.5,47.555520,7.589694,high,,gb
+1841-B-GB-1142,1841,Weiße Gasse,1142,1142,HGB_1_229_039,Weisse Gasse 24,old_no,1,2611371.2,1267205.2,47.555464,7.589709,high,,gb
+1841-B-GB-1143,1841,Weiße Gasse,1143,1143,HGB_1_229_040,Weisse Gasse 26,old_no,1,2611372.1,1267199.0,47.555408,7.589721,high,,gb
 1841-B-GB-1144,1841,Barfüßerplatz,1144,1144,HGB_1_024_077,Barfüsserplatz 4,old_no,1,2611377.2,1267172.5,47.555169,7.589788,high,,gb
 1841-B-GB-1145u,1841,Barfüßerplatz,1145u,1145u,HGB_1_024_014;HGB_1_024_020;HGB_1_024_021;HGB_1_024_022,Barfüsserplatz Th. v. 3 | Barfüsserplatz Theil von 3 | Barfüsserplatz Th. v. 3,old_no_base,4,2611369.2,1267169.4,47.555142,7.589682,low,,gb
 1841-B-GB-1147u,1841,Hinter dem Stöcklein,1147u,1147u,HGB_1_024_075,Barfüsserplatz Theil von 2,old_no_base,1,2611336.2,1267167.5,47.555125,7.589243,low,,gb
 1841-B-GB-1149,1841,Hinter dem Stöcklein,1149,1149,HGB_1_024_012,Barfüsserplatz 1,old_no,1,2611325.3,1267174.6,47.555189,7.589098,high,,gb
 1841-B-GB-1150,1841,Hinter dem Stöcklein,1150,1150,HGB_1_063_070,Gerbergasse 79,old_no,1,2611321.2,1267178.9,47.555228,7.589044,high,,gb
-1841-B-GB-1151,1841,Hinter dem Stöcklein,1151,1151,HGB_1_063_068;HGB_1_063_069,"Gerbergasse 75, 77 | Gerbergasse 77",old_no_multi,2,2611318.4,1267183.2,47.555267,7.589006,medium,,gb
-1841-B-GB-1152,1841,Hinter dem Stöcklein,1152,1152,HGB_1_063_067;HGB_1_063_068,"Gerbergasse 75 | Gerbergasse 75, 77",old_no_multi,2,2611317.5,1267184.8,47.555281,7.588995,medium,,gb
-1841-B-GB-1153,1841,Hinter dem Stöcklein,1153,1153,HGB_1_063_066,Gerbergasse 73,old_no,1,2611315.7,1267189.4,47.555323,7.588971,high,,gb
-1841-B-GB-1154,1841,Hinter dem Stöcklein,1154,1154,HGB_1_063_065,Gerbergasse 71,old_no,1,2611314.5,1267194.3,47.555366,7.588955,high,,gb
-1841-B-GB-1155,1841,Hinter dem Stöcklein,1155,1155,HGB_1_063_064,Gerbergasse 69,old_no,1,2611312.0,1267197.9,47.555399,7.588922,high,,gb
-1841-B-GB-1156,1841,Hinter dem Stöcklein,1156,1156,HGB_1_063_063,Gerbergasse 67,old_no,1,2611311.3,1267201.7,47.555433,7.588912,high,,gb
-1841-B-GB-1157,1841,Hinter dem Stöcklein,1157,1157,HGB_1_063_062,Gerbergasse 65,old_no,1,2611310.1,1267205.2,47.555464,7.588896,high,,gb
-1841-B-GB-1158,1841,Hinter dem Stöcklein,1158,1158,HGB_1_063_061,Gerbergasse 63,old_no,1,2611309.1,1267208.8,47.555497,7.588884,high,,gb
-1841-B-GB-1159,1841,Hinter dem Stöcklein,1159,1159,HGB_1_063_060,Gerbergasse 61,old_no,1,2611308.1,1267212.5,47.555530,7.588871,high,,gb
-1841-B-GB-1160,1841,Hinter dem Stöcklein,1160,1160,HGB_1_063_057,Gerbergasse 59,old_no,1,2611306.0,1267218.2,47.555582,7.588843,high,,gb
-1841-B-GB-1161,1841,Hinter dem Stöcklein,1161,1161,HGB_1_063_055;HGB_1_063_056,Gerbergasse Theil von 57 neben 55 | Gerbergasse Theil von 57 neben 59,old_no_multi,2,2611304.3,1267225.1,47.555643,7.588821,medium,,gb
-1841-B-GB-1162,1841,Hinter dem Stöcklein,1162,1162,HGB_1_063_053,Gerbergasse 55,old_no,1,2611302.2,1267231.1,47.555698,7.588792,high,,gb
-1841-B-GB-1163,1841,Hinter dem Stöcklein,1163,1163,,,,0,,,,,,,gb
-1841-B-GB-1164,1841,Hinter dem Stöcklein,1164,1164,HGB_1_063_050,Gerbergasse 51,old_no,1,2611300.2,1267243.6,47.555810,7.588766,high,,gb
-1841-B-GB-1165,1841,Hinter dem Stöcklein,1165,1165,HGB_1_063_049,Gerbergasse 49,old_no,1,2611299.4,1267248.0,47.555850,7.588756,high,,gb
-1841-B-GB-1166,1841,Hinter dem Stöcklein,1166,1166,HGB_1_063_048,Gerbergasse 47,old_no,1,2611299.1,1267252.0,47.555885,7.588752,high,,gb
-1841-B-GB-1167,1841,Hinter dem Stöcklein,1167,1167,HGB_1_063_043,Gerbergasse 45,old_no,1,2611298.7,1267256.2,47.555923,7.588747,high,,gb
-1841-B-GB-1167,1841,Rüdengäßlein,1167,1167,HGB_1_063_043,Gerbergasse 45,old_no,1,2611298.7,1267256.2,47.555923,7.588747,high,,gb
+1841-B-GB-1151,1841,Gerbergasse,1151,1151,HGB_1_063_068;HGB_1_063_069,"Gerbergasse 75, 77 | Gerbergasse 77",old_no_multi,2,2611318.4,1267183.2,47.555267,7.589006,medium,,gb
+1841-B-GB-1152,1841,Gerbergasse,1152,1152,HGB_1_063_067;HGB_1_063_068,"Gerbergasse 75 | Gerbergasse 75, 77",old_no_multi,2,2611317.5,1267184.8,47.555281,7.588995,medium,,gb
+1841-B-GB-1153,1841,Gerbergasse,1153,1153,HGB_1_063_066,Gerbergasse 73,old_no,1,2611315.7,1267189.4,47.555323,7.588971,high,,gb
+1841-B-GB-1154,1841,Gerbergasse,1154,1154,HGB_1_063_065,Gerbergasse 71,old_no,1,2611314.5,1267194.3,47.555366,7.588955,high,,gb
+1841-B-GB-1155,1841,Gerbergasse,1155,1155,HGB_1_063_064,Gerbergasse 69,old_no,1,2611312.0,1267197.9,47.555399,7.588922,high,,gb
+1841-B-GB-1156,1841,Gerbergasse,1156,1156,HGB_1_063_063,Gerbergasse 67,old_no,1,2611311.3,1267201.7,47.555433,7.588912,high,,gb
+1841-B-GB-1157,1841,Gerbergasse,1157,1157,HGB_1_063_062,Gerbergasse 65,old_no,1,2611310.1,1267205.2,47.555464,7.588896,high,,gb
+1841-B-GB-1158,1841,Gerbergasse,1158,1158,HGB_1_063_061,Gerbergasse 63,old_no,1,2611309.1,1267208.8,47.555497,7.588884,high,,gb
+1841-B-GB-1159,1841,Gerbergasse,1159,1159,HGB_1_063_060,Gerbergasse 61,old_no,1,2611308.1,1267212.5,47.555530,7.588871,high,,gb
+1841-B-GB-1160,1841,Gerbergasse,1160,1160,HGB_1_063_057,Gerbergasse 59,old_no,1,2611306.0,1267218.2,47.555582,7.588843,high,,gb
+1841-B-GB-1161,1841,Gerbergasse,1161,1161,HGB_1_063_055;HGB_1_063_056,Gerbergasse Theil von 57 neben 55 | Gerbergasse Theil von 57 neben 59,old_no_multi,2,2611304.3,1267225.1,47.555643,7.588821,medium,,gb
+1841-B-GB-1162,1841,Gerbergasse,1162,1162,HGB_1_063_053,Gerbergasse 55,old_no,1,2611302.2,1267231.1,47.555698,7.588792,high,,gb
+1841-B-GB-1163,1841,Gerbergasse,1163,1163,,,,0,,,,,,,gb
+1841-B-GB-1164,1841,Gerbergasse,1164,1164,HGB_1_063_050,Gerbergasse 51,old_no,1,2611300.2,1267243.6,47.555810,7.588766,high,,gb
+1841-B-GB-1165,1841,Gerbergasse,1165,1165,HGB_1_063_049,Gerbergasse 49,old_no,1,2611299.4,1267248.0,47.555850,7.588756,high,,gb
+1841-B-GB-1166,1841,Gerbergasse,1166,1166,HGB_1_063_048,Gerbergasse 47,old_no,1,2611299.1,1267252.0,47.555885,7.588752,high,,gb
+1841-B-GB-1167,1841,Gerbergasse,1167,1167,HGB_1_063_043,Gerbergasse 45,old_no,1,2611298.7,1267256.2,47.555923,7.588747,high,,gb
+1841-B-GB-1167-2,1841,Rüdengäßlein,1167,1167,HGB_1_063_043,Gerbergasse 45,old_no,1,2611298.7,1267256.2,47.555923,7.588747,high,,gb
 1841-B-GB-1168,1841,Rüdengäßlein,1168,1168,HGB_1_173_011,Rüdengasse 3,old_no,1,2611318.4,1267349.4,47.556761,7.589010,high,,gb
 1841-B-GB-1169,1841,Freie Straße,1169,1169,HGB_1_058_140;HGB_1_058_141;HGB_1_173_008;HGB_1_173_009;HGB_1_173_010,"Freie Strasse Theil von 22 neben Rüdengässlein 1 | Freie Strasse Theil von 22 neben 24 | Rüdengasse Theil von 1, Ecke",old_no_multi,5,2611336.9,1267354.4,47.556806,7.589256,medium,,gb
 1841-B-GB-1170,1841,Freie Straße,1170,1170,HGB_1_058_142,Freie Strasse 24,old_no,1,2611352.2,1267349.6,47.556762,7.589460,high,,gb
@@ -1274,7 +1274,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-1274a,1841,St. Alban-Thorgasse,1274a,1274a,HGB_1_010_161;HGB_1_010_162,St. Alban-Vorstadt 94 | St. Alban-Vorstadt 96,old_no_multi,2,2612227.2,1267006.7,47.553663,7.601076,medium,,gb
 1841-B-GB-1275,1841,St. Alban-Thorgasse,1275,1275,HGB_1_010_169,St. Alban-Vorstadt 110,old_no,1,2612337.9,1266971.9,47.553347,7.602545,high,,gb
 1841-B-GB-1276,1841,St. Alban-Thorgasse,1276,1276,HGB_1_010_087;HGB_1_010_090;HGB_1_010_101,St. Alban-Vorstadt 69-99 | St. Alban-Vorstadt 81 bis 99 | St. Alban-Vorstadt 101,old_no_multi,3,2612202.2,1267026.7,47.553843,7.600744,medium,,gb
-1841-B-GB-1276,1841,St. Alban-Thorgasse,1276,1276,HGB_1_010_087;HGB_1_010_090;HGB_1_010_101,St. Alban-Vorstadt 69-99 | St. Alban-Vorstadt 81 bis 99 | St. Alban-Vorstadt 101,old_no_multi,3,2612202.2,1267026.7,47.553843,7.600744,medium,,gb
+1841-B-GB-1276-2,1841,St. Alban-Thorgasse,1276,1276,HGB_1_010_087;HGB_1_010_090;HGB_1_010_101,St. Alban-Vorstadt 69-99 | St. Alban-Vorstadt 81 bis 99 | St. Alban-Vorstadt 101,old_no_multi,3,2612202.2,1267026.7,47.553843,7.600744,medium,,gb
 1841-B-GB-1277u,1841,St. Alban = Thal,1277u,1277u,HGB_1_006_005;HGB_1_008_067;HGB_1_008_068;HGB_1_008_069,St. Alban-Kirchrain 2 | St. Alban-Tal 48-56 und St. Albankirchrain 2 | St. Alban-Tal 54,old_no_base,4,2612358.1,1266999.1,47.553592,7.602814,low,,gb
 1841-B-GB-1279,1841,St. Alban = Thal,1279,1279,HGB_1_008_064,St. Alban-Tal 44/ 46,old_no_multi,1,2612411.5,1267032.2,47.553889,7.603525,medium,,gb
 1841-B-GB-1280,1841,St. Alban = Thal,1280,1280,HGB_1_008_060,St. Alban-Tal 40,old_no,1,2612376.0,1267056.9,47.554111,7.603053,high,,gb
@@ -1507,10 +1507,10 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-1523,1841,Fischmarkt,1523,1523,HGB_1_056_011,Fischmarkt 3,old_no,1,2611189.9,1267613.2,47.559136,7.587310,high,,gb
 1841-B-GB-1524,1841,Fischmarkt,1524,1524,HGB_1_056_029,Fischmarkt 2,old_no,1,2611194.4,1267621.6,47.559212,7.587370,high,,gb
 1841-B-GB-1525,1841,Fischmarkt,1525,1525,HGB_1_056_010,Fischmarkt 1,old_no,1,2611199.6,1267629.2,47.559280,7.587440,high,,gb
-1841-B-GB-1526,1841,Fischmarkt,1526,1526,HGB_1_106_013,Kronengasse 11,old_no,1,2611206.4,1267636.5,47.559345,7.587530,high,,gb
-1841-B-GB-1527,1841,Fischmarkt,1527,1527,HGB_1_106_012,Kronengasse 9,old_no,1,2611209.0,1267641.1,47.559387,7.587564,high,,gb
-1841-B-GB-1528,1841,Fischmarkt,1528,1528,HGB_1_106_011,Kronengasse 7,old_no,1,2611212.7,1267647.1,47.559441,7.587614,high,,gb
-1841-B-GB-1529,1841,Fischmarkt,1529,1529,HGB_1_106_010,Kronengasse 5,old_no,1,2611217.9,1267653.2,47.559496,7.587683,high,,gb
+1841-B-GB-1526,1841,Kronengasse,1526,1526,HGB_1_106_013,Kronengasse 11,old_no,1,2611206.4,1267636.5,47.559345,7.587530,high,,gb
+1841-B-GB-1527,1841,Kronengasse,1527,1527,HGB_1_106_012,Kronengasse 9,old_no,1,2611209.0,1267641.1,47.559387,7.587564,high,,gb
+1841-B-GB-1528,1841,Kronengasse,1528,1528,HGB_1_106_011,Kronengasse 7,old_no,1,2611212.7,1267647.1,47.559441,7.587614,high,,gb
+1841-B-GB-1529,1841,Kronengasse,1529,1529,HGB_1_106_010,Kronengasse 5,old_no,1,2611217.9,1267653.2,47.559496,7.587683,high,,gb
 1841-B-GB-1530,1841,Neue Straße,1530,1530,HGB_1_181_019,Schifflände 5,old_no,1,2611248.4,1267677.6,47.559714,7.588089,high,,gb
 1841-B-GB-1531u,1841,Neue Straße,1531u,1531u,HGB_1_181_014;HGB_1_181_015;HGB_1_181_016;HGB_1_181_017;HGB_1_181_018,Schifflände Theil von 3 | Schifflände Theil von 3 | Schifflände Theil von 3,old_no_base,6,2611256.6,1267676.5,47.559704,7.588198,low,,gb
 1841-B-GB-1533,1841,Bei der Rheinbrücke,1533,1533,HGB_1_050_034;HGB_1_050_035,"Eisengasse 2 und Schifflände 1 | Eisengasse 2 und Schifflände 1, ob. Theil",old_no_multi,2,2611282.2,1267662.7,47.559580,7.588538,medium,,gb
@@ -1665,9 +1665,9 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-GB-1688,1841,Hinter der Rümlinsmühle,1688,1688,HGB_1_176_020,Rümelinsplatz 4,old_no,1,2611220.1,1267342.9,47.556705,7.587705,high,,gb
 1841-B-GB-1689,1841,Hinter der Rümlinsmühle,1689,1689,HGB_1_176_019,Rümelinsplatz 2,old_no,1,2611223.6,1267338.5,47.556664,7.587751,high,,gb
 1841-B-GB-1691,1841,Grünpfahlgäßlein,1691,1691,HGB_1_068_009;HGB_1_068_010,"Grünpfahlgasse 6, 4 | Grünpfahlgasse 6",old_no_multi,2,2611243.1,1267340.9,47.556686,7.588010,medium,,gb
-1841-B-GB-1693,1841,Grünpfahlgäßlein,1693,1693,HGB_1_136_032,Münzgasse 18,old_no,1,2611173.1,1267388.8,47.557118,7.587081,high,,gb
-1841-B-GB-1694,1841,Grünpfahlgäßlein,1694,1694,HGB_1_136_035,Münzgasse 20,old_no,1,2611177.2,1267382.6,47.557062,7.587135,high,,gb
-1841-B-GB-1695,1841,Grünpfahlgäßlein,1695,1695,HGB_1_136_036;HGB_1_183_014,Münzgasse 22 | Schnabelgasse 13,old_no_multi,2,2611174.6,1267373.8,47.556983,7.587101,medium,,gb
+1841-B-GB-1693,1841,Kuttelgäßlein,1693,1693,HGB_1_136_032,Münzgasse 18,old_no,1,2611173.1,1267388.8,47.557118,7.587081,high,,gb
+1841-B-GB-1694,1841,Kuttelgäßlein,1694,1694,HGB_1_136_035,Münzgasse 20,old_no,1,2611177.2,1267382.6,47.557062,7.587135,high,,gb
+1841-B-GB-1695,1841,Kuttelgäßlein,1695,1695,HGB_1_136_036;HGB_1_183_014,Münzgasse 22 | Schnabelgasse 13,old_no_multi,2,2611174.6,1267373.8,47.556983,7.587101,medium,,gb
 1841-B-GB-1695a,1841,Schnabelgäßlein,1695a,1695a,HGB_1_183_014,Schnabelgasse 13,old_no,1,2611168.5,1267369.0,47.556940,7.587019,high,,gb
 1841-B-GB-1696,1841,Kuttelgäßlein,1696,1696,HGB_1_136_037,Münzgasse 24,old_no,1,2611182.4,1267374.5,47.556989,7.587204,high,,gb
 1841-B-GB-1697,1841,Kuttelgäßlein,1697,1697,HGB_1_136_040,Münzgasse 26,old_no,1,2611185.4,1267369.5,47.556944,7.587244,high,,gb
@@ -1747,7 +1747,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-KB-13,1841,An der Rheinbrücke,13,13,HGB_1_159_031,Rheingasse 13 u. Utengasse 10,old_no,1,2611522.7,1267765.7,47.560501,7.591736,high,,kb
 1841-B-KB-14,1841,An der Rheinbrücke,14,14,HGB_1_159_032,Rheingasse 15,old_no,1,2611526.5,1267760.9,47.560458,7.591786,high,,kb
 1841-B-KB-15,1841,An der Rheinbrücke,15,15,HGB_1_159_087,Rheingasse 8,old_no,1,2611510.8,1267756.5,47.560419,7.591577,high,,kb
-1841-B-KB-16u,1841,An der Rheinbrücke,16u,16u,HGB_1_159_090;HGB_1_229_013,Rheingasse 10 | Weisse Gasse 7,old_no_base,2,2611446.2,1267488.2,47.558008,7.590712,low,,kb
+1841-B-KB-16u,1841,An der Rheinbrücke,16u,16u,HGB_1_159_090,Rheingasse 10,old_no_base,1,2611520.4,1267742.3,47.560291,7.591705,low,,kb
 1841-B-KB-18u,1841,An der Rheinbrücke,18u,18u,HGB_1_159_033;HGB_1_159_035,Rheingasse Th. v. 17 neben 15 | Rheingasse Th. v. 17 Mitte,old_no_base,2,2611533.2,1267752.5,47.560383,7.591875,low,,kb
 1841-B-KB-20,1841,Schafgäßlein,20,20,HGB_1_179_007;HGB_1_179_008;HGB_1_179_009,"Schafgässlein 1 | Schafgässlein 1, 3, 5 | Schafgässlein 1, 3, 5, 7",old_no_multi,3,2611563.0,1267761.1,47.560460,7.592271,medium,,kb
 1841-B-KB-21,1841,Schafgäßlein,21,21,HGB_1_179_008;HGB_1_179_009;HGB_1_179_010,"Schafgässlein 1, 3, 5 | Schafgässlein 1, 3, 5, 7 | Schafgässlein 3",old_no_multi,3,2611565.8,1267762.5,47.560472,7.592309,medium,,kb
@@ -2112,16 +2112,16 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1841-B-KB-393,1841,Krempergasse,393,393,HGB_1_066_025,Greifengasse 15,old_no,1,2611527.0,1267831.8,47.561096,7.591794,high,,kb
 1841-B-KB-394,1841,Krempergasse,394,394,HGB_1_066_026,Greifengasse 17,old_no,1,2611532.1,1267835.0,47.561125,7.591863,high,,kb
 1841-B-KB-395,1841,Krempergasse,395,395,HGB_1_145_009,Ochsengasse 1,old_no,1,2611537.8,1267841.6,47.561184,7.591939,high,,kb
-1841-B-KB-396,1841,Krempergasse,396,396,HGB_1_225_013,Utengasse 3,old_no,1,2611565.8,1267820.9,47.560998,7.592310,high,,kb
-1841-B-KB-397,1841,Krempergasse,397,397,HGB_1_225_048,Utengasse 2,old_no,1,2611559.4,1267812.5,47.560922,7.592224,high,,kb
-1841-B-KB-398,1841,Krempergasse,398,398,HGB_1_225_049,Utengasse 4,old_no,1,2611562.3,1267804.8,47.560853,7.592262,high,,kb
-1841-B-KB-399,1841,Krempergasse,399,399,HGB_1_225_050,Utengasse 6,old_no,1,2611566.5,1267800.1,47.560811,7.592319,high,,kb
-1841-B-KB-400,1841,Krempergasse,400,400,HGB_1_225_017,"Utengasse 5, 7",old_no,1,2611581.9,1267813.6,47.560932,7.592524,high,,kb
-1841-B-KB-401,1841,Krempergasse,401,401,HGB_1_225_051,Utengasse 8,old_no,1,2611569.4,1267796.2,47.560775,7.592357,high,,kb
-1841-B-KB-402,1841,Krempergasse,402,402,HGB_1_159_031,Rheingasse 13 u. Utengasse 10,old_no,1,2611522.7,1267765.7,47.560501,7.591736,high,,kb
-1841-B-KB-403,1841,Krempergasse,403,403,HGB_1_225_052,Utengasse 12,old_no,1,2611575.8,1267787.5,47.560697,7.592442,high,,kb
-1841-B-KB-404,1841,Krempergasse,404,404,,,,0,,,,,,,kb
-1841-B-KB-405,1841,Krempergasse,405,405,HGB_1_225_053,Utengasse 16,old_no,1,2611582.4,1267778.4,47.560615,7.592529,high,,kb
+1841-B-KB-396,1841,Utengasse,396,396,HGB_1_225_013,Utengasse 3,old_no,1,2611565.8,1267820.9,47.560998,7.592310,high,,kb
+1841-B-KB-397,1841,Utengasse,397,397,HGB_1_225_048,Utengasse 2,old_no,1,2611559.4,1267812.5,47.560922,7.592224,high,,kb
+1841-B-KB-398,1841,Utengasse,398,398,HGB_1_225_049,Utengasse 4,old_no,1,2611562.3,1267804.8,47.560853,7.592262,high,,kb
+1841-B-KB-399,1841,Utengasse,399,399,HGB_1_225_050,Utengasse 6,old_no,1,2611566.5,1267800.1,47.560811,7.592319,high,,kb
+1841-B-KB-400,1841,Utengasse,400,400,HGB_1_225_017,"Utengasse 5, 7",old_no,1,2611581.9,1267813.6,47.560932,7.592524,high,,kb
+1841-B-KB-401,1841,Utengasse,401,401,HGB_1_225_051,Utengasse 8,old_no,1,2611569.4,1267796.2,47.560775,7.592357,high,,kb
+1841-B-KB-402,1841,Utengasse,402,402,HGB_1_159_031,Rheingasse 13 u. Utengasse 10,old_no,1,2611522.7,1267765.7,47.560501,7.591736,high,,kb
+1841-B-KB-403,1841,Utengasse,403,403,HGB_1_225_052,Utengasse 12,old_no,1,2611575.8,1267787.5,47.560697,7.592442,high,,kb
+1841-B-KB-404,1841,Utengasse,404,404,,,,0,,,,,,,kb
+1841-B-KB-405,1841,Utengasse,405,405,HGB_1_225_053,Utengasse 16,old_no,1,2611582.4,1267778.4,47.560615,7.592529,high,,kb
 1841-B-KB-406,1841,Schafgäßlein,406,406,HGB_1_225_018,Utengasse 11,old_no,1,2611605.8,1267763.4,47.560480,7.592839,high,,kb
 1841-B-KB-407u,1841,Utengasse,407u,407u,HGB_1_225_054,Utengasse 18,old_no_base,1,2611591.6,1267762.4,47.560471,7.592652,low,,kb
 1841-B-KB-409,1841,Utengasse,409,409,HGB_1_225_018;HGB_1_225_019;HGB_1_225_020,"Utengasse 11 | Utengasse 11, 13, 15 | Utengasse 11, 15",old_no_multi,3,2611616.3,1267750.2,47.560361,7.592979,medium,,kb
@@ -2234,18 +2234,18 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-100,1850,St. Johann-Schwibbogen,100,100,HGB_1_028_038,Blumenrain 21,old_no,1,2611136.5,1267835.7,47.561138,7.586607,high,,gb
 1850-B-GB-101,1850,St. Johann-Schwibbogen,101,101,HGB_1_147_027,Petersgasse 2,old_no,1,2611141.8,1267831.4,47.561099,7.586676,high,,gb
 1850-B-GB-102,1850,St. Johann-Schwibbogen,102,102,HGB_1_028_067,Blumenrain 26,old_no,1,2611150.3,1267840.1,47.561177,7.586790,high,,gb
-1850-B-GB-103,1850,St. Johann-Schwibbogen,103,103,HGB_1_028_066,Blumenrain 24,old_no,1,2611153.5,1267836.7,47.561147,7.586832,high,,gb
-1850-B-GB-104,1850,St. Johann-Schwibbogen,104,104,HGB_1_028_037,"Blumenrain 17, 19",old_no,1,2611161.1,1267810.6,47.560912,7.586933,high,,gb
-1850-B-GB-105,1850,St. Johann-Schwibbogen,105,105,HGB_1_028_063;HGB_1_028_065,"Blumenrain 22 | Blumenrain 20, 22",old_no_multi,2,2611170.4,1267823.9,47.561031,7.587056,medium,,gb
-1850-B-GB-106,1850,St. Johann-Schwibbogen,106,106,HGB_1_028_062;HGB_1_028_065,"Blumenrain 20 | Blumenrain 20, 22",old_no_multi,2,2611172.8,1267821.5,47.561010,7.587088,medium,,gb
-1850-B-GB-107,1850,St. Johann-Schwibbogen,107,107,HGB_1_028_060;HGB_1_028_061,"Blumenrain 18 | Blumenrain 14, 16, 18",old_no_multi,2,2611181.9,1267811.5,47.560920,7.587210,medium,,gb
-1850-B-GB-108,1850,St. Johann-Schwibbogen,108,108,HGB_1_002_069;HGB_1_028_059;HGB_1_028_061,"Aeschenvorstadt 63, 65, 67 | Blumenrain 16 | Blumenrain 14, 16, 18",old_no_multi,3,2611355.6,1267482.4,47.557956,7.589509,medium,,gb
-1850-B-GB-109,1850,St. Johann-Schwibbogen,109,109,HGB_1_002_069;HGB_1_028_058;HGB_1_028_061,"Aeschenvorstadt 63, 65, 67 | Blumenrain 14 | Blumenrain 14, 16, 18",old_no_multi,3,2611356.8,1267480.8,47.557942,7.589524,medium,,gb
-1850-B-GB-110,1850,St. Johann-Schwibbogen,110,110,HGB_1_002_069;HGB_1_028_034,"Aeschenvorstadt 63, 65, 67 | Blumenrain 15",old_no_multi,2,2611432.9,1267315.2,47.556452,7.590531,medium,,gb
-1850-B-GB-111,1850,St. Johann-Schwibbogen,111,111,HGB_1_028_057,Blumenrain 12,old_no,1,2611191.5,1267796.8,47.560787,7.587336,high,,gb
-1850-B-GB-112,1850,St. Johann-Schwibbogen,112,112,HGB_1_151_019,"Pfluggässlein 8, 10",old_no,1,2611349.8,1267271.6,47.556061,7.589426,high,,gb
-1850-B-GB-113,1850,St. Johann-Schwibbogen,113,113,HGB_1_028_055,Blumenrain 10,old_no,1,2611198.2,1267783.0,47.560663,7.587425,high,,gb
-1850-B-GB-114,1850,St. Johann-Schwibbogen,114,114,HGB_1_028_033,Blumenrain Theil von 13 neben Spiegelgasse,old_no,1,2611181.6,1267786.3,47.560693,7.587205,high,,gb
+1850-B-GB-103,1850,Blumenrain,103,103,HGB_1_028_066,Blumenrain 24,old_no,1,2611153.5,1267836.7,47.561147,7.586832,high,,gb
+1850-B-GB-104,1850,Blumenrain,104,104,HGB_1_028_037,"Blumenrain 17, 19",old_no,1,2611161.1,1267810.6,47.560912,7.586933,high,,gb
+1850-B-GB-105,1850,Blumenrain,105,105,HGB_1_028_063;HGB_1_028_065,"Blumenrain 22 | Blumenrain 20, 22",old_no_multi,2,2611170.4,1267823.9,47.561031,7.587056,medium,,gb
+1850-B-GB-106,1850,Blumenrain,106,106,HGB_1_028_062;HGB_1_028_065,"Blumenrain 20 | Blumenrain 20, 22",old_no_multi,2,2611172.8,1267821.5,47.561010,7.587088,medium,,gb
+1850-B-GB-107,1850,Blumenrain,107,107,HGB_1_028_060;HGB_1_028_061,"Blumenrain 18 | Blumenrain 14, 16, 18",old_no_multi,2,2611181.9,1267811.5,47.560920,7.587210,medium,,gb
+1850-B-GB-108,1850,Blumenrain,108,108,HGB_1_002_069;HGB_1_028_059;HGB_1_028_061,"Aeschenvorstadt 63, 65, 67 | Blumenrain 16 | Blumenrain 14, 16, 18",old_no_multi,3,2611355.6,1267482.4,47.557956,7.589509,medium,,gb
+1850-B-GB-109,1850,Blumenrain,109,109,HGB_1_002_069;HGB_1_028_058;HGB_1_028_061,"Aeschenvorstadt 63, 65, 67 | Blumenrain 14 | Blumenrain 14, 16, 18",old_no_multi,3,2611356.8,1267480.8,47.557942,7.589524,medium,,gb
+1850-B-GB-110,1850,Blumenrain,110,110,HGB_1_002_069;HGB_1_028_034,"Aeschenvorstadt 63, 65, 67 | Blumenrain 15",old_no_multi,2,2611432.9,1267315.2,47.556452,7.590531,medium,,gb
+1850-B-GB-111,1850,Blumenrain,111,111,HGB_1_028_057,Blumenrain 12,old_no,1,2611191.5,1267796.8,47.560787,7.587336,high,,gb
+1850-B-GB-112,1850,Blumenrain,112,112,HGB_1_151_019,"Pfluggässlein 8, 10",old_no,1,2611349.8,1267271.6,47.556061,7.589426,high,,gb
+1850-B-GB-113,1850,Blumenrain,113,113,HGB_1_028_055,Blumenrain 10,old_no,1,2611198.2,1267783.0,47.560663,7.587425,high,,gb
+1850-B-GB-114,1850,Blumenrain,114,114,HGB_1_028_033,Blumenrain Theil von 13 neben Spiegelgasse,old_no,1,2611181.6,1267786.3,47.560693,7.587205,high,,gb
 1850-B-GB-115,1850,Blumenplatz,115,115,HGB_1_028_051,Blumenrain 8,old_no,1,2611211.7,1267755.3,47.560414,7.587604,high,,gb
 1850-B-GB-116,1850,Blumenplatz,116,116,HGB_1_028_023;HGB_1_199_008,Blumenrain 11 | Spiegelgasse 1,old_no_multi,2,2611185.5,1267766.5,47.560514,7.587256,medium,,gb
 1850-B-GB-117,1850,Blumenplatz,117,117,HGB_1_028_022;HGB_1_199_009;HGB_1_199_010,"Blumenrain 9 | Spiegelgasse 3 | Spiegelgasse 3, 5, 7",old_no_multi,3,2611181.3,1267759.1,47.560448,7.587200,medium,,gb
@@ -2257,10 +2257,10 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-122,1850,Blumenplatz,122,122,HGB_1_028_047,Blumenrain / Schifflände 6,old_no,1,2611249.9,1267714.8,47.560049,7.588110,high,,gb
 1850-B-GB-123,1850,Blumenplatz,123,123,HGB_1_028_048,Blumenrain 2,old_no,1,2611223.1,1267723.9,47.560131,7.587753,high,,gb
 1850-B-GB-124,1850,Blumenplatz,124,124,HGB_1_181_034;HGB_1_181_035,"Schifflände 8, 10 und Blumenrain 2 | Schifflände 10",old_no_multi,2,2611225.0,1267717.0,47.560069,7.587779,medium,,gb
-1850-B-GB-125,1850,Blumenplatz,125,125,HGB_1_181_022;HGB_1_181_023,"Schifflände 7a u. 7/9 | Schifflände 7, 9",old_no_multi,2,2611229.8,1267695.4,47.559874,7.587842,medium,,gb
-1850-B-GB-A-125,1850,Blumenplatz,A 125,A 125,HGB_1_181_022;HGB_1_181_023,"Schifflände 7a u. 7/9 | Schifflände 7, 9",old_no_base,2,2611229.8,1267695.4,47.559874,7.587842,low,,gb
-1850-B-GB-126,1850,Blumenplatz,126,126,HGB_1_181_025;HGB_1_181_026;HGB_1_181_034,"Schifflände 6 | Schifflände 8 | Schifflände 8, 10 und Blumenrain 2",old_no_multi,3,2611237.3,1267713.6,47.560038,7.587943,medium,,gb
-1850-B-GB-127,1850,Blumenplatz,127,127,HGB_1_106_014,Kronengasse 2,old_no,1,2611237.4,1267683.8,47.559770,7.587943,high,,gb
+1850-B-GB-125,1850,Neue Straße,125,125,HGB_1_181_022;HGB_1_181_023,"Schifflände 7a u. 7/9 | Schifflände 7, 9",old_no_multi,2,2611229.8,1267695.4,47.559874,7.587842,medium,,gb
+1850-B-GB-A-125,1850,Neue Straße,A 125,A 125,HGB_1_181_022;HGB_1_181_023,"Schifflände 7a u. 7/9 | Schifflände 7, 9",old_no_base,2,2611229.8,1267695.4,47.559874,7.587842,low,,gb
+1850-B-GB-126,1850,Neue Straße,126,126,HGB_1_181_025;HGB_1_181_026;HGB_1_181_034,"Schifflände 6 | Schifflände 8 | Schifflände 8, 10 und Blumenrain 2",old_no_multi,3,2611237.3,1267713.6,47.560038,7.587943,medium,,gb
+1850-B-GB-127,1850,Neue Straße,127,127,HGB_1_106_014,Kronengasse 2,old_no,1,2611237.4,1267683.8,47.559770,7.587943,high,,gb
 1850-B-GB-128,1850,Kronengasse,128,128,HGB_1_106_015;HGB_1_181_034,"Kronengasse 4 | Schifflände 8, 10 und Blumenrain 2",old_no_multi,2,2611230.0,1267697.4,47.559893,7.587845,medium,,gb
 1850-B-GB-129,1850,Kronengasse,129,129,HGB_1_106_016,Kronengasse 6,old_no,1,2611228.2,1267673.5,47.559678,7.587820,high,,gb
 1850-B-GB-130,1850,Kronengasse,130,130,HGB_1_106_017,Kronengasse 8,old_no,1,2611223.4,1267668.3,47.559631,7.587757,high,,gb
@@ -2327,7 +2327,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-189,1850,Herbergberg,189,189,HGB_1_146_032,Petersberg 21,old_no,1,2611128.1,1267682.2,47.559758,7.586490,high,,gb
 1850-B-GB-190,1850,Herbergberg,190,190,HGB_1_146_033,Petersberg 23,old_no,1,2611123.4,1267686.6,47.559797,7.586428,high,,gb
 1850-B-GB-191,1850,Herbergberg,191,191,HGB_1_146_034,Petersberg 25,old_no,1,2611118.7,1267691.0,47.559837,7.586366,high,,gb
-1850-B-GB-191,1850,Herbergberg,191,191,HGB_1_146_034,Petersberg 25,old_no,1,2611118.7,1267691.0,47.559837,7.586366,high,,gb
+1850-B-GB-191-2,1850,Herbergberg,191,191,HGB_1_146_034,Petersberg 25,old_no,1,2611118.7,1267691.0,47.559837,7.586366,high,,gb
 1850-B-GB-192,1850,Herbergberg,192,192,HGB_1_146_038,Petersberg 29,old_no,1,2611122.8,1267716.7,47.560068,7.586421,high,,gb
 1850-B-GB-193,1850,Herbergberg,193,193,HGB_1_146_059,Petersberg 34,old_no,1,2611140.8,1267699.6,47.559914,7.586660,high,,gb
 1850-B-GB-194,1850,Herbergberg,194,194,HGB_1_146_060;HGB_1_146_061,"Petersberg 36, 40 | Petersberg 36, 40, unterer Theil",old_no_multi,2,2611143.6,1267703.2,47.559946,7.586697,medium,,gb
@@ -2354,16 +2354,16 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-215,1850,Im Winkel,215,215,,,no_location,0,,,,,,,gb
 1850-B-GB-217,1850,Im Winkel,217,217,HGB_1_147_043;HGB_1_147_044,"Petersgasse 20 | Petersgasse 20, 22",old_no_multi,2,2611088.9,1267814.7,47.560950,7.585973,medium,,gb
 1850-B-GB-218,1850,Im Winkel,218,218,HGB_1_147_044;HGB_1_147_045,"Petersgasse 20, 22 | Petersgasse 22",old_no_multi,2,2611094.9,1267812.4,47.560929,7.586053,medium,,gb
-1850-B-GB-219,1850,Im Winkel,219,219,HGB_1_147_046;HGB_1_147_049,"Petersgasse 24, 26, 28, 30 | Petersgasse 26",old_no_multi,2,2611114.7,1267796.8,47.560788,7.586316,medium,,gb
-1850-B-GB-220,1850,Im Winkel,220,220,HGB_1_147_012,Petersgasse 5,old_no,1,2611127.2,1267794.0,47.560763,7.586481,high,,gb
-1850-B-GB-221,1850,Im Winkel,221,221,HGB_1_147_013,Petersgasse 7,old_no,1,2611126.5,1267782.0,47.560655,7.586472,high,,gb
-1850-B-GB-222,1850,Im Winkel,222,222,HGB_1_147_046;HGB_1_147_047;HGB_1_147_048,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28 | Petersgasse 24, 28, 30",old_no_multi,3,2611114.6,1267796.5,47.560785,7.586315,medium,,gb
-1850-B-GB-223,1850,Im Winkel,223,223,HGB_1_147_046;HGB_1_147_048;HGB_1_147_050,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28, 30 | Petersgasse 30",old_no_multi,3,2611101.9,1267796.4,47.560785,7.586146,medium,,gb
-1850-B-GB-224,1850,Im Winkel,224,224,HGB_1_147_051,"Petersgasse 32, 34",old_no,1,2611111.4,1267773.4,47.560578,7.586271,high,,gb
-1850-B-GB-225,1850,Im Winkel,225,225,HGB_1_147_014;HGB_1_147_015,"Petersgasse 9 | Petersgasse 9, 11",old_no_multi,2,2611124.2,1267768.8,47.560537,7.586441,medium,,gb
-1850-B-GB-226,1850,Im Winkel,226,226,HGB_1_147_015;HGB_1_147_016,"Petersgasse 9, 11 | Petersgasse 11",old_no_multi,2,2611123.6,1267765.8,47.560509,7.586434,medium,,gb
-1850-B-GB-227,1850,Im Winkel,227,227,HGB_1_147_018,"Petersgasse 13, 15",old_no,1,2611122.1,1267755.6,47.560417,7.586413,high,,gb
-1850-B-GB-228,1850,Im Winkel,228,228,HGB_1_147_053,"Petersgasse 36, 38",old_no,1,2611109.1,1267744.9,47.560322,7.586241,high,,gb
+1850-B-GB-219,1850,Schwarze Pfahlgasse,219,219,HGB_1_147_046;HGB_1_147_049,"Petersgasse 24, 26, 28, 30 | Petersgasse 26",old_no_multi,2,2611114.7,1267796.8,47.560788,7.586316,medium,,gb
+1850-B-GB-220,1850,Schwarze Pfahlgasse,220,220,HGB_1_147_012,Petersgasse 5,old_no,1,2611127.2,1267794.0,47.560763,7.586481,high,,gb
+1850-B-GB-221,1850,Schwarze Pfahlgasse,221,221,HGB_1_147_013,Petersgasse 7,old_no,1,2611126.5,1267782.0,47.560655,7.586472,high,,gb
+1850-B-GB-222,1850,Schwarze Pfahlgasse,222,222,HGB_1_147_046;HGB_1_147_047;HGB_1_147_048,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28 | Petersgasse 24, 28, 30",old_no_multi,3,2611114.6,1267796.5,47.560785,7.586315,medium,,gb
+1850-B-GB-223,1850,Schwarze Pfahlgasse,223,223,HGB_1_147_046;HGB_1_147_048;HGB_1_147_050,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28, 30 | Petersgasse 30",old_no_multi,3,2611101.9,1267796.4,47.560785,7.586146,medium,,gb
+1850-B-GB-224,1850,Schwarze Pfahlgasse,224,224,HGB_1_147_051,"Petersgasse 32, 34",old_no,1,2611111.4,1267773.4,47.560578,7.586271,high,,gb
+1850-B-GB-225,1850,Schwarze Pfahlgasse,225,225,HGB_1_147_014;HGB_1_147_015,"Petersgasse 9 | Petersgasse 9, 11",old_no_multi,2,2611124.2,1267768.8,47.560537,7.586441,medium,,gb
+1850-B-GB-226,1850,Schwarze Pfahlgasse,226,226,HGB_1_147_015;HGB_1_147_016,"Petersgasse 9, 11 | Petersgasse 11",old_no_multi,2,2611123.6,1267765.8,47.560509,7.586434,medium,,gb
+1850-B-GB-227,1850,Schwarze Pfahlgasse,227,227,HGB_1_147_018,"Petersgasse 13, 15",old_no,1,2611122.1,1267755.6,47.560417,7.586413,high,,gb
+1850-B-GB-228,1850,Schwarze Pfahlgasse,228,228,HGB_1_147_053,"Petersgasse 36, 38",old_no,1,2611109.1,1267744.9,47.560322,7.586241,high,,gb
 1850-B-GB-229,1850,Oberer Herbergberg,229,229,HGB_1_147_054,Petersgasse,old_no_multi,1,2611096.2,1267720.9,47.560106,7.586068,medium,,gb
 1850-B-GB-230,1850,Oberer Herbergberg,230,230,HGB_1_146_037,Petersberg 27,old_no,1,2611111.8,1267697.8,47.559898,7.586274,high,,gb
 1850-B-GB-231,1850,Oberer Herbergberg,231,231,HGB_1_147_056;HGB_1_147_057,"Petersgasse 40, 42 | Petersgasse 40, 42, 44",old_no_multi,2,2611089.0,1267684.9,47.559783,7.585972,medium,,gb
@@ -2374,12 +2374,12 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-236,1850,Oberer Herbergberg,236,236,HGB_1_147_070,Petersgasse 50,old_no,1,2611066.2,1267658.4,47.559545,7.585668,high,,gb
 1850-B-GB-237,1850,Oberer Herbergberg,237,237,HGB_1_149_028,Peterskirchplatz 14,old_no,1,2611065.0,1267655.1,47.559515,7.585652,high,,gb
 1850-B-GB-238,1850,Oberer Herbergberg,238,238,HGB_1_147_072,Petersgasse 54,old_no,1,2611064.7,1267650.4,47.559472,7.585647,high,,gb
-1850-B-GB-239,1850,Oberer Herbergberg,239,239,HGB_1_149_015;HGB_1_149_027,"Peterskirchplatz 13 | Peterskirchplatz 12, 13",old_no_multi,2,2611045.3,1267652.6,47.559493,7.585390,medium,,gb
-1850-B-GB-240,1850,Oberer Herbergberg,240,240,HGB_1_149_026;HGB_1_149_027,"Peterskirchplatz 12 | Peterskirchplatz 12, 13",old_no_multi,2,2611043.2,1267652.9,47.559495,7.585362,medium,,gb
-1850-B-GB-241,1850,Oberer Herbergberg,241,241,HGB_1_149_025,Peterskirchplatz 10,old_no,1,2611028.2,1267653.9,47.559505,7.585163,high,,gb
-1850-B-GB-A-242,1850,Oberer Herbergberg,A 242,A 242,HGB_1_149_014,Peterskirchplatz 9,old_no_base,1,2611016.0,1267657.2,47.559534,7.585001,low,,gb
-1850-B-GB-B-242,1850,Oberer Herbergberg,B 242,B 242,HGB_1_149_014,Peterskirchplatz 9,old_no_base,1,2611016.0,1267657.2,47.559534,7.585001,low,,gb
-1850-B-GB-243,1850,Oberer Herbergberg,243,243,HGB_1_095_025;HGB_1_149_024,"Kellergässlein 4 laut Grundbuchplan, 6 laut Adressbuch von 1862 | Peterskirchplatz 8",old_no_multi,2,2611053.9,1267644.9,47.559423,7.585504,medium,,gb
+1850-B-GB-239,1850,Kirchgäßlein,239,239,HGB_1_149_015;HGB_1_149_027,"Peterskirchplatz 13 | Peterskirchplatz 12, 13",old_no_multi,2,2611045.3,1267652.6,47.559493,7.585390,medium,,gb
+1850-B-GB-240,1850,Kirchgäßlein,240,240,HGB_1_149_026;HGB_1_149_027,"Peterskirchplatz 12 | Peterskirchplatz 12, 13",old_no_multi,2,2611043.2,1267652.9,47.559495,7.585362,medium,,gb
+1850-B-GB-241,1850,Kirchgäßlein,241,241,HGB_1_149_025,Peterskirchplatz 10,old_no,1,2611028.2,1267653.9,47.559505,7.585163,high,,gb
+1850-B-GB-A-242,1850,Kirchgäßlein,A 242,A 242,HGB_1_149_014,Peterskirchplatz 9,old_no_base,1,2611016.0,1267657.2,47.559534,7.585001,low,,gb
+1850-B-GB-B-242,1850,Kirchgäßlein,B 242,B 242,HGB_1_149_014,Peterskirchplatz 9,old_no_base,1,2611016.0,1267657.2,47.559534,7.585001,low,,gb
+1850-B-GB-243,1850,Kirchgäßlein,243,243,HGB_1_095_025;HGB_1_149_024,"Kellergässlein 4 laut Grundbuchplan, 6 laut Adressbuch von 1862 | Peterskirchplatz 8",old_no_multi,2,2611053.9,1267644.9,47.559423,7.585504,medium,,gb
 1850-B-GB-244,1850,Kaltkellergäßlein,244,244,HGB_1_095_025,"Kellergässlein 4 laut Grundbuchplan, 6 laut Adressbuch von 1862",old_no,1,2611106.4,1267639.1,47.559371,7.586201,high,,gb
 1850-B-GB-245,1850,Kaltkellergäßlein,245,245,HGB_1_095_008;HGB_1_095_009;HGB_1_095_010;HGB_1_095_011;HGB_1_095_012,"Kellergässlein Theil von 7, Wohnhaus | Kellergässlein Theil von 7, Keller n | Kellergässlein Theil von 7, Keller m",old_no_multi,16,2611090.8,1267635.8,47.559341,7.585994,medium,,gb
 1850-B-GB-246,1850,Bei St. Peter,246,246,HGB_1_149_008;HGB_1_149_009,"Peterskirchplatz 1 u. 3 | Peterskirchplatz 1, 2, 3",old_no_multi,2,2611070.8,1267620.2,47.559200,7.585728,medium,,gb
@@ -2542,9 +2542,9 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-A-421,1850,Heuberg,A 421,A 421,HGB_1_062_024,Gemsberg 11,old_no_base,1,2611131.5,1267288.8,47.556220,7.586527,low,,gb
 1850-B-GB-B-421,1850,Heuberg,B 421,B 421,HGB_1_062_024,Gemsberg 11,old_no_base,1,2611131.5,1267288.8,47.556220,7.586527,low,,gb
 1850-B-GB-A-432,1850,Heuberg,A 432,A 432,HGB_1_078_061,Heuberg 34,old_no_base,1,2611161.9,1267253.4,47.555900,7.586930,low,,gb
-1850-B-GB-434,1850,Heuberg,434,434,HGB_1_078_055;HGB_1_078_057,"Heuberg 26, 28, 30 | Heuberg 30",old_no_multi,2,2611124.6,1267263.0,47.555988,7.586434,medium,,gb
-1850-B-GB-A-434,1850,Heuberg,A 434,A 434,HGB_1_078_055;HGB_1_078_057,"Heuberg 26, 28, 30 | Heuberg 30",old_no_base,2,2611124.6,1267263.0,47.555988,7.586434,low,,gb
-1850-B-GB-B-434,1850,Heuberg,B 434,B 434,HGB_1_078_055;HGB_1_078_057,"Heuberg 26, 28, 30 | Heuberg 30",old_no_base,2,2611124.6,1267263.0,47.555988,7.586434,low,,gb
+1850-B-GB-434,1850,St. Leonhards-Graben,434,434,HGB_1_078_055;HGB_1_078_057,"Heuberg 26, 28, 30 | Heuberg 30",old_no_multi,2,2611124.6,1267263.0,47.555988,7.586434,medium,,gb
+1850-B-GB-A-434,1850,St. Leonhards-Graben,A 434,A 434,HGB_1_078_055;HGB_1_078_057,"Heuberg 26, 28, 30 | Heuberg 30",old_no_base,2,2611124.6,1267263.0,47.555988,7.586434,low,,gb
+1850-B-GB-B-434,1850,St. Leonhards-Graben,B 434,B 434,HGB_1_078_055;HGB_1_078_057,"Heuberg 26, 28, 30 | Heuberg 30",old_no_base,2,2611124.6,1267263.0,47.555988,7.586434,low,,gb
 1850-B-GB-435,1850,Spießhofgasse,435,435,HGB_1_078_053;HGB_1_078_054;HGB_1_078_055,"Heuberg 26 | Heuberg 26, 28 | Heuberg 26, 28, 30",old_no_multi,3,2611115.5,1267277.1,47.556114,7.586313,medium,,gb
 1850-B-GB-436,1850,Spießhofgasse,436,436,HGB_1_078_052,Heuberg 24,old_no,1,2611101.4,1267282.6,47.556164,7.586126,high,,gb
 1850-B-GB-437,1850,Spießhofgasse,437,437,HGB_1_078_051,Heuberg 22,old_no,1,2611092.4,1267286.6,47.556201,7.586007,high,,gb
@@ -2675,7 +2675,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-559,1850,St. Peters-Stiftsgasse,559,559,HGB_1_217_009,Stiftsgasse 5,old_no,1,2611017.7,1267567.1,47.558724,7.585021,high,,gb
 1850-B-GB-560,1850,St. Peters-Stiftsgasse,560,560,,,no_location,0,,,,,,,gb
 1850-B-GB-561,1850,Graben,561,561,HGB_1_217_012,Stiftsgasse 7,old_no_multi,1,2611004.4,1267553.2,47.558600,7.584844,medium,,gb
-1850-B-GB-561,1850,Graben,561,561,HGB_1_217_012,Stiftsgasse 7,old_no_multi,1,2611004.4,1267553.2,47.558600,7.584844,medium,,gb
+1850-B-GB-561-2,1850,Graben,561,561,HGB_1_217_012,Stiftsgasse 7,old_no_multi,1,2611004.4,1267553.2,47.558600,7.584844,medium,,gb
 1850-B-GB-562,1850,Graben,562,562,HGB_1_217_015,Stiftsgasse 9,old_no,1,2611002.2,1267569.4,47.558745,7.584815,high,,gb
 1850-B-GB-563,1850,Graben,563,563,HGB_1_148_016;HGB_1_217_016,Petersgraben 31 | Stiftsgasse 11,old_no_multi,2,2610993.9,1267582.6,47.558864,7.584705,medium,,gb
 1850-B-GB-564,1850,Graben,564,564,HGB_1_217_017,Stiftsgasse 13 (= Petersgraben 29),old_no_multi,1,2611003.8,1267595.7,47.558982,7.584837,medium,,gb
@@ -2698,10 +2698,10 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-581,1850,Schneidergasse,581,581,HGB_1_184_044;HGB_1_184_047;HGB_1_184_046,"Schneidergasse 12, 14, 16, Andreasplatz 17 | Schneidergasse 16, Andreasplatz 17 | Schneidergasse 16",old_no_multi,3,2611142.7,1267516.3,47.558265,7.586681,medium,,gb
 1850-B-GB-582,1850,Schneidergasse,582,582,HGB_1_184_048;HGB_1_184_051,"Schneidergasse 18 | Schneidergasse 18, abgebrochen",old_no_multi,2,2611144.6,1267508.9,47.558199,7.586706,medium,,gb
 1850-B-GB-584,1850,Schneidergasse,584,584,HGB_1_013_006,Andreasplatz 1,old_no,1,2611139.6,1267496.5,47.558087,7.586640,high,,gb
-1850-B-GB-585,1850,Schneidergasse,585,585,HGB_1_013_014;HGB_1_184_044;HGB_1_184_047,"Andreasplatz 17 | Schneidergasse 12, 14, 16, Andreasplatz 17 | Schneidergasse 16, Andreasplatz 17",old_no_multi,3,2611139.5,1267515.9,47.558262,7.586638,medium,,gb
-1850-B-GB-586,1850,Schneidergasse,586,586,HGB_1_013_013,Andreasplatz 16,old_no,1,2611130.3,1267515.2,47.558256,7.586516,high,,gb
-1850-B-GB-587,1850,Schneidergasse,587,587,HGB_1_013_012,Andreasplatz 15,old_no,1,2611122.1,1267515.9,47.558262,7.586407,high,,gb
-1850-B-GB-588,1850,Schneidergasse,588,588,HGB_1_013_011,Andreasplatz 14,old_no,1,2611109.8,1267517.6,47.558277,7.586244,high,,gb
+1850-B-GB-585,1850,St. Andreasplatz,585,585,HGB_1_013_014;HGB_1_184_044;HGB_1_184_047,"Andreasplatz 17 | Schneidergasse 12, 14, 16, Andreasplatz 17 | Schneidergasse 16, Andreasplatz 17",old_no_multi,3,2611139.5,1267515.9,47.558262,7.586638,medium,,gb
+1850-B-GB-586,1850,St. Andreasplatz,586,586,HGB_1_013_013,Andreasplatz 16,old_no,1,2611130.3,1267515.2,47.558256,7.586516,high,,gb
+1850-B-GB-587,1850,St. Andreasplatz,587,587,HGB_1_013_012,Andreasplatz 15,old_no,1,2611122.1,1267515.9,47.558262,7.586407,high,,gb
+1850-B-GB-588,1850,St. Andreasplatz,588,588,HGB_1_013_011,Andreasplatz 14,old_no,1,2611109.8,1267517.6,47.558277,7.586244,high,,gb
 1850-B-GB-589,1850,Schneidergasse,589,589,HGB_1_184_053;HGB_1_184_054,"Schneidergasse 20 | Schneidergasse 20, 22 u. Imbergässlein 1, 3, 5, 7",old_no_multi,2,2611138.3,1267489.2,47.558022,7.586622,medium,,gb
 1850-B-GB-590,1850,Schneidergasse,590,590,HGB_1_184_055,Schneidergasse 22,old_no,1,2611144.3,1267481.2,47.557949,7.586701,high,,gb
 1850-B-GB-591,1850,Schneidergasse,591,591,HGB_1_184_054;HGB_1_184_057,"Schneidergasse 20, 22 u. Imbergässlein 1, 3, 5, 7 | Schneidergasse 24",old_no_multi,2,2611138.5,1267481.3,47.557951,7.586624,medium,,gb
@@ -2787,14 +2787,14 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-673,1850,Gerbergasse,673,673,HGB_1_063_121,Gerbergasse 70,old_no,1,2611297.9,1267200.9,47.555426,7.588735,high,,gb
 1850-B-GB-674,1850,Gerbergasse,674,674,HGB_1_063_122,Gerbergasse 72,old_no,1,2611299.0,1267196.8,47.555389,7.588749,high,,gb
 1850-B-GB-675,1850,Gerbergasse,675,675,HGB_1_063_123,Gerbergasse 74,old_no,1,2611301.3,1267190.1,47.555329,7.588780,high,,gb
-1850-B-GB-676,1850,Gerbergasse,676,676,HGB_1_064_040,Gerbergässlein 40,old_no,1,2611271.7,1267211.1,47.555518,7.588386,high,,gb
-1850-B-GB-677,1850,Gerbergasse,677,677,HGB_1_064_031,Gerbergässlein 24,old_no,1,2611267.0,1267265.7,47.556009,7.588326,high,,gb
-1850-B-GB-678,1850,Gerbergasse,678,678,HGB_1_064_033,Gerbergässlein 26,old_no,1,2611266.3,1267260.2,47.555960,7.588316,high,,gb
-1850-B-GB-679,1850,Gerbergasse,679,679,HGB_1_064_034,Gerbergässlein 28,old_no,1,2611264.2,1267251.2,47.555879,7.588288,high,,gb
-1850-B-GB-680,1850,Gerbergasse,680,680,HGB_1_064_035,Gerbergässlein 30,old_no,1,2611263.2,1267244.6,47.555820,7.588274,high,,gb
-1850-B-GB-681,1850,Gerbergasse,681,681,HGB_1_064_038,Gerbergässlein 32,old_no,1,2611263.1,1267238.7,47.555767,7.588273,high,,gb
-1850-B-GB-682,1850,Gerbergasse,682,682,HGB_1_064_039,Gerbergässlein 34,old_no,1,2611263.4,1267234.1,47.555725,7.588278,high,,gb
-1850-B-GB-683,1850,Gerbergasse,683,683,HGB_1_115_009,Leonhardsstapfelberg 2,old_no,1,2611263.6,1267227.1,47.555662,7.588280,high,,gb
+1850-B-GB-676,1850,Hinteres Gerbergäßlein,676,676,HGB_1_064_040,Gerbergässlein 40,old_no,1,2611271.7,1267211.1,47.555518,7.588386,high,,gb
+1850-B-GB-677,1850,Hinteres Gerbergäßlein,677,677,HGB_1_064_031,Gerbergässlein 24,old_no,1,2611267.0,1267265.7,47.556009,7.588326,high,,gb
+1850-B-GB-678,1850,Hinteres Gerbergäßlein,678,678,HGB_1_064_033,Gerbergässlein 26,old_no,1,2611266.3,1267260.2,47.555960,7.588316,high,,gb
+1850-B-GB-679,1850,Hinteres Gerbergäßlein,679,679,HGB_1_064_034,Gerbergässlein 28,old_no,1,2611264.2,1267251.2,47.555879,7.588288,high,,gb
+1850-B-GB-680,1850,Hinteres Gerbergäßlein,680,680,HGB_1_064_035,Gerbergässlein 30,old_no,1,2611263.2,1267244.6,47.555820,7.588274,high,,gb
+1850-B-GB-681,1850,Hinteres Gerbergäßlein,681,681,HGB_1_064_038,Gerbergässlein 32,old_no,1,2611263.1,1267238.7,47.555767,7.588273,high,,gb
+1850-B-GB-682,1850,Hinteres Gerbergäßlein,682,682,HGB_1_064_039,Gerbergässlein 34,old_no,1,2611263.4,1267234.1,47.555725,7.588278,high,,gb
+1850-B-GB-683,1850,Hinteres Gerbergäßlein,683,683,HGB_1_115_009,Leonhardsstapfelberg 2,old_no,1,2611263.6,1267227.1,47.555662,7.588280,high,,gb
 1850-B-GB-684,1850,Stapfelberg,684,684,HGB_1_115_006,Leonhardsstapfelberg 1,old_no,1,2611265.6,1267220.8,47.555605,7.588306,high,,gb
 1850-B-GB-685,1850,Stapfelberg,685,685,HGB_1_115_007,Leonhardsstapfelberg 3,old_no,1,2611263.5,1267213.1,47.555537,7.588278,high,,gb
 1850-B-GB-686,1850,Stapfelberg,686,686,HGB_1_115_008,Leonhardsstapfelberg 5,old_no,1,2611263.5,1267207.1,47.555483,7.588277,high,,gb
@@ -2894,7 +2894,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-772,1850,Vordere Steinen-Vorstadt,772,772,HGB_1_215_066,Steinenvorstadt 20,old_no_multi,1,2611301.4,1266958.0,47.553241,7.588775,medium,,gb
 1850-B-GB-773,1850,Vordere Steinen-Vorstadt,773,773,HGB_1_215_067,Steinenvorstadt 22,old_no_multi,1,2611299.4,1266952.3,47.553190,7.588749,medium,,gb
 1850-B-GB-774,1850,Vordere Steinen-Vorstadt,774,774,HGB_1_215_068,Steinenvorstadt 24,old_no_multi,1,2611294.2,1266938.3,47.553064,7.588679,medium,,gb
-1850-B-GB-774,1850,Vordere Steinen-Vorstadt,774,774,HGB_1_215_068,Steinenvorstadt 24,old_no_multi,1,2611294.2,1266938.3,47.553064,7.588679,medium,,gb
+1850-B-GB-774-2,1850,Vordere Steinen-Vorstadt,774,774,HGB_1_215_068,Steinenvorstadt 24,old_no_multi,1,2611294.2,1266938.3,47.553064,7.588679,medium,,gb
 1850-B-GB-775,1850,Vordere Steinen-Vorstadt,775,775,HGB_1_215_069,Steinenvorstadt 26,old_no_multi,1,2611290.0,1266929.6,47.552986,7.588623,medium,,gb
 1850-B-GB-776,1850,Hinterer Bach,776,776,HGB_1_208_027,Steinenbachgässlein 20,old_no_multi,1,2611268.0,1266935.4,47.553039,7.588330,medium,,gb
 1850-B-GB-777,1850,Hinterer Bach,777,777,HGB_1_208_028,Steinenbachgässlein 22,old_no,1,2611258.9,1266923.3,47.552930,7.588209,high,,gb
@@ -2961,7 +2961,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-836,1850,Steinenbruck,836,836,HGB_1_214_054;HGB_1_214_055;HGB_1_214_056,"Steinentorstrasse 2 | Steinentorstrasse 2, 4 | Steinentorstrasse 2, 4, 6, 8",old_no_multi,3,2611349.6,1266873.5,47.552480,7.589413,medium,,gb
 1850-B-GB-837,1850,Steinenbruck,837,837,HGB_1_214_055;HGB_1_214_056;HGB_1_214_057;HGB_1_220_015,"Steinentorstrasse 2, 4 | Steinentorstrasse 2, 4, 6, 8 | Steinentorstrasse 4",old_no_multi,4,2611358.6,1266902.0,47.552737,7.589534,medium,,gb
 1850-B-GB-838,1850,Hintere Steinen-Vorstadt,838,838,HGB_1_214_056;HGB_1_214_058;HGB_1_214_059,"Steinentorstrasse 2, 4, 6, 8 | Steinentorstrasse 6 | Steinentorstrasse 6, 8",old_no_multi,3,2611358.9,1266862.1,47.552378,7.589537,medium,,gb
-1850-B-GB-839,1850,Hintere Steinen-Vorstadt,839,839,HGB_1_220_011,"Theaterstrasse 11, 15",old_no_multi,1,2611379.0,1266917.3,47.552874,7.589805,medium,,gb
+1850-B-GB-839,1850,Klosterberg,839,839,HGB_1_220_011,"Theaterstrasse 11, 15",old_no_multi,1,2611379.0,1266917.3,47.552874,7.589805,medium,,gb
 1850-B-GB-840,1850,Hintere Steinen-Vorstadt,840,840,HGB_1_214_014;HGB_1_214_015,"Steinentorstrasse 3 | Steinentorstrasse 3, 5",old_no_multi,2,2611375.3,1266846.7,47.552239,7.589754,medium,,gb
 1850-B-GB-841,1850,Hintere Steinen-Vorstadt,841,841,HGB_1_214_015;HGB_1_214_016,"Steinentorstrasse 3, 5 | Steinentorstrasse 5",old_no_multi,2,2611376.1,1266848.1,47.552252,7.589765,medium,,gb
 1850-B-GB-842,1850,Hintere Steinen-Vorstadt,842,842,HGB_1_214_017,Steinentorstrasse 7,old_no,1,2611370.0,1266839.7,47.552176,7.589683,high,,gb
@@ -3173,7 +3173,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1074,1850,Tiefe,1074,1074,HGB_1_058_084;HGB_1_058_085,"Freie Strasse 99, 101 | Freie Strasse 101",old_no_multi,2,2611516.6,1267106.7,47.554575,7.591638,medium,,gb
 1850-B-GB-1075,1850,Tiefe,1075,1075,HGB_1_058_083;HGB_1_058_084,"Freie Strasse 99 | Freie Strasse 99, 101",old_no_multi,2,2611515.6,1267109.1,47.554597,7.591624,medium,,gb
 1850-B-GB-1076,1850,Am Bäumlein,1076,1076,HGB_1_018_023,Bäumleingasse 2,old_no,1,2611515.5,1267122.6,47.554718,7.591623,high,,gb
-1850-B-GB-1076,1850,Am Bäumlein,1076,1076,HGB_1_018_023,Bäumleingasse 2,old_no,1,2611515.5,1267122.6,47.554718,7.591623,high,,gb
+1850-B-GB-1076-2,1850,Am Bäumlein,1076,1076,HGB_1_018_023,Bäumleingasse 2,old_no,1,2611515.5,1267122.6,47.554718,7.591623,high,,gb
 1850-B-GB-1077,1850,Spitalgäßlein,1077,1077,HGB_1_023_011,Barfüssergasse 4,old_no,1,2611490.2,1267114.8,47.554648,7.591287,high,,gb
 1850-B-GB-A-1077,1850,Spitalgäßlein,A 1077,A 1077,HGB_1_023_011,Barfüssergasse 4,old_no_base,1,2611490.2,1267114.8,47.554648,7.591287,low,,gb
 1850-B-GB-B-1077,1850,Spitalgäßlein,B 1077,B 1077,HGB_1_023_011,Barfüssergasse 4,old_no_base,1,2611490.2,1267114.8,47.554648,7.591287,low,,gb
@@ -3212,18 +3212,18 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1104,1850,Streitgasse,1104,1104,HGB_1_218_026,Streitgasse 16,old_no,1,2611410.3,1267181.1,47.555246,7.590227,high,,gb
 1850-B-GB-1105,1850,Streitgasse,1105,1105,HGB_1_218_027,"Streitgasse 18, Ringgässlein 3",old_no,1,2611401.6,1267193.8,47.555360,7.590112,high,,gb
 1850-B-GB-1106,1850,Streitgasse,1106,1106,HGB_1_218_028,Streitgasse 20,old_no,1,2611399.3,1267178.5,47.555223,7.590081,high,,gb
-1850-B-GB-1107,1850,Weiße Gasse und Streitgasse,1107,1107,HGB_1_218_029;HGB_1_218_030,Streitgasse 20 und 22 (Theil von Weissegasse 21) | Streitgasse 22 (Theil von Weissegasse 21),old_no_multi,2,2611389.5,1267179.6,47.555233,7.589951,medium,,gb
-1850-B-GB-1108,1850,Weiße Gasse,1108,1108,,,,0,,,,,,,gb
-1850-B-GB-1109,1850,Weiße Gasse,1109,1109,HGB_1_169_007,Ringgässlein [7],old_no,1,2611383.3,1267200.6,47.555422,7.589870,high,,gb
+1850-B-GB-1107,1850,Weiße Gasse und Streitgasse,1107,1107,HGB_1_229_024,Weisse Gasse 21,old_no,1,2611386.2,1267180.0,47.555237,7.589908,high,,gb
+1850-B-GB-1108,1850,Weiße Gasse,1108,1108,HGB_1_229_022,Weisse Gasse 19,old_no,1,2611385.7,1267190.4,47.555330,7.589901,high,,gb
+1850-B-GB-1109,1850,Weiße Gasse,1109,1109,HGB_1_229_019,Weisse Gasse 17,old_no,1,2611383.3,1267200.6,47.555422,7.589870,high,,gb
 1850-B-GB-1110,1850,Ringgäßlein,1110,1110,HGB_1_169_006,Ringgässlein 5,old_no,1,2611392.2,1267204.5,47.555457,7.589988,high,,gb
 1850-B-GB-1111,1850,Ringgäßlein,1111,1111,HGB_1_216_019;HGB_1_218_027,"Sternengasse 33 | Streitgasse 18, Ringgässlein 3",old_no_multi,2,2611465.7,1266941.9,47.553094,7.590957,medium,,gb
-1850-B-GB-1112,1850,Weiße Gasse,1112,1112,,,,0,,,,,,,gb
-1850-B-GB-1113,1850,Weiße Gasse,1113,1113,,,,0,,,,,,,gb
-1850-B-GB-1115,1850,Weiße Gasse,1115,1115,,,,0,,,,,,,gb
+1850-B-GB-1112,1850,Weiße Gasse,1112,1112,HGB_1_229_016;HGB_1_229_018,"Weisse Gasse 11, 13, 15 | Weisse Gasse 15",old_no_multi,2,2611380.2,1267213.9,47.555542,7.589829,medium,,gb
+1850-B-GB-1113,1850,Weiße Gasse,1113,1113,HGB_1_229_015;HGB_1_229_016;HGB_1_229_017,"Weisse Gasse 11, 13 | Weisse Gasse 11, 13, 15 | Weisse Gasse 13",old_no_multi,3,2611378.0,1267217.6,47.555575,7.589800,medium,,gb
+1850-B-GB-1115,1850,Weiße Gasse,1115,1115,HGB_1_229_013,Weisse Gasse 7,old_no,1,2611372.0,1267234.2,47.555724,7.589720,high,,gb
 1850-B-GB-1116,1850,Weiße Gasse,1116,1116,,,,0,,,,,,,gb
-1850-B-GB-1117,1850,Weiße Gasse,1117,1117,,,,0,,,,,,,gb
-1850-B-GB-1118,1850,Weiße Gasse,1118,1118,,,,0,,,,,,,gb
-1850-B-GB-1119,1850,Weiße Gasse,1119,1119,,,,0,,,,,,,gb
+1850-B-GB-1117,1850,Weiße Gasse,1117,1117,HGB_1_229_011;HGB_1_229_012,"Weisse Gasse 3, 5 | Weisse Gasse 5",old_no_multi,2,2611369.9,1267244.6,47.555818,7.589692,medium,,gb
+1850-B-GB-1118,1850,Weiße Gasse,1118,1118,HGB_1_229_010;HGB_1_229_011,"Weisse Gasse 3 | Weisse Gasse 3, 5",old_no_multi,2,2611368.1,1267248.3,47.555851,7.589668,medium,,gb
+1850-B-GB-1119,1850,Weiße Gasse,1119,1119,HGB_1_229_009,"Weisse Gasse Theil von 1, Ecke",old_no,1,2611362.5,1267262.1,47.555975,7.589595,high,,gb
 1850-B-GB-1120,1850,Pfluggäßlein,1120,1120,HGB_1_151_016,Pfluggässlein 4,old_no,1,2611363.9,1267276.1,47.556101,7.589614,high,,gb
 1850-B-GB-1121,1850,Pfluggäßlein,1121,1121,HGB_1_151_017,Pfluggässlein 6,old_no,1,2611357.9,1267274.0,47.556083,7.589534,high,,gb
 1850-B-GB-1122,1850,Weißgäßlein,1122,1122,HGB_1_151_018,Pfluggässlein 8,old_no,1,2611352.4,1267272.3,47.556067,7.589460,high,,gb
@@ -3235,22 +3235,22 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1128,1850,Weißgäßlein,1128,1128,HGB_1_151_011;HGB_1_151_012,"Pfluggässlein 7 | Pfluggässlein 7, 9",old_no_multi,2,2611333.2,1267260.9,47.555965,7.589205,medium,,gb
 1850-B-GB-1129,1850,Weißgäßlein,1129,1129,HGB_1_151_010,Pfluggässlein 5,old_no,1,2611338.7,1267262.0,47.555975,7.589278,high,,gb
 1850-B-GB-1130,1850,Weiße Gasse,1130,1130,HGB_1_151_008,Pfluggässlein 3,old_no,1,2611346.0,1267263.5,47.555988,7.589376,high,,gb
-1850-B-GB-1131,1850,Weiße Gasse,1131,1131,HGB_1_151_009,Pfluggässlein 3 u. Weissegasse 1131 = 2,old_no,1,2611349.9,1267260.3,47.555959,7.589428,high,,gb
-1850-B-GB-1132,1850,Weiße Gasse,1132,1132,,,,0,,,,,,,gb
-1850-B-GB-1133,1850,Weiße Gasse,1133,1133,,,,0,,,,,,,gb
-1850-B-GB-1134,1850,Weiße Gasse,1134,1134,,,,0,,,,,,,gb
-1850-B-GB-1135,1850,Weiße Gasse,1135,1135,,,,0,,,,,,,gb
-1850-B-GB-1136,1850,Weiße Gasse,1136,1136,,,,0,,,,,,,gb
-1850-B-GB-1137,1850,Weiße Gasse,1137,1137,,,,0,,,,,,,gb
-1850-B-GB-1138,1850,Weiße Gasse,1138,1138,,,,0,,,,,,,gb
-1850-B-GB-1139,1850,Weiße Gasse,1139,1139,,,,0,,,,,,,gb
-1850-B-GB-1140,1850,Weiße Gasse,1140,1140,,,,0,,,,,,,gb
-1850-B-GB-1141,1850,Weiße Gasse,1141,1141,,,,0,,,,,,,gb
-1850-B-GB-1142,1850,Weiße Gasse,1142,1142,,,,0,,,,,,,gb
-1850-B-GB-1143,1850,Weiße Gasse,1143,1143,,,,0,,,,,,,gb
+1850-B-GB-1131,1850,Weiße Gasse,1131,1131,HGB_1_151_009;HGB_1_229_026,Pfluggässlein 3 u. Weissegasse 1131 = 2 | Weisse Gasse 2,old_no_multi,2,2611351.9,1267258.7,47.555945,7.589453,medium,,gb
+1850-B-GB-1132,1850,Weiße Gasse,1132,1132,HGB_1_229_027;HGB_1_229_028,"Weisse Gasse 4 | Weisse Gasse 4, 6",old_no_multi,2,2611355.7,1267251.3,47.555878,7.589504,medium,,gb
+1850-B-GB-1133,1850,Weiße Gasse,1133,1133,HGB_1_229_028;HGB_1_229_029,"Weisse Gasse 4, 6 | Weisse Gasse 6",old_no_multi,2,2611356.6,1267249.1,47.555859,7.589515,medium,,gb
+1850-B-GB-1134,1850,Weiße Gasse,1134,1134,HGB_1_229_030,Weisse Gasse 8,old_no,1,2611358.3,1267244.1,47.555813,7.589538,high,,gb
+1850-B-GB-1135,1850,Weiße Gasse,1135,1135,HGB_1_229_031;HGB_1_229_032,"Weisse Gasse 10 | Weisse Gasse 10, 12",old_no_multi,2,2611360.4,1267239.2,47.555769,7.589567,medium,,gb
+1850-B-GB-1136,1850,Weiße Gasse,1136,1136,HGB_1_229_032;HGB_1_229_033,"Weisse Gasse 10, 12 | Weisse Gasse 12",old_no_multi,2,2611361.2,1267237.0,47.555750,7.589577,medium,,gb
+1850-B-GB-1137,1850,Weiße Gasse,1137,1137,HGB_1_229_034,Weisse Gasse 14,old_no,1,2611363.3,1267231.3,47.555698,7.589605,high,,gb
+1850-B-GB-1138,1850,Weiße Gasse,1138,1138,HGB_1_229_035,Weisse Gasse 16,old_no,1,2611365.4,1267226.5,47.555655,7.589632,high,,gb
+1850-B-GB-1139,1850,Weiße Gasse,1139,1139,HGB_1_229_036,Weisse Gasse 18,old_no,1,2611366.7,1267221.7,47.555612,7.589649,high,,gb
+1850-B-GB-1140,1850,Weiße Gasse,1140,1140,HGB_1_229_037,Weisse Gasse 20,old_no,1,2611368.6,1267217.0,47.555569,7.589674,high,,gb
+1850-B-GB-1141,1850,Weiße Gasse,1141,1141,HGB_1_229_038,Weisse Gasse 22,old_no,1,2611370.1,1267211.5,47.555520,7.589694,high,,gb
+1850-B-GB-1142,1850,Weiße Gasse,1142,1142,HGB_1_229_039,Weisse Gasse 24,old_no,1,2611371.2,1267205.2,47.555464,7.589709,high,,gb
+1850-B-GB-1143,1850,Weiße Gasse,1143,1143,HGB_1_229_040,Weisse Gasse 26,old_no,1,2611372.1,1267199.0,47.555408,7.589721,high,,gb
 1850-B-GB-1144,1850,Weiße Gasse,1144,1144,HGB_1_024_077,Barfüsserplatz 4,old_no,1,2611377.2,1267172.5,47.555169,7.589788,high,,gb
 1850-B-GB-1145,1850,Baarfüßerplatz,1145,1145,HGB_1_024_014;HGB_1_024_020;HGB_1_024_021;HGB_1_024_022,Barfüsserplatz Th. v. 3 | Barfüsserplatz Theil von 3 | Barfüsserplatz Th. v. 3,old_no_multi,4,2611369.2,1267169.4,47.555142,7.589682,medium,,gb
-1850-B-GB-1146,1850,Baarfüßerplatz,1146,1146,HGB_1_024_013;HGB_1_024_015;HGB_1_024_016;HGB_1_024_017;HGB_1_024_018,Barfüsserplatz Theil von 3 | Barfüsserplatz Theil von 3 | Barfüsserplatz Theil von 3,old_no_multi,8,2611363.4,1267166.9,47.555120,7.589604,medium,,gb
+1850-B-GB-1146,1850,Baarfüßerplatz,1146,1146,HGB_1_024_013;HGB_1_024_015;HGB_1_024_016;HGB_1_024_017;HGB_1_024_018,Barfüsserplatz Theil von 3 | Barfüsserplatz Theil von 3 | Barfüsserplatz Theil von 3,old_no_multi,13,2611364.3,1267169.7,47.555144,7.589616,medium,,gb
 1850-B-GB-1148,1850,Hinter dem Stöcklin,1148,1148,HGB_1_024_076,Barfüsserplatz Theil von 2,old_no,1,2611329.6,1267170.8,47.555155,7.589156,high,,gb
 1850-B-GB-1149,1850,Hinter dem Stöcklin,1149,1149,HGB_1_024_012,Barfüsserplatz 1,old_no,1,2611325.3,1267174.6,47.555189,7.589098,high,,gb
 1850-B-GB-1150,1850,Hinter dem Stöcklin,1150,1150,HGB_1_063_070,Gerbergasse 79,old_no,1,2611321.2,1267178.9,47.555228,7.589044,high,,gb
@@ -3314,9 +3314,9 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1206,1850,Rittergasse,1206,1206,HGB_1_170_052,Rittergasse 12,old_no,1,2611647.2,1267177.3,47.555207,7.593375,high,,gb
 1850-B-GB-1208,1850,Rittergasse,1208,1208,HGB_1_170_054,Rittergasse 16,old_no,1,2611654.8,1267168.9,47.555132,7.593475,high,,gb
 1850-B-GB-1209,1850,St. Alban-Graben,1209,1209,HGB_1_005_012;HGB_1_170_055,St. Alban-Graben 7 | Rittergasse 18,old_no_multi,2,2611658.7,1267123.2,47.554721,7.593526,medium,,gb
-1850-B-GB-1210,1850,St. Alban-Graben,1210,1210,HGB_1_170_056,Rittergasse 20,old_no,1,2611685.0,1267144.3,47.554910,7.593876,high,,gb
-1850-B-GB-1211,1850,St. Alban-Graben,1211,1211,HGB_1_170_060,Rittergasse 22 / 24,old_no,1,2611703.3,1267131.8,47.554797,7.594119,high,,gb
-1850-B-GB-1212,1850,St. Alban-Graben,1212,1212,HGB_1_170_062,Rittergasse 26,old_no,1,2611725.9,1267131.0,47.554789,7.594419,high,,gb
+1850-B-GB-1210,1850,Rittergasse,1210,1210,HGB_1_170_056,Rittergasse 20,old_no,1,2611685.0,1267144.3,47.554910,7.593876,high,,gb
+1850-B-GB-1211,1850,Rittergasse,1211,1211,HGB_1_170_060,Rittergasse 22 / 24,old_no,1,2611703.3,1267131.8,47.554797,7.594119,high,,gb
+1850-B-GB-1212,1850,Rittergasse,1212,1212,HGB_1_170_062,Rittergasse 26,old_no,1,2611725.9,1267131.0,47.554789,7.594419,high,,gb
 1850-B-GB-1213,1850,St. Alban-Vorstadt,1213,1213,HGB_1_005_030,St. Alban-Graben 22,old_no,1,2611749.2,1267108.4,47.554586,7.594727,high,,gb
 1850-B-GB-1214,1850,St. Alban-Vorstadt,1214,1214,HGB_1_010_102,St. Alban-Vorstadt 2,old_no,1,2611769.4,1267118.8,47.554679,7.594996,high,,gb
 1850-B-GB-1216,1850,St. Alban-Vorstadt,1216,1216,HGB_1_010_108,St. Alban-Vorstadt 6,old_no,1,2611787.7,1267115.2,47.554647,7.595239,high,,gb
@@ -3497,7 +3497,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1404,1850,Münsterplatz,1404,1404,HGB_1_135_031,Münsterplatz 10,old_no,1,2611532.0,1267256.6,47.555923,7.591846,high,,gb
 1850-B-GB-1405,1850,Münsterplatz,1405,1405,HGB_1_134_007,"Münsterhof 2, 4",old_no_multi,1,2611565.8,1267256.4,47.555920,7.592295,medium,,gb
 1850-B-GB-1406,1850,Hinter dem Münster,1406,1406,HGB_1_134_007,"Münsterhof 2, 4",old_no_multi,1,2611565.8,1267256.4,47.555920,7.592295,medium,,gb
-1850-B-GB-1412,1850,Hinter dem Münster,1412,1412,HGB_1_135_014,Münsterplatz 9,old_no,1,2611542.9,1267297.1,47.556287,7.591992,high,,gb
+1850-B-GB-1412,1850,Münsterplatz,1412,1412,HGB_1_135_014,Münsterplatz 9,old_no,1,2611542.9,1267297.1,47.556287,7.591992,high,,gb
 1850-B-GB-1413,1850,Spitalsprung,1413,1413,HGB_1_135_016,Münsterplatz 13,old_no,1,2611502.1,1267248.4,47.555850,7.591449,high,,gb
 1850-B-GB-1414,1850,Spitalsprung,1414,1414,HGB_1_133_023,Münsterberg 15,old_no,1,2611498.8,1267238.9,47.555764,7.591405,high,,gb
 1850-B-GB-1415,1850,Spitalsprung,1415,1415,HGB_1_133_022,Münsterberg 13,old_no,1,2611495.4,1267235.2,47.555731,7.591359,high,,gb
@@ -3526,7 +3526,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1440,1850,Freie Straße,1440,1440,HGB_1_058_046,Freie Strasse 43,old_no,1,2611389.4,1267310.9,47.556414,7.589953,high,,gb
 1850-B-GB-1441,1850,Freie Straße,1441,1441,HGB_1_058_045,Freie Strasse 41,old_no,1,2611385.1,1267317.7,47.556475,7.589896,high,,gb
 1850-B-GB-1442,1850,Freie Straße,1442,1442,HGB_1_058_044,Freie Strasse 39,old_no,1,2611381.2,1267323.2,47.556525,7.589844,high,,gb
-1850-B-GB-1442,1850,Freie Straße,1442,1442,HGB_1_058_044,Freie Strasse 39,old_no,1,2611381.2,1267323.2,47.556525,7.589844,high,,gb
+1850-B-GB-1442-2,1850,Freie Straße,1442,1442,HGB_1_058_044,Freie Strasse 39,old_no,1,2611381.2,1267323.2,47.556525,7.589844,high,,gb
 1850-B-GB-1444,1850,Freie Straße,1444,1444,HGB_1_058_040,Freie Strasse 35,old_no,1,2611392.1,1267357.5,47.556833,7.589990,high,,gb
 1850-B-GB-1445,1850,Freie Straße,1445,1445,HGB_1_058_039,Freie Strasse 33,old_no,1,2611378.9,1267380.3,47.557038,7.589815,high,,gb
 1850-B-GB-1446,1850,Freie Straße,1446,1446,HGB_1_058_036,Freie Strasse 31,old_no,1,2611353.7,1267364.8,47.556899,7.589480,high,,gb
@@ -3603,15 +3603,15 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1517,1850,Bei der Rheinbrücke,1517,1517,HGB_1_161_010,Rheinsprung 1,old_no,1,2611299.5,1267637.3,47.559351,7.588768,high,,gb
 1850-B-GB-1518,1850,Bei der Rheinbrücke,1518,1518,HGB_1_050_011,Eisengasse 3,old_no,1,2611300.7,1267648.2,47.559449,7.588783,high,,gb
 1850-B-GB-1519,1850,Bei der Rheinbrücke,1519,1519,HGB_1_050_010;HGB_1_157_015,Eisengasse 1 | Rhein und Rheinbrücke,old_no_multi,2,2611304.8,1267658.6,47.559542,7.588838,medium,,gb
-1850-B-GB-1510,1850,Bei der Rheinbrücke,1510,1510,HGB_1_161_042,Rheinsprung 18,old_no,1,2611377.5,1267524.6,47.558335,7.589800,high,,gb
+1850-B-GB-1510-2,1850,Bei der Rheinbrücke,1510,1510,HGB_1_161_042,Rheinsprung 18,old_no,1,2611377.5,1267524.6,47.558335,7.589800,high,,gb
 1850-B-GB-1521,1850,Fischmarkt,1521,1521,HGB_1_056_012,Fischmarkt 5,old_no,1,2611182.9,1267597.4,47.558994,7.587217,high,,gb
 1850-B-GB-1522,1850,Fischmarkt,1522,1522,HGB_1_056_032,Fischmarkt 4,old_no,1,2611185.6,1267603.3,47.559047,7.587252,high,,gb
 1850-B-GB-1524,1850,Fischmarkt,1524,1524,HGB_1_056_029,Fischmarkt 2,old_no,1,2611194.4,1267621.6,47.559212,7.587370,high,,gb
 1850-B-GB-1525,1850,Fischmarkt,1525,1525,HGB_1_056_010,Fischmarkt 1,old_no,1,2611199.6,1267629.2,47.559280,7.587440,high,,gb
-1850-B-GB-1526,1850,Fischmarkt,1526,1526,HGB_1_106_013,Kronengasse 11,old_no,1,2611206.4,1267636.5,47.559345,7.587530,high,,gb
-1850-B-GB-1527,1850,Fischmarkt,1527,1527,HGB_1_106_012,Kronengasse 9,old_no,1,2611209.0,1267641.1,47.559387,7.587564,high,,gb
-1850-B-GB-0528,1850,Fischmarkt,0528,0528,,,,0,,,,,,,gb
-1850-B-GB-1529,1850,Fischmarkt,1529,1529,HGB_1_106_010,Kronengasse 5,old_no,1,2611217.9,1267653.2,47.559496,7.587683,high,,gb
+1850-B-GB-1526,1850,Kronengasse,1526,1526,HGB_1_106_013,Kronengasse 11,old_no,1,2611206.4,1267636.5,47.559345,7.587530,high,,gb
+1850-B-GB-1527,1850,Kronengasse,1527,1527,HGB_1_106_012,Kronengasse 9,old_no,1,2611209.0,1267641.1,47.559387,7.587564,high,,gb
+1850-B-GB-0528,1850,Kronengasse,0528,0528,,,,0,,,,,,,gb
+1850-B-GB-1529,1850,Kronengasse,1529,1529,HGB_1_106_010,Kronengasse 5,old_no,1,2611217.9,1267653.2,47.559496,7.587683,high,,gb
 1850-B-GB-1530,1850,Neue Straße,1530,1530,HGB_1_181_019,Schifflände 5,old_no,1,2611248.4,1267677.6,47.559714,7.588089,high,,gb
 1850-B-GB-1531,1850,Neue Straße,1531,1531,HGB_1_181_014;HGB_1_181_015;HGB_1_181_016;HGB_1_181_017;HGB_1_181_018,Schifflände Theil von 3 | Schifflände Theil von 3 | Schifflände Theil von 3,old_no_multi,6,2611256.6,1267676.5,47.559704,7.588198,medium,,gb
 1850-B-GB-1533,1850,Eisengasse,1533,1533,HGB_1_050_034;HGB_1_050_035,"Eisengasse 2 und Schifflände 1 | Eisengasse 2 und Schifflände 1, ob. Theil",old_no_multi,2,2611282.2,1267662.7,47.559580,7.588538,medium,,gb
@@ -3648,13 +3648,13 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1565,1850,Schneidergasse,1565,1565,HGB_1_184_018,Schneidergasse 13,old_no,1,2611151.8,1267507.8,47.558188,7.586801,high,,gb
 1850-B-GB-1566,1850,Schneidergasse,1566,1566,HGB_1_184_021;HGB_1_184_022,"Schneidergasse 15 | Schneidergasse 15, 17",old_no_multi,2,2611151.3,1267501.3,47.558130,7.586794,medium,,gb
 1850-B-GB-1567,1850,Schneidergasse,1567,1567,HGB_1_184_022;HGB_1_184_023,"Schneidergasse 15, 17 | Schneidergasse 17",old_no_multi,2,2611151.1,1267498.7,47.558107,7.586792,medium,,gb
-1850-B-GB-1568,1850,Schneidergasse,1568,1568,HGB_1_177_039,Sattelgasse 22,old_no,1,2611152.1,1267492.5,47.558051,7.586805,high,,gb
-1850-B-GB-1569,1850,Schneidergasse,1569,1569,HGB_1_177_037;HGB_1_177_038,Sattelgasse Theil von 20 neben 10 | Sattelgasse Theil von 20 neben 22,old_no_multi,2,2611160.0,1267492.6,47.558051,7.586910,medium,,gb
-1850-B-GB-1570,1850,Schneidergasse,1570,1570,HGB_1_177_030,Sattelgasse 10,old_no,1,2611167.7,1267497.7,47.558098,7.587012,high,,gb
-1850-B-GB-1571,1850,Schneidergasse,1571,1571,HGB_1_177_026,Sattelgasse 8,old_no,1,2611174.7,1267501.5,47.558132,7.587105,high,,gb
-1850-B-GB-1572,1850,Schneidergasse,1572,1572,HGB_1_177_023,Sattelgasse 6,old_no,1,2611182.0,1267505.7,47.558169,7.587203,high,,gb
-1850-B-GB-1573,1850,Schneidergasse,1573,1573,HGB_1_177_022,Sattelgasse 4,old_no,1,2611187.6,1267509.6,47.558204,7.587277,high,,gb
-1850-B-GB-1574,1850,Schneidergasse,1574,1574,HGB_1_122_056,Marktplatz 16,old_no,1,2611202.7,1267499.7,47.558115,7.587477,high,,gb
+1850-B-GB-1568,1850,Hinter der Schoor,1568,1568,HGB_1_177_039,Sattelgasse 22,old_no,1,2611152.1,1267492.5,47.558051,7.586805,high,,gb
+1850-B-GB-1569,1850,Hinter der Schoor,1569,1569,HGB_1_177_037;HGB_1_177_038,Sattelgasse Theil von 20 neben 10 | Sattelgasse Theil von 20 neben 22,old_no_multi,2,2611160.0,1267492.6,47.558051,7.586910,medium,,gb
+1850-B-GB-1570,1850,Hinter der Schoor,1570,1570,HGB_1_177_030,Sattelgasse 10,old_no,1,2611167.7,1267497.7,47.558098,7.587012,high,,gb
+1850-B-GB-1571,1850,Hinter der Schoor,1571,1571,HGB_1_177_026,Sattelgasse 8,old_no,1,2611174.7,1267501.5,47.558132,7.587105,high,,gb
+1850-B-GB-1572,1850,Hinter der Schoor,1572,1572,HGB_1_177_023,Sattelgasse 6,old_no,1,2611182.0,1267505.7,47.558169,7.587203,high,,gb
+1850-B-GB-1573,1850,Hinter der Schoor,1573,1573,HGB_1_177_022,Sattelgasse 4,old_no,1,2611187.6,1267509.6,47.558204,7.587277,high,,gb
+1850-B-GB-1574,1850,Hinter der Schoor,1574,1574,HGB_1_122_056,Marktplatz 16,old_no,1,2611202.7,1267499.7,47.558115,7.587477,high,,gb
 1850-B-GB-1575,1850,Markt,1575,1575,HGB_1_122_060,Marktplatz 18,old_no,1,2611237.0,1267504.6,47.558159,7.587933,high,,gb
 1850-B-GB-1576,1850,Sporrengasse,1576,1576,HGB_1_203_032,Sporengasse 16,old_no,1,2611235.3,1267514.2,47.558245,7.587911,high,,gb
 1850-B-GB-1577,1850,Sporrengasse,1577,1577,HGB_1_203_031,Sporengasse 14,old_no,1,2611232.2,1267519.8,47.558295,7.587870,high,,gb
@@ -3680,7 +3680,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1601,1850,Sporrengasse,1601,1601,HGB_1_203_009,Sporengasse 3,old_no,1,2611223.5,1267553.8,47.558601,7.587755,high,,gb
 1850-B-GB-1602,1850,Sporrengasse,1602,1602,HGB_1_203_010,Sporengasse 5,old_no,1,2611227.7,1267548.9,47.558557,7.587811,high,,gb
 1850-B-GB-1603,1850,Sporrengasse,1603,1603,HGB_1_203_011,Sporengasse 7,old_no,1,2611230.8,1267543.9,47.558512,7.587852,high,,gb
-1850-B-GB-1603,1850,St. Martinsgäßlein,1603,1603,HGB_1_203_011,Sporengasse 7,old_no,1,2611230.8,1267543.9,47.558512,7.587852,high,,gb
+1850-B-GB-1603-2,1850,St. Martinsgäßlein,1603,1603,HGB_1_203_011,Sporengasse 7,old_no,1,2611230.8,1267543.9,47.558512,7.587852,high,,gb
 1850-B-GB-1604,1850,St. Martinsgäßlein,1604,1604,HGB_1_125_015,Martinskirchplatz 6,old_no,1,2611265.6,1267571.7,47.558761,7.588316,high,,gb
 1850-B-GB-1605,1850,St. Martinskirchhof,1605,1605,HGB_1_125_010,Martinskirchplatz 5,old_no,1,2611273.9,1267566.1,47.558711,7.588425,high,,gb
 1850-B-GB-1606,1850,St. Martinskirchhof,1606,1606,HGB_1_125_011,Martinskirchplatz 7,old_no,1,2611263.1,1267576.8,47.558807,7.588282,high,,gb
@@ -3741,16 +3741,16 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1665,1850,Rindermarkt,1665,1665,HGB_1_063_076,Gerbergasse 4,old_no,1,2611236.1,1267432.3,47.557508,7.587919,high,,gb
 1850-B-GB-1666,1850,Markt,1666,1666,HGB_1_063_073,Gerbergasse 2,old_no,1,2611233.6,1267437.8,47.557558,7.587887,high,,gb
 1850-B-GB-A-1666,1850,Markt,A 1666,A 1666,HGB_1_063_073,Gerbergasse 2,old_no_base,1,2611233.6,1267437.8,47.557558,7.587887,low,,gb
-1850-B-GB-1667,1850,Markt,1667,1667,HGB_1_085_009;HGB_1_085_010,Hutgasse 1 | Hutgasse Laden unter 1,old_no_multi,2,2611228.2,1267446.0,47.557632,7.587815,medium,,gb
-1850-B-GB-1668,1850,Markt,1668,1668,HGB_1_085_011,Hutgasse 3,old_no,1,2611219.8,1267443.5,47.557609,7.587703,high,,gb
-1850-B-GB-1669,1850,Markt,1669,1669,HGB_1_085_012,Hutgasse 5,old_no,1,2611214.0,1267441.2,47.557589,7.587626,high,,gb
-1850-B-GB-1670,1850,Markt,1670,1670,HGB_1_085_013;HGB_1_085_014,"Hutgasse 7 | Hutgasse 7, 9",old_no_multi,2,2611210.0,1267436.7,47.557548,7.587573,medium,,gb
-1850-B-GB-1671,1850,Markt,1671,1671,HGB_1_085_014;HGB_1_085_015,"Hutgasse 7, 9 | Hutgasse 9",old_no_multi,2,2611211.5,1267431.5,47.557501,7.587592,medium,,gb
-1850-B-GB-1672,1850,Markt,1672,1672,HGB_1_085_016,Hutgasse 11,old_no,1,2611204.3,1267438.7,47.557567,7.587497,high,,gb
-1850-B-GB-1673,1850,Markt,1673,1673,HGB_1_085_017,Hutgasse 13,old_no,1,2611201.2,1267437.4,47.557554,7.587456,high,,gb
-1850-B-GB-1674,1850,Markt,1674,1674,HGB_1_085_018,Hutgasse 15,old_no,1,2611195.6,1267435.4,47.557537,7.587381,high,,gb
-1850-B-GB-1675,1850,Markt,1675,1675,HGB_1_085_021,Hutgasse 17,old_no,1,2611186.9,1267432.6,47.557512,7.587266,high,,gb
-1850-B-GB-1677,1850,Markt,1677,1677,HGB_1_085_024,Hutgasse 19,old_no,1,2611180.1,1267431.3,47.557500,7.587176,high,,gb
+1850-B-GB-1667,1850,Hutgasse,1667,1667,HGB_1_085_009;HGB_1_085_010,Hutgasse 1 | Hutgasse Laden unter 1,old_no_multi,2,2611228.2,1267446.0,47.557632,7.587815,medium,,gb
+1850-B-GB-1668,1850,Hutgasse,1668,1668,HGB_1_085_011,Hutgasse 3,old_no,1,2611219.8,1267443.5,47.557609,7.587703,high,,gb
+1850-B-GB-1669,1850,Hutgasse,1669,1669,HGB_1_085_012,Hutgasse 5,old_no,1,2611214.0,1267441.2,47.557589,7.587626,high,,gb
+1850-B-GB-1670,1850,Hutgasse,1670,1670,HGB_1_085_013;HGB_1_085_014,"Hutgasse 7 | Hutgasse 7, 9",old_no_multi,2,2611210.0,1267436.7,47.557548,7.587573,medium,,gb
+1850-B-GB-1671,1850,Hutgasse,1671,1671,HGB_1_085_014;HGB_1_085_015,"Hutgasse 7, 9 | Hutgasse 9",old_no_multi,2,2611211.5,1267431.5,47.557501,7.587592,medium,,gb
+1850-B-GB-1672,1850,Hutgasse,1672,1672,HGB_1_085_016,Hutgasse 11,old_no,1,2611204.3,1267438.7,47.557567,7.587497,high,,gb
+1850-B-GB-1673,1850,Hutgasse,1673,1673,HGB_1_085_017,Hutgasse 13,old_no,1,2611201.2,1267437.4,47.557554,7.587456,high,,gb
+1850-B-GB-1674,1850,Hutgasse,1674,1674,HGB_1_085_018,Hutgasse 15,old_no,1,2611195.6,1267435.4,47.557537,7.587381,high,,gb
+1850-B-GB-1675,1850,Hutgasse,1675,1675,HGB_1_085_021,Hutgasse 17,old_no,1,2611186.9,1267432.6,47.557512,7.587266,high,,gb
+1850-B-GB-1677,1850,Hutgasse,1677,1677,HGB_1_085_024,Hutgasse 19,old_no,1,2611180.1,1267431.3,47.557500,7.587176,high,,gb
 1850-B-GB-1678,1850,Hinter der Münz,1678,1678,HGB_1_085_027,Hutgasse 21,old_no,1,2611173.4,1267430.4,47.557492,7.587086,high,,gb
 1850-B-GB-1679,1850,Hinter der Münz,1679,1679,HGB_1_136_009,Münzgasse 3,old_no,1,2611173.3,1267411.9,47.557326,7.587084,high,,gb
 1850-B-GB-1680,1850,Kuttelgäßlein,1680,1680,HGB_1_063_082;HGB_1_136_014;HGB_1_136_017,"Gerbergasse 12 | Münzgasse 5 | Münzgasse 5, 7",old_no_multi,3,2611198.0,1267404.6,47.557260,7.587413,medium,,gb
@@ -3765,9 +3765,9 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-GB-1689,1850,Hinter der Rümlinsmühle,1689,1689,HGB_1_176_019,Rümelinsplatz 2,old_no,1,2611223.6,1267338.5,47.556664,7.587751,high,,gb
 1850-B-GB-1690,1850,Grünpfahlgäßlein,1690,1690,HGB_1_068_011,Grünpfahlgasse 8,old_no,1,2611235.0,1267336.4,47.556646,7.587902,high,,gb
 1850-B-GB-1692,1850,Grünpfahlgäßlein,1692,1692,HGB_1_068_008;HGB_1_068_009,"Grünpfahlgasse 4 | Grünpfahlgasse 6, 4",old_no_multi,2,2611245.3,1267342.9,47.556704,7.588039,medium,,gb
-1850-B-GB-1693,1850,Grünpfahlgäßlein,1693,1693,HGB_1_136_032,Münzgasse 18,old_no,1,2611173.1,1267388.8,47.557118,7.587081,high,,gb
-1850-B-GB-1694,1850,Grünpfahlgäßlein,1694,1694,HGB_1_136_035,Münzgasse 20,old_no,1,2611177.2,1267382.6,47.557062,7.587135,high,,gb
-1850-B-GB-1695,1850,Grünpfahlgäßlein,1695,1695,HGB_1_136_036;HGB_1_183_014,Münzgasse 22 | Schnabelgasse 13,old_no_multi,2,2611174.6,1267373.8,47.556983,7.587101,medium,,gb
+1850-B-GB-1693,1850,Kuttelgäßlein,1693,1693,HGB_1_136_032,Münzgasse 18,old_no,1,2611173.1,1267388.8,47.557118,7.587081,high,,gb
+1850-B-GB-1694,1850,Kuttelgäßlein,1694,1694,HGB_1_136_035,Münzgasse 20,old_no,1,2611177.2,1267382.6,47.557062,7.587135,high,,gb
+1850-B-GB-1695,1850,Kuttelgäßlein,1695,1695,HGB_1_136_036;HGB_1_183_014,Münzgasse 22 | Schnabelgasse 13,old_no_multi,2,2611174.6,1267373.8,47.556983,7.587101,medium,,gb
 1850-B-GB-A-1695,1850,Schnabelgäßlein,A 1695,A 1695,HGB_1_136_036;HGB_1_183_014,Münzgasse 22 | Schnabelgasse 13,old_no_base,2,2611174.6,1267373.8,47.556983,7.587101,low,,gb
 1850-B-GB-1696,1850,Kuttelgäßlein,1696,1696,HGB_1_136_037,Münzgasse 24,old_no,1,2611182.4,1267374.5,47.556989,7.587204,high,,gb
 1850-B-GB-1697,1850,Kuttelgäßlein,1697,1697,HGB_1_136_040,Münzgasse 26,old_no,1,2611185.4,1267369.5,47.556944,7.587244,high,,gb
@@ -3844,7 +3844,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-KB-13,1850,Rheingasse,13,13,HGB_1_159_031,Rheingasse 13 u. Utengasse 10,old_no,1,2611522.7,1267765.7,47.560501,7.591736,high,,kb
 1850-B-KB-14,1850,Rheingasse,14,14,HGB_1_159_032,Rheingasse 15,old_no,1,2611526.5,1267760.9,47.560458,7.591786,high,,kb
 1850-B-KB-15,1850,Rheingasse,15,15,HGB_1_159_087,Rheingasse 8,old_no,1,2611510.8,1267756.5,47.560419,7.591577,high,,kb
-1850-B-KB-16,1850,Rheingasse,16,16,HGB_1_159_090;HGB_1_229_013,Rheingasse 10 | Weisse Gasse 7,old_no_multi,2,2611446.2,1267488.2,47.558008,7.590712,medium,,kb
+1850-B-KB-16,1850,Rheingasse,16,16,HGB_1_159_090,Rheingasse 10,old_no_multi,1,2611520.4,1267742.3,47.560291,7.591705,medium,,kb
 1850-B-KB-18,1850,Rheingasse,18,18,HGB_1_159_033;HGB_1_159_035,Rheingasse Th. v. 17 neben 15 | Rheingasse Th. v. 17 Mitte,old_no_multi,2,2611533.2,1267752.5,47.560383,7.591875,medium,,kb
 1850-B-KB-20,1850,Schafgäßlein,20,20,HGB_1_179_007;HGB_1_179_008;HGB_1_179_009,"Schafgässlein 1 | Schafgässlein 1, 3, 5 | Schafgässlein 1, 3, 5, 7",old_no_multi,3,2611563.0,1267761.1,47.560460,7.592271,medium,,kb
 1850-B-KB-21,1850,Schafgäßlein,21,21,HGB_1_179_008;HGB_1_179_009;HGB_1_179_010,"Schafgässlein 1, 3, 5 | Schafgässlein 1, 3, 5, 7 | Schafgässlein 3",old_no_multi,3,2611565.8,1267762.5,47.560472,7.592309,medium,,kb
@@ -3941,7 +3941,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-KB-112,1850,Rheinweg,112,112,HGB_1_168_015,"Riehentorstrasse 3, 5 u, Rheinweg 92 (= 1, 3 u. Rheinweg 96 laut Löffelschem Plan)",old_no,1,2611786.1,1267553.8,47.558592,7.595230,high,,kb
 1850-B-KB-113,1850,Rheinweg,113,113,,,,0,,,,,,,kb
 1850-B-KB-A-113,1850,Rheinweg,A 113,A 113,,,,0,,,,,,,kb
-1850-B-KB-113,1850,Rheinweg,113,113,,,,0,,,,,,,kb
+1850-B-KB-113-2,1850,Rheinweg,113,113,,,,0,,,,,,,kb
 1850-B-KB-114,1850,Rheinweg,114,114,HGB_1_168_053,Riehentorstrasse 2 - 10,old_no,1,2611795.8,1267549.0,47.558548,7.595359,high,,kb
 1850-B-KB-115,1850,Rheinweg,115,115,HGB_1_168_053;HGB_1_168_060,Riehentorstrasse 2 - 10 | Riehentorstrasse 10,old_no_multi,2,2611807.3,1267567.9,47.558717,7.595512,medium,,kb
 1850-B-KB-116,1850,Obere Rebgasse,116,116,HGB_1_168_061,Riehentorstrasse 12,old_no,1,2611823.8,1267597.5,47.558984,7.595732,high,,kb
@@ -4056,14 +4056,14 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-KB-236,1850,Greifengasse,236,236,HGB_1_066_027,Greifengasse 19,old_no,1,2611552.5,1267847.6,47.561238,7.592133,high,,kb
 1850-B-KB-237,1850,Greifengasse,237,237,HGB_1_066_057,Greifengasse 20,old_no,1,2611562.7,1267839.3,47.561163,7.592270,high,,kb
 1850-B-KB-238,1850,Greifengasse,238,238,HGB_1_225_012,Utengasse 1,old_no,1,2611559.7,1267829.8,47.561078,7.592230,high,,kb
-1850-B-KB-239,1850,Greifengasse,239,239,HGB_1_145_012,Ochsengasse 3,old_no,1,2611535.2,1267849.4,47.561254,7.591904,high,,kb
-1850-B-KB-240,1850,Greifengasse,240,240,HGB_1_145_013,Ochsengasse 5,old_no,1,2611531.5,1267856.8,47.561321,7.591855,high,,kb
-1850-B-KB-241,1850,Greifengasse,241,241,HGB_1_145_023,Ochsengasse 4,old_no,1,2611541.1,1267863.0,47.561377,7.591983,high,,kb
-1850-B-KB-242,1850,Greifengasse,242,242,HGB_1_145_014,Ochsengasse 7,old_no,1,2611527.4,1267861.3,47.561361,7.591801,high,,kb
-1850-B-KB-243,1850,Greifengasse,243,243,HGB_1_145_015,Ochsengasse 9,old_no,1,2611523.7,1267869.5,47.561435,7.591752,high,,kb
-1850-B-KB-244,1850,Greifengasse,244,244,HGB_1_145_025,Ochsengasse 6 u. 8,old_no,1,2611534.2,1267874.5,47.561480,7.591891,high,,kb
-1850-B-KB-245,1850,Greifengasse,245,245,HGB_1_145_016,Ochsengasse 11,old_no,1,2611519.7,1267875.0,47.561485,7.591698,high,,kb
-1850-B-KB-246,1850,Greifengasse,246,246,HGB_1_145_027,Ochsengasse 10,old_no,1,2611528.6,1267884.0,47.561565,7.591817,high,,kb
+1850-B-KB-239,1850,Ochsengasse,239,239,HGB_1_145_012,Ochsengasse 3,old_no,1,2611535.2,1267849.4,47.561254,7.591904,high,,kb
+1850-B-KB-240,1850,Ochsengasse,240,240,HGB_1_145_013,Ochsengasse 5,old_no,1,2611531.5,1267856.8,47.561321,7.591855,high,,kb
+1850-B-KB-241,1850,Ochsengasse,241,241,HGB_1_145_023,Ochsengasse 4,old_no,1,2611541.1,1267863.0,47.561377,7.591983,high,,kb
+1850-B-KB-242,1850,Ochsengasse,242,242,HGB_1_145_014,Ochsengasse 7,old_no,1,2611527.4,1267861.3,47.561361,7.591801,high,,kb
+1850-B-KB-243,1850,Ochsengasse,243,243,HGB_1_145_015,Ochsengasse 9,old_no,1,2611523.7,1267869.5,47.561435,7.591752,high,,kb
+1850-B-KB-244,1850,Ochsengasse,244,244,HGB_1_145_025,Ochsengasse 6 u. 8,old_no,1,2611534.2,1267874.5,47.561480,7.591891,high,,kb
+1850-B-KB-245,1850,Ochsengasse,245,245,HGB_1_145_016,Ochsengasse 11,old_no,1,2611519.7,1267875.0,47.561485,7.591698,high,,kb
+1850-B-KB-246,1850,Ochsengasse,246,246,HGB_1_145_027,Ochsengasse 10,old_no,1,2611528.6,1267884.0,47.561565,7.591817,high,,kb
 1850-B-KB-247,1850,Teichgäßlein,247,247,HGB_1_219_006,"Teichgässlein 3, 5",old_no,1,2611563.7,1267920.8,47.561896,7.592284,high,,kb
 1850-B-KB-248,1850,Teichgäßlein,248,248,HGB_1_155_021;HGB_1_219_008,"Untere Rebgasse 15, 17 | Teichgässlein 7, 9 u. untere Rebgasse 17",old_no_multi,2,2611584.0,1267938.5,47.562055,7.592554,medium,,kb
 1850-B-KB-A-249,1850,Teichgäßlein,A 249,A 249,HGB_1_155_021;HGB_1_219_008,"Untere Rebgasse 15, 17 | Teichgässlein 7, 9 u. untere Rebgasse 17",old_no_base,2,2611584.0,1267938.5,47.562055,7.592554,low,,kb
@@ -4148,7 +4148,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1850-B-KB-326,1850,Badergäßlein,326,326,HGB_1_017_016,"Badergässlein 8, 10, 12",old_no,1,2611488.2,1267902.0,47.561728,7.591282,high,,kb
 1850-B-KB-327,1850,Badergäßlein,327,327,HGB_1_017_009,Badergässlein 5,old_no,1,2611488.0,1267908.2,47.561784,7.591279,high,,kb
 1850-B-KB-329,1850,Badergäßlein,329,329,HGB_1_017_008,Badergässlein 3,old_no,1,2611478.9,1267904.7,47.561752,7.591158,high,,kb
-1850-B-KB-320,1850,Badergäßlein,320,320,HGB_1_160_038,Untere Rheingasse 14,old_no,1,2611452.1,1267870.6,47.561446,7.590800,high,,kb
+1850-B-KB-320-2,1850,Badergäßlein,320,320,HGB_1_160_038,Untere Rheingasse 14,old_no,1,2611452.1,1267870.6,47.561446,7.590800,high,,kb
 1850-B-KB-331,1850,Untere Webergasse,331,331,HGB_1_227_050,Webergasse 4,old_no,1,2611460.3,1267898.0,47.561692,7.590910,high,,kb
 1850-B-KB-332,1850,Untere Webergasse,332,332,HGB_1_227_013,Webergasse 3,old_no,1,2611441.6,1267895.1,47.561667,7.590662,high,,kb
 1850-B-KB-333,1850,Reinwascherin,333,333,HGB_1_227_014,Webergasse 5,old_no,1,2611443.3,1267902.0,47.561729,7.590685,high,,kb
@@ -4353,22 +4353,22 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Aeschenvorstadt-75,1862,Aeschenvorstadt,75,1004,HGB_1_002_081,Aeschenvorstadt 75,street_no,1,2611729.8,1266798.1,47.551796,7.594461,high,ok,gb
 1862-B-Aeschenvorstadt-77,1862,Aeschenvorstadt,77,1003,HGB_1_002_084,Aeschenvorstadt 77,street_no,1,2611737.6,1266789.1,47.551714,7.594565,high,ok,gb
 1862-B-Aeschenvorstadt-79,1862,Aeschenvorstadt,79,1002,HGB_1_002_082,Aeschenvorstadt 79,street_no,1,2611751.8,1266782.7,47.551657,7.594754,high,ok,gb
-1862-B-Aeschenvorstadt-1,1862,Aeschenvorstadt,1,1202,HGB_1_002_022,Aeschenvorstadt 1 und St. Alban-Graben 2,street_no_multi,1,2611578.9,1267024.4,47.553834,7.592463,medium,abweichend,gb
-1862-B-Aeschenvorstadt-2,1862,Aeschenvorstadt,2,1045 A,HGB_1_002_085,Aeschenvorstadt 2,street_no,1,2611562.9,1266994.4,47.553564,7.592250,high,abweichend,gb
-1862-B-Aeschenvorstadt-4,1862,Aeschenvorstadt,4,1046,HGB_1_002_088,Aeschenvorstadt 4,street_no,1,2611574.5,1266981.0,47.553444,7.592404,high,abweichend,gb
-1862-B-Aeschenvorstadt-5,1862,Aeschenvorstadt,5,1203 A,HGB_1_002_024,Aeschenvorstadt 5,street_no,1,2611579.9,1267000.0,47.553614,7.592476,high,abweichend,gb
-1862-B-Aeschenvorstadt-6,1862,Aeschenvorstadt,6,1047,HGB_1_002_089,Aeschenvorstadt 6,street_no,1,2611584.9,1266967.7,47.553323,7.592541,high,abweichend,gb
-1862-B-Aeschenvorstadt-7,1862,Aeschenvorstadt,7,1209,HGB_1_002_025,Aeschenvorstadt 7,street_no,1,2611587.7,1266989.2,47.553517,7.592579,high,abweichend,gb
-1862-B-Aeschenvorstadt-8,1862,Aeschenvorstadt,8,1048,HGB_1_002_090,Aeschenvorstadt 8,street_no,1,2611588.1,1266962.6,47.553278,7.592584,high,abweichend,gb
-1862-B-Aeschenvorstadt-10,1862,Aeschenvorstadt,10,1049,HGB_1_002_091,Aeschenvorstadt 10,street_no,1,2611590.9,1266958.0,47.553236,7.592621,high,abweichend,gb
-1862-B-Aeschenvorstadt-12,1862,Aeschenvorstadt,12,1050,HGB_1_002_092,Aeschenvorstadt 12,street_no,1,2611593.9,1266953.7,47.553198,7.592661,high,abweichend,gb
-1862-B-Aeschenvorstadt-14,1862,Aeschenvorstadt,14,1051,HGB_1_002_093,Aeschenvorstadt 14,street_no,1,2611596.4,1266949.4,47.553159,7.592694,high,abweichend,gb
-1862-B-Aeschenvorstadt-16,1862,Aeschenvorstadt,16,1052,HGB_1_002_095,Aeschenvorstadt 16,street_no,1,2611601.1,1266941.9,47.553091,7.592756,high,abweichend,gb
-1862-B-Aeschenvorstadt-18,1862,Aeschenvorstadt,18,1053,HGB_1_002_096,Aeschenvorstadt 18,street_no,1,2611605.9,1266934.0,47.553020,7.592819,high,abweichend,gb
-1862-B-Aeschenvorstadt-20,1862,Aeschenvorstadt,20,1054,HGB_1_002_097,Aeschenvorstadt 20,street_no,1,2611609.4,1266927.2,47.552959,7.592866,high,abweichend,gb
-1862-B-Aeschenvorstadt-21,1862,Aeschenvorstadt,21,1356,HGB_1_002_038,Aeschenvorstadt 21,street_no,1,2611625.6,1266928.3,47.552969,7.593081,high,abweichend,gb
-1862-B-Aeschenvorstadt-23,1862,Aeschenvorstadt,23,1356,HGB_1_002_039,Aeschenvorstadt 23,street_no,1,2611627.7,1266924.0,47.552930,7.593109,high,abweichend,gb
-1862-B-Aeschenvorstadt-22,1862,Aeschenvorstadt,22,1213,HGB_1_002_094,"Aeschenvorstadt 20, 22",street_no_multi,1,2611612.6,1266921.8,47.552910,7.592908,medium,abweichend,gb
+1862-B-St-Alban-Graben-1,1862,St. Alban-Graben,1,1202,HGB_1_005_009,St. Alban-Graben 1,street_no,1,2611559.4,1267041.8,47.553991,7.592204,high,ok,gb
+1862-B-St-Alban-Graben-2,1862,St. Alban-Graben,2,1045 A,HGB_1_005_014,St. Alban-Graben 2,street_no,1,2611586.5,1267028.7,47.553872,7.592564,high,ok,gb
+1862-B-St-Alban-Graben-4,1862,St. Alban-Graben,4,1046,HGB_1_005_015,St. Alban-Graben 4,street_no,1,2611609.4,1267040.4,47.553977,7.592868,high,ok,gb
+1862-B-St-Alban-Graben-5,1862,St. Alban-Graben,5,1203 A,HGB_1_005_011,St. Alban-Graben 5,street_no,1,2611633.5,1267078.1,47.554316,7.593190,high,ok,gb
+1862-B-St-Alban-Graben-6,1862,St. Alban-Graben,6,1047,HGB_1_005_016,St. Alban-Graben 6,street_no,1,2611629.6,1267049.9,47.554062,7.593137,high,ok,gb
+1862-B-St-Alban-Graben-7,1862,St. Alban-Graben,7,1209,HGB_1_005_012,St. Alban-Graben 7,street_no,1,2611651.4,1267087.7,47.554401,7.593427,high,ok,gb
+1862-B-St-Alban-Graben-8,1862,St. Alban-Graben,8,1048,HGB_1_005_019,St. Alban-Graben 8,street_no,1,2611646.4,1267056.3,47.554120,7.593361,high,ok,gb
+1862-B-St-Alban-Graben-10,1862,St. Alban-Graben,10,1049,HGB_1_005_021,St. Alban-Graben 10,street_no,1,2611659.3,1267062.2,47.554173,7.593532,high,ok,gb
+1862-B-St-Alban-Graben-12,1862,St. Alban-Graben,12,1050,HGB_1_005_023,St. Alban-Graben 12,street_no,1,2611669.1,1267068.7,47.554231,7.593663,high,ok,gb
+1862-B-St-Alban-Graben-14,1862,St. Alban-Graben,14,1051,HGB_1_005_025,St. Alban-Graben 14,street_no,1,2611688.3,1267064.4,47.554192,7.593918,high,ok,gb
+1862-B-St-Alban-Graben-16,1862,St. Alban-Graben,16,1052,HGB_1_005_024;HGB_1_005_026;HGB_1_005_028,"St. Alban-Graben 12, 14, 16 | St. Alban-Graben 16, 18 | St. Alban-Graben 16, 18, 20",street_no_multi,3,2611704.3,1267083.6,47.554364,7.594130,medium,ok,gb
+1862-B-St-Alban-Graben-18,1862,St. Alban-Graben,18,1053,HGB_1_005_027,St. Alban-Graben 18,street_no,1,2611718.8,1267092.3,47.554442,7.594324,high,ok,gb
+1862-B-St-Alban-Graben-20,1862,St. Alban-Graben,20,1054,HGB_1_005_029,St. Alban-Graben 20,street_no,1,2611738.4,1267100.1,47.554512,7.594585,high,ok,gb
+1862-B-St-Alban-Graben-21,1862,St. Alban-Graben,21,1356,,,no_location,0,,,,,,,gb
+1862-B-St-Alban-Graben-23,1862,St. Alban-Graben,23,1356,,,no_location,0,,,,,,,gb
+1862-B-St-Alban-Graben-22,1862,St. Alban-Graben,22,1213,HGB_1_005_030,St. Alban-Graben 22,street_no,1,2611749.2,1267108.4,47.554586,7.594727,high,ok,gb
 1862-B-St-Albankirchrain-2,1862,St. Albankirchrain,2,1277,HGB_1_006_005;HGB_1_006_005,St. Alban-Kirchrain 2 | St. Alban-Kirchrain 2,street_no,2,2612340.4,1267001.9,47.553617,7.602580,high,ok,gb
 1862-B-St-Albankirchrain-4,1862,St. Albankirchrain,4,1282 B-83,HGB_1_006_006;HGB_1_006_006,St. Alban-Kirchrain 4 | St. Alban-Kirchrain 4,street_no,2,2612331.1,1267008.0,47.553672,7.602455,high,abweichend,gb
 1862-B-St-Albankirchrain-6,1862,St. Albankirchrain,6,1277 A,HGB_1_006_007;HGB_1_006_007;HGB_1_006_008;HGB_1_006_008,"St. Alban-Kirchrain 6, 8, 10 | St. Alban-Kirchrain 6, 8, 10 | St. Alban-Kirchrain 6, 8",street_no_multi,4,2612308.6,1267027.2,47.553845,7.602157,medium,hgb_leer,gb
@@ -4414,7 +4414,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-St-Alban-Thal-41,1862,St. Alban-Thal,41,1281,HGB_1_008_035;HGB_1_008_035,St. Alban-Tal 41 | St. Alban-Tal 41,street_no,2,2612412.1,1267091.2,47.554419,7.603535,high,ok,gb
 1862-B-St-Alban-Thal-44,1862,St. Alban-Thal,44,1279,,,no_location,0,,,,,,,gb
 1862-B-St-Alban-Thal-46,1862,St. Alban-Thal,46,,,,no_location,0,,,,,,,gb
-1862-B-St-Alban-Thal-46,1862,St. Alban-Thal,46,1279,,,no_location,0,,,,,,,gb
+1862-B-St-Alban-Thal-46-2,1862,St. Alban-Thal,46,1279,,,no_location,0,,,,,,,gb
 1862-B-St-Alban-Thal-48,1862,St. Alban-Thal,48,1278 E,HGB_1_008_066;HGB_1_008_066;HGB_1_008_067;HGB_1_008_067,St. Alban-Tal 48 bis 52 | St. Alban-Tal 48 bis 52 | St. Alban-Tal 48-56 und St. Albankirchrain 2,street_no_multi,4,2612386.7,1266999.6,47.553596,7.603195,medium,abweichend,gb
 1862-B-St-Alban-Thal-50,1862,St. Alban-Thal,50,1278 D,,,,0,,,,,,,gb
 1862-B-St-Alban-Thal-52,1862,St. Alban-Thal,52,1278,HGB_1_008_066;HGB_1_008_066,St. Alban-Tal 48 bis 52 | St. Alban-Tal 48 bis 52,street_no_multi,2,2612398.6,1266999.4,47.553594,7.603353,medium,ok,gb
@@ -5003,7 +5003,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Gartenstraße-70,1862,Gartenstraße,70,211 E,,,no_location,0,,,,,,,gb
 1862-B-Gartenstraße-72,1862,Gartenstraße,72,211 F,,,no_location,0,,,,,,,gb
 1862-B-Gasstraße-7,1862,Gasstraße,7,7,,,no_location,0,,,,,,,gb
-1862-B-Gasstraße-7,1862,Gasstraße,7,6,,,no_location,0,,,,,,,gb
+1862-B-Gasstraße-7-2,1862,Gasstraße,7,6,,,no_location,0,,,,,,,gb
 1862-B-Gellertstraße-2,1862,Gellertstraße,2,300 A.,,,,0,,,,,,,gb
 1862-B-Gellertstraße-5,1862,Gellertstraße,5,301,,,no_location,0,,,,,,,gb
 1862-B-Gellertstraße-6,1862,Gellertstraße,6,299 B.,,,,0,,,,,,,gb
@@ -5036,57 +5036,21 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Gemsberg-11,1862,Gemsberg,11,421,HGB_1_062_024,Gemsberg 11,street_no,1,2611131.5,1267288.8,47.556220,7.586527,high,ok,gb
 1862-B-Gerbergasse-1,1862,Gerbergasse,1,1645,HGB_1_063_016,"Gerbergasse 1, 3",street_no_multi,1,2611246.8,1267435.4,47.557535,7.588061,medium,ok,gb
 1862-B-Gerbergasse-2,1862,Gerbergasse,2,1666,HGB_1_063_073,Gerbergasse 2,street_no,1,2611233.6,1267437.8,47.557558,7.587887,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-3,1862,Gerbergasse,3,1647,HGB_1_063_017,Gerbergasse 3,street_no,1,2611247.0,1267428.2,47.557471,7.588064,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-4,1862,Gerbergasse,4,1665,HGB_1_063_076,Gerbergasse 4,street_no,1,2611236.1,1267432.3,47.557508,7.587919,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-5,1862,Gerbergasse,5,1648,HGB_1_063_018,Gerbergasse 5,street_no,1,2611248.8,1267423.2,47.557426,7.588088,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-6,1862,Gerbergasse,6,1664,HGB_1_063_077,Gerbergasse 6,street_no,1,2611237.4,1267429.0,47.557479,7.587936,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-7,1862,Gerbergasse,7,1649,HGB_1_063_021,Gerbergasse 7,street_no,1,2611251.8,1267417.0,47.557371,7.588128,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-8,1862,Gerbergasse,8,1663,HGB_1_063_078,Gerbergasse 8,street_no,1,2611238.4,1267425.9,47.557451,7.587949,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-10,1862,Gerbergasse,10,1661-62,HGB_1_063_079,Gerbergasse 10,street_no,1,2611240.2,1267421.8,47.557413,7.587973,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-11,1862,Gerbergasse,11,1650,HGB_1_063_024,Gerbergasse 11,street_no,1,2611260.4,1267398.2,47.557201,7.588242,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-12,1862,Gerbergasse,12,1660,HGB_1_063_082,Gerbergasse 12,street_no,1,2611242.6,1267414.9,47.557351,7.588005,high,abweichend,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-14,1862,Gerbergasse,14,1659,HGB_1_063_083,Gerbergasse 14,street_no,1,2611245.8,1267404.7,47.557260,7.588047,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-15,1862,Gerbergasse,15,1634 E.,HGB_1_063_026;HGB_1_063_027,"Gerbergasse Theil von 15, Mitte | Gerbergasse Theil von 15, Ecke",street_no,2,2611281.3,1267357.2,47.556832,7.588518,high,abweichend,gb
 1862-B-Gerbergasse-16,1862,Gerbergasse,16,1658,HGB_1_063_084,Gerbergasse 16,street_no,1,2611249.2,1267394.1,47.557165,7.588093,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-18,1862,Gerbergasse,18,1657,HGB_1_063_085,Gerbergasse 18,street_no,1,2611251.9,1267387.0,47.557101,7.588128,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-19,1862,Gerbergasse,19,648,HGB_1_063_028,Gerbergasse 19,street_no,1,2611289.3,1267329.3,47.556581,7.588624,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-20,1862,Gerbergasse,20,1656,HGB_1_063_086,Gerbergasse 20,street_no,1,2611253.5,1267380.9,47.557046,7.588150,high,ok,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
-1862-B-Gerbergasse-alt,1862,Gerbergasse,alt,,,,,0,,,,,,,gb
 1862-B-Gerbergasse-21,1862,Gerbergasse,21,649,HGB_1_063_029,Gerbergasse 21,street_no,1,2611290.6,1267322.6,47.556520,7.588641,high,ok,gb
 1862-B-Gerbergasse-22,1862,Gerbergasse,22,1655,HGB_1_063_087,Gerbergasse 22,street_no,1,2611254.9,1267375.3,47.556995,7.588168,high,ok,gb
 1862-B-Gerbergasse-23,1862,Gerbergasse,23,650,HGB_1_063_030,Gerbergasse 23,street_no,1,2611292.4,1267316.5,47.556465,7.588664,high,ok,gb
@@ -5273,7 +5237,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Heuberg-44,1862,Heuberg,44,396,HGB_1_078_068,Heuberg 44,street_no,1,2611184.7,1267241.9,47.555797,7.587232,high,ok,gb
 1862-B-Heuberg-46,1862,Heuberg,46,395,HGB_1_078_069,Heuberg 46,street_no,1,2611190.1,1267240.1,47.555780,7.587303,high,ok,gb
 1862-B-Heuberg-50,1862,Heuberg,50,392,HGB_1_078_075,Heuberg 50,street_no,1,2611206.2,1267216.2,47.555566,7.587517,high,ok,gb
-1862-B-Heuberg-NeueHaus-Nr,1862,Heuberg,NeueHaus-Nr,Alte Haus-Nro.,,,,0,,,,,,,gb
+1862-B-Heuberg-NeueHaus-Nr-2,1862,Heuberg,NeueHaus-Nr,Alte Haus-Nro.,,,,0,,,,,,,gb
 1862-B-Unterer-Heuberg-1,1862,Unterer Heuberg,1,413,HGB_1_079_008,Unterer Heuberg 1,street_no,1,2611133.6,1267321.3,47.556511,7.586555,high,ok,gb
 1862-B-Unterer-Heuberg-2,1862,Unterer Heuberg,2,419,HGB_1_079_039,Unterer Heuberg 2 / 4,street_no_multi,1,2611147.2,1267305.1,47.556366,7.586735,medium,ok,gb
 1862-B-Unterer-Heuberg-4,1862,Unterer Heuberg,4,,HGB_1_079_039,Unterer Heuberg 2 / 4,street_no_multi,1,2611147.2,1267305.1,47.556366,7.586735,medium,,gb
@@ -5875,51 +5839,30 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Mittlere-Straße-26,1862,Mittlere Straße,26,43,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-28,1862,Mittlere Straße,28,44,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-30,1862,Mittlere Straße,30,45 u. 45 A,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-32,1862,Mittlere Straße,32,46,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-33,1862,Mittlere Straße,33,85 A,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-34,1862,Mittlere Straße,34,46 b,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-35,1862,Mittlere Straße,35,84 c,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-36,1862,Mittlere Straße,36,47 A,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-37,1862,Mittlere Straße,37,83 D,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-38,1862,Mittlere Straße,38,47,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-40,1862,Mittlere Straße,40,48 A,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-42,1862,Mittlere Straße,42,48,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-44,1862,Mittlere Straße,44,49,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-46,1862,Mittlere Straße,46,50 a,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-50,1862,Mittlere Straße,50,61,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-51,1862,Mittlere Straße,51,68,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-52,1862,Mittlere Straße,52,62 a,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-53,1862,Mittlere Straße,53,68 A,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-56,1862,Mittlere Straße,56,63,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-58,1862,Mittlere Straße,58,63 a,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-63,1862,Mittlere Straße,63,70,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-77,1862,Mittlere Straße,77,67,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mittlere-Straße-alt65,1862,Mittlere Straße,alt65,65,HGB_1_091_105;HGB_1_091_106;HGB_1_091_108,St. Johanns-Vorstadt Theil v. 12 neben 10 | St. Johanns-Vorstadt Theil v. 12 neben 14 | St. Johanns-Vorstadt Theil von 14 neben 12,old_no_1862,3,2611034.4,1268006.7,47.562678,7.585254,medium,ok,gb
 1862-B-Mittlere-Straße-82,1862,Mittlere Straße,82,,,,no_location,0,,,,,,,gb
 1862-B-Mittlere-Straße-86,1862,Mittlere Straße,86,66,,,no_location,0,,,,,,,gb
-1862-B-Mittlere-Straße-alt,1862,Mittlere Straße,alt,,,,,0,,,,,,,gb
 1862-B-Mostackerstraße-17,1862,Mostackerstraße,17,152 A b,,,,0,,,,,,,gb
 1862-B-Mostackerstraße-18,1862,Mostackerstraße,18,152,,,no_location,0,,,,,,,gb
-1862-B-Mostackerstraße-alt,1862,Mostackerstraße,alt,,,,,0,,,,,,,gb
-1862-B-Mostackerstraße-alt,1862,Mostackerstraße,alt,,,,,0,,,,,,,gb
 1862-B-Mostackerstraße-alt,1862,Mostackerstraße,alt,,,,,0,,,,,,,gb
 1862-B-Mostackerstraße-19,1862,Mostackerstraße,19,152 A a,,,,0,,,,,,,gb
 1862-B-Mostackerstraße-20,1862,Mostackerstraße,20,153 B,,,,0,,,,,,,gb
@@ -6159,39 +6102,39 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-St-Peters-Berg-38,1862,St. Peters-Berg,38,195,HGB_1_146_062;HGB_1_146_062,Petersberg 38 | Petersberg 38,street_no,2,2611148.4,1267707.7,47.559987,7.586762,high,ok,gb
 1862-B-St-Peters-Berg-40,1862,St. Peters-Berg,40,194,HGB_1_146_060;HGB_1_146_060;HGB_1_146_061;HGB_1_146_061,"Petersberg 36, 40 | Petersberg 36, 40 | Petersberg 36, 40, unterer Theil",street_no_multi,4,2611143.6,1267703.2,47.559946,7.586697,medium,ok,gb
 1862-B-St-Peters-Berg-42,1862,St. Peters-Berg,42,199,HGB_1_146_063;HGB_1_146_063,Petersberg 42 | Petersberg 42,street_no,2,2611160.0,1267699.4,47.559912,7.586915,high,ok,gb
-1862-B-St-Peters-Berg-2,1862,St. Peters-Berg,2,101,HGB_1_147_027,Petersgasse 2,old_no_1862,1,2611141.8,1267831.4,47.561099,7.586676,medium,ok,gb
-1862-B-St-Peters-Berg-4,1862,St. Peters-Berg,4,210,HGB_1_147_031,Petersgasse 4,old_no_1862,1,2611133.9,1267820.9,47.561005,7.586571,medium,ok,gb
-1862-B-St-Peters-Berg-5,1862,St. Peters-Berg,5,220,HGB_1_146_018;HGB_1_146_018,Petersberg 5 | Petersberg 5,street_no,2,2611139.3,1267651.4,47.559481,7.586639,high,abweichend,gb
-1862-B-St-Peters-Berg-6,1862,St. Peters-Berg,6,211,HGB_1_147_032,Petersgasse 6,old_no_1862,1,2611130.6,1267817.8,47.560977,7.586528,medium,ok,gb
-1862-B-St-Peters-Berg-7,1862,St. Peters-Berg,7,221,HGB_1_146_020;HGB_1_146_020,Petersberg 7 | Petersberg 7,street_no,2,2611150.6,1267645.9,47.559431,7.586789,high,abweichend,gb
-1862-B-St-Peters-Berg-8,1862,St. Peters-Berg,8,212,HGB_1_147_033,Petersgasse 8,old_no_1862,1,2611127.7,1267814.9,47.560951,7.586489,medium,ok,gb
-1862-B-St-Peters-Berg-9,1862,St. Peters-Berg,9,225,HGB_1_146_023;HGB_1_146_023,Petersberg 9 | Petersberg 9,street_no,2,2611149.8,1267652.7,47.559492,7.586779,high,abweichend,gb
-1862-B-St-Peters-Berg-10,1862,St. Peters-Berg,10,213,,,no_location,0,,,,,,,gb
-1862-B-St-Peters-Berg-11,1862,St. Peters-Berg,11,226,HGB_1_146_024;HGB_1_146_024,Petersberg 11 | Petersberg 11,street_no,2,2611148.7,1267658.7,47.559546,7.586764,high,abweichend,gb
-1862-B-St-Peters-Berg-12,1862,St. Peters-Berg,12,214,,,no_location,0,,,,,,,gb
-1862-B-St-Peters-Berg-13,1862,St. Peters-Berg,13,227,HGB_1_146_025;HGB_1_146_025,Petersberg 13 | Petersberg 13,street_no,2,2611145.9,1267664.5,47.559598,7.586727,high,abweichend,gb
-1862-B-St-Peters-Berg-15,1862,St. Peters-Berg,15,227 b,HGB_1_146_027;HGB_1_146_027,Petersberg 15 | Petersberg 15,street_no,2,2611142.4,1267669.5,47.559644,7.586680,high,abweichend,gb
-1862-B-St-Peters-Berg-16,1862,St. Peters-Berg,16,91,,,no_location,0,,,,,,,gb
-1862-B-St-Peters-Berg-18,1862,St. Peters-Berg,18,215–216,,,,0,,,,,,,gb
-1862-B-St-Peters-Berg-20,1862,St. Peters-Berg,20,217,HGB_1_147_043;HGB_1_147_044,"Petersgasse 20 | Petersgasse 20, 22",old_no_1862,2,2611088.9,1267814.7,47.560950,7.585973,medium,ok,gb
-1862-B-St-Peters-Berg-22,1862,St. Peters-Berg,22,218,HGB_1_146_050;HGB_1_146_050,Petersberg 22 | Petersberg 22,street_no,2,2611164.3,1267695.0,47.559872,7.586972,high,abweichend,gb
-1862-B-St-Peters-Berg-23,1862,St. Peters-Berg,23,232,HGB_1_146_033;HGB_1_146_033,Petersberg 23 | Petersberg 23,street_no,2,2611123.4,1267686.6,47.559797,7.586428,high,abweichend,gb
-1862-B-St-Peters-Berg-24,1862,St. Peters-Berg,24,222 b,,,,0,,,,,,,gb
-1862-B-St-Peters-Berg-26,1862,St. Peters-Berg,26,219,HGB_1_146_051;HGB_1_146_051,Petersberg 26 | Petersberg 26,street_no,2,2611149.5,1267676.3,47.559704,7.586776,high,abweichend,gb
-1862-B-St-Peters-Berg-28,1862,St. Peters-Berg,28,222,HGB_1_146_052;HGB_1_146_052,Petersberg 28 | Petersberg 28,street_no,2,2611142.4,1267680.3,47.559741,7.586680,high,abweichend,gb
-1862-B-St-Peters-Berg-30,1862,St. Peters-Berg,30,223,HGB_1_146_055;HGB_1_146_055,Petersberg 30 | Petersberg 30,street_no,2,2611137.4,1267684.8,47.559780,7.586615,high,abweichend,gb
-1862-B-St-Peters-Berg-32,1862,St. Peters-Berg,32,224 a,HGB_1_146_056;HGB_1_146_056,Petersberg 32 | Petersberg 32,street_no,2,2611134.1,1267687.9,47.559809,7.586570,high,abweichend,gb
-1862-B-St-Peters-Berg-34,1862,St. Peters-Berg,34,224,HGB_1_146_059;HGB_1_146_059,Petersberg 34 | Petersberg 34,street_no,2,2611140.8,1267699.6,47.559914,7.586660,high,abweichend,gb
-1862-B-St-Peters-Berg-36,1862,St. Peters-Berg,36,228 d,HGB_1_146_060;HGB_1_146_060;HGB_1_146_061;HGB_1_146_061,"Petersberg 36, 40 | Petersberg 36, 40 | Petersberg 36, 40, unterer Theil",street_no_multi,4,2611143.6,1267703.2,47.559946,7.586697,medium,abweichend,gb
-1862-B-St-Peters-Berg-38,1862,St. Peters-Berg,38,228,HGB_1_146_062;HGB_1_146_062,Petersberg 38 | Petersberg 38,street_no,2,2611148.4,1267707.7,47.559987,7.586762,high,abweichend,gb
-1862-B-St-Peters-Berg-40,1862,St. Peters-Berg,40,231,HGB_1_146_060;HGB_1_146_060;HGB_1_146_061;HGB_1_146_061,"Petersberg 36, 40 | Petersberg 36, 40 | Petersberg 36, 40, unterer Theil",street_no_multi,4,2611143.6,1267703.2,47.559946,7.586697,medium,abweichend,gb
-1862-B-St-Peters-Berg-42,1862,St. Peters-Berg,42,231 A,HGB_1_146_063;HGB_1_146_063,Petersberg 42 | Petersberg 42,street_no,2,2611160.0,1267699.4,47.559912,7.586915,high,abweichend,gb
-1862-B-St-Peters-Berg-44,1862,St. Peters-Berg,44,233,HGB_1_147_057;HGB_1_147_062,"Petersgasse 40, 42, 44 | Petersgasse 44",old_no_1862,2,2611084.3,1267680.4,47.559742,7.585909,medium,ok,gb
-1862-B-St-Peters-Berg-46,1862,St. Peters-Berg,46,234,HGB_1_147_068,Petersgasse 46,old_no_1862,1,2611075.4,1267672.4,47.559670,7.585790,medium,ok,gb
-1862-B-St-Peters-Berg-48,1862,St. Peters-Berg,48,235,HGB_1_147_069,Petersgasse 48,old_no_1862,1,2611068.6,1267662.9,47.559585,7.585700,medium,ok,gb
-1862-B-St-Peters-Berg-50,1862,St. Peters-Berg,50,236,HGB_1_147_070,Petersgasse 50,old_no_1862,1,2611066.2,1267658.4,47.559545,7.585668,medium,ok,gb
-1862-B-St-Peters-Berg-52,1862,St. Peters-Berg,52,237 a,,,,0,,,,,,,gb
-1862-B-St-Peters-Berg-54,1862,St. Peters-Berg,54,238,HGB_1_147_072,Petersgasse 54,old_no_1862,1,2611064.7,1267650.4,47.559472,7.585647,medium,ok,gb
+1862-B-St-Peters-Gasse-2,1862,St. Peters-Gasse,2,101,HGB_1_147_027;HGB_1_147_027,Petersgasse 2 | Petersgasse 2,street_no,2,2611141.8,1267831.4,47.561099,7.586676,high,ok,gb
+1862-B-St-Peters-Gasse-4,1862,St. Peters-Gasse,4,210,HGB_1_147_031;HGB_1_147_031,Petersgasse 4 | Petersgasse 4,street_no,2,2611133.9,1267820.9,47.561005,7.586571,high,ok,gb
+1862-B-St-Peters-Gasse-5,1862,St. Peters-Gasse,5,220,HGB_1_147_012;HGB_1_147_012,Petersgasse 5 | Petersgasse 5,street_no,2,2611127.2,1267794.0,47.560763,7.586481,high,ok,gb
+1862-B-St-Peters-Gasse-6,1862,St. Peters-Gasse,6,211,HGB_1_147_032;HGB_1_147_032,Petersgasse 6 | Petersgasse 6,street_no,2,2611130.6,1267817.8,47.560977,7.586528,high,ok,gb
+1862-B-St-Peters-Gasse-7,1862,St. Peters-Gasse,7,221,HGB_1_147_013;HGB_1_147_013,Petersgasse 7 | Petersgasse 7,street_no,2,2611126.5,1267782.0,47.560655,7.586472,high,ok,gb
+1862-B-St-Peters-Gasse-8,1862,St. Peters-Gasse,8,212,HGB_1_147_033;HGB_1_147_033,Petersgasse 8 | Petersgasse 8,street_no,2,2611127.7,1267814.9,47.560951,7.586489,high,ok,gb
+1862-B-St-Peters-Gasse-9,1862,St. Peters-Gasse,9,225,HGB_1_147_014;HGB_1_147_014,Petersgasse 9 | Petersgasse 9,street_no,2,2611124.4,1267770.4,47.560550,7.586444,high,ok,gb
+1862-B-St-Peters-Gasse-10,1862,St. Peters-Gasse,10,213,HGB_1_147_034;HGB_1_147_034,Petersgasse 10 | Petersgasse 10,street_no,2,2611123.6,1267810.4,47.560911,7.586434,high,ok,gb
+1862-B-St-Peters-Gasse-11,1862,St. Peters-Gasse,11,226,HGB_1_147_016;HGB_1_147_016,Petersgasse 11 | Petersgasse 11,street_no,2,2611123.4,1267764.3,47.560496,7.586430,high,ok,gb
+1862-B-St-Peters-Gasse-12,1862,St. Peters-Gasse,12,214,HGB_1_147_037;HGB_1_147_037,Petersgasse 12 | Petersgasse 12,street_no,2,2611107.7,1267818.7,47.560985,7.586223,high,ok,gb
+1862-B-St-Peters-Gasse-13,1862,St. Peters-Gasse,13,227,HGB_1_147_018;HGB_1_147_018,"Petersgasse 13, 15 | Petersgasse 13, 15",street_no_multi,2,2611122.1,1267755.6,47.560417,7.586413,medium,ok,gb
+1862-B-St-Peters-Gasse-15,1862,St. Peters-Gasse,15,227 b,HGB_1_147_018;HGB_1_147_018,"Petersgasse 13, 15 | Petersgasse 13, 15",street_no_multi,2,2611122.1,1267755.6,47.560417,7.586413,medium,abweichend,gb
+1862-B-St-Peters-Gasse-16,1862,St. Peters-Gasse,16,91,HGB_1_147_040;HGB_1_147_040,Petersgasse 16 | Petersgasse 16,street_no,2,2611101.4,1267827.2,47.561062,7.586140,high,ok,gb
+1862-B-St-Peters-Gasse-18,1862,St. Peters-Gasse,18,215–216,HGB_1_147_041;HGB_1_147_041;HGB_1_147_042;HGB_1_147_042,Petersgasse Theil von 18 neben 16 | Petersgasse Theil von 18 neben 16 | Petersgasse Theil von 18 neben 20,street_no_multi,4,2611093.4,1267827.0,47.561060,7.586034,medium,ok,gb
+1862-B-St-Peters-Gasse-20,1862,St. Peters-Gasse,20,217,HGB_1_147_043;HGB_1_147_043,Petersgasse 20 | Petersgasse 20,street_no,2,2611085.9,1267815.8,47.560960,7.585933,high,ok,gb
+1862-B-St-Peters-Gasse-22,1862,St. Peters-Gasse,22,218,HGB_1_147_045;HGB_1_147_045,Petersgasse 22 | Petersgasse 22,street_no,2,2611097.9,1267811.3,47.560919,7.586092,high,ok,gb
+1862-B-St-Peters-Gasse-23,1862,St. Peters-Gasse,23,232,HGB_1_147_023;HGB_1_147_023;HGB_1_147_023;HGB_1_147_023,"Petersgasse 23, 25 laut Löffelschem Stadtplan, 23 laut Adressbuch von 1862 | Petersgasse 23, 25 laut Löffelschem Stadtplan, 23 laut Adressbuch von 1862 | Petersgasse 23, 25 laut Löffelschem Stadtplan, 23 laut Adressbuch von 1862",street_no_multi,4,2611092.5,1267672.2,47.559668,7.586017,medium,ok,gb
+1862-B-St-Peters-Gasse-24,1862,St. Peters-Gasse,24,222 b,HGB_1_147_046;HGB_1_147_046;HGB_1_147_047;HGB_1_147_047;HGB_1_147_048,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28",street_no_multi,6,2611114.6,1267796.5,47.560785,7.586315,medium,abweichend,gb
+1862-B-St-Peters-Gasse-26,1862,St. Peters-Gasse,26,219,HGB_1_147_049;HGB_1_147_049,Petersgasse 26 | Petersgasse 26,street_no,2,2611114.8,1267797.3,47.560793,7.586318,high,ok,gb
+1862-B-St-Peters-Gasse-28,1862,St. Peters-Gasse,28,222,HGB_1_147_046;HGB_1_147_046;HGB_1_147_047;HGB_1_147_047;HGB_1_147_048,"Petersgasse 24, 26, 28, 30 | Petersgasse 24, 26, 28, 30 | Petersgasse 24, 28",street_no_multi,6,2611114.6,1267796.5,47.560785,7.586315,medium,ok,gb
+1862-B-St-Peters-Gasse-30,1862,St. Peters-Gasse,30,223,HGB_1_147_050;HGB_1_147_050,Petersgasse 30 | Petersgasse 30,street_no,2,2611076.5,1267796.6,47.560787,7.585808,high,ok,gb
+1862-B-St-Peters-Gasse-32,1862,St. Peters-Gasse,32,224 a,HGB_1_147_051;HGB_1_147_051,"Petersgasse 32, 34 | Petersgasse 32, 34",street_no_multi,2,2611111.4,1267773.4,47.560578,7.586271,medium,abweichend,gb
+1862-B-St-Peters-Gasse-34,1862,St. Peters-Gasse,34,224,,,no_location,0,,,,,,,gb
+1862-B-St-Peters-Gasse-36,1862,St. Peters-Gasse,36,228 d,HGB_1_147_053;HGB_1_147_053,"Petersgasse 36, 38 | Petersgasse 36, 38",street_no_multi,2,2611109.1,1267744.9,47.560322,7.586241,medium,abweichend,gb
+1862-B-St-Peters-Gasse-38,1862,St. Peters-Gasse,38,228,HGB_1_147_053;HGB_1_147_053,"Petersgasse 36, 38 | Petersgasse 36, 38",street_no_multi,2,2611109.1,1267744.9,47.560322,7.586241,medium,ok,gb
+1862-B-St-Peters-Gasse-40,1862,St. Peters-Gasse,40,231,HGB_1_147_056;HGB_1_147_056;HGB_1_147_057;HGB_1_147_057,"Petersgasse 40, 42 | Petersgasse 40, 42 | Petersgasse 40, 42, 44",street_no_multi,4,2611089.0,1267684.9,47.559783,7.585972,medium,ok,gb
+1862-B-St-Peters-Gasse-42,1862,St. Peters-Gasse,42,231 A,HGB_1_147_056;HGB_1_147_056;HGB_1_147_057;HGB_1_147_057,"Petersgasse 40, 42 | Petersgasse 40, 42 | Petersgasse 40, 42, 44",street_no_multi,4,2611089.0,1267684.9,47.559783,7.585972,medium,abweichend,gb
+1862-B-St-Peters-Gasse-44,1862,St. Peters-Gasse,44,233,HGB_1_147_062;HGB_1_147_062,Petersgasse 44 | Petersgasse 44,street_no,2,2611080.8,1267676.8,47.559710,7.585862,high,ok,gb
+1862-B-St-Peters-Gasse-46,1862,St. Peters-Gasse,46,234,HGB_1_147_068;HGB_1_147_068,Petersgasse 46 | Petersgasse 46,street_no,2,2611075.4,1267672.4,47.559670,7.585790,high,ok,gb
+1862-B-St-Peters-Gasse-48,1862,St. Peters-Gasse,48,235,HGB_1_147_069;HGB_1_147_069,Petersgasse 48 | Petersgasse 48,street_no,2,2611068.6,1267662.9,47.559585,7.585700,high,ok,gb
+1862-B-St-Peters-Gasse-50,1862,St. Peters-Gasse,50,236,HGB_1_147_070;HGB_1_147_070,Petersgasse 50 | Petersgasse 50,street_no,2,2611066.2,1267658.4,47.559545,7.585668,high,ok,gb
+1862-B-St-Peters-Gasse-52,1862,St. Peters-Gasse,52,237 a,HGB_1_147_071;HGB_1_147_071,Petersgasse 52 | Petersgasse 52,street_no,2,2611065.0,1267655.1,47.559515,7.585652,high,abweichend,gb
+1862-B-St-Peters-Gasse-54,1862,St. Peters-Gasse,54,238,HGB_1_147_072;HGB_1_147_072,Petersgasse 54 | Petersgasse 54,street_no,2,2611064.7,1267650.4,47.559472,7.585647,high,ok,gb
 1862-B-St-Peters-Graben-1,1862,St. Peters-Graben,1,91,HGB_1_148_009;HGB_1_148_009,Petersgraben 1 | Petersgraben 1,street_no,2,2611109.0,1267861.1,47.561367,7.586242,high,ok,gb
 1862-B-St-Peters-Graben-2,1862,St. Peters-Graben,2,271,HGB_1_223_020,Totentanz 19 und St. Petersgraben 2,old_no_1862,1,2611062.3,1267855.8,47.561320,7.585621,medium,ok,gb
 1862-B-St-Peters-Graben-3,1862,St. Peters-Graben,3,215–216,,,,0,,,,,,,gb
@@ -6595,7 +6538,6 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Spalenberg-11,1862,Spalenberg,11,1708,HGB_1_194_021,Spalenberg 11,street_no,1,2611161.8,1267398.1,47.557202,7.586931,high,ok,gb
 1862-B-Spalenberg-12,1862,Spalenberg,12,602,HGB_1_194_072,Spalenberg 12,street_no,1,2611125.2,1267411.9,47.557326,7.586446,high,ok,gb
 1862-B-Spalenberg-NeueHaus-Nr,1862,Spalenberg,NeueHaus-Nr,Alte Haus-Nro.,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-13,1862,Spalenberg,13,1707,HGB_1_194_022,Spalenberg 13,street_no,1,2611129.6,1267402.1,47.557239,7.586504,high,ok,gb
 1862-B-Spalenberg-14,1862,Spalenberg,14,603,HGB_1_194_073,Spalenberg 14,street_no,1,2611120.9,1267404.4,47.557259,7.586388,high,ok,gb
 1862-B-Spalenberg-15,1862,Spalenberg,15,1706,HGB_1_194_023,Spalenberg 15,street_no,1,2611126.5,1267396.7,47.557190,7.586463,high,ok,gb
@@ -6625,52 +6567,23 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Spalenberg-39,1862,Spalenberg,39,481,HGB_1_194_040,Spalenberg 39,street_no,1,2611054.3,1267353.6,47.556803,7.585503,high,ok,gb
 1862-B-Spalenberg-40,1862,Spalenberg,40,479,HGB_1_194_096,Spalenberg 40,street_no,1,2611049.5,1267362.3,47.556882,7.585439,high,ok,gb
 1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-41,1862,Spalenberg,41,477,HGB_1_194_043,Spalenberg 41,street_no,1,2611049.3,1267351.4,47.556784,7.585436,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-42,1862,Spalenberg,42,478,HGB_1_194_099;HGB_1_194_100,Spalenberg 42 | Spalenberg 42 u. Nadelberg 34,street_no,2,2611047.2,1267363.5,47.556893,7.585408,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-43,1862,Spalenberg,43,476,HGB_1_194_047,Spalenberg 43,street_no,1,2611043.9,1267349.9,47.556770,7.585364,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-44,1862,Spalenberg,44,475,HGB_1_194_101,Spalenberg 44,street_no,1,2611041.0,1267358.3,47.556846,7.585325,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-45,1862,Spalenberg,45,474,HGB_1_194_049,Spalenberg 45,street_no,1,2611040.8,1267348.8,47.556760,7.585322,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-46,1862,Spalenberg,46,472,HGB_1_194_103,Spalenberg 46,street_no,1,2611035.8,1267356.5,47.556830,7.585257,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-47,1862,Spalenberg,47,473,HGB_1_194_050,Spalenberg 47,street_no,1,2611036.7,1267347.2,47.556746,7.585269,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-48,1862,Spalenberg,48,471,HGB_1_194_104,Spalenberg 48,street_no,1,2611028.7,1267355.4,47.556820,7.585162,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-49,1862,Spalenberg,49,447,HGB_1_194_051,Spalenberg 49,street_no,1,2611030.9,1267344.8,47.556725,7.585192,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-50,1862,Spalenberg,50,470,HGB_1_194_105,Spalenberg 50,street_no,1,2611022.8,1267356.5,47.556830,7.585084,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-51,1862,Spalenberg,51,449,HGB_1_194_052,Spalenberg 51,street_no,1,2611018.3,1267336.9,47.556654,7.585024,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-52,1862,Spalenberg,52,469,HGB_1_194_106,Spalenberg 52,street_no,1,2611018.3,1267357.4,47.556839,7.585024,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-53,1862,Spalenberg,53,450,HGB_1_194_053,Spalenberg 53,street_no,1,2611012.3,1267341.4,47.556695,7.584944,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-54,1862,Spalenberg,54,468,HGB_1_194_108,Spalenberg 54,street_no,1,2611014.7,1267359.1,47.556854,7.584977,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-55,1862,Spalenberg,55,451,HGB_1_194_054,Spalenberg 55,street_no,1,2611005.7,1267346.6,47.556741,7.584857,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
 1862-B-Spalenberg-56,1862,Spalenberg,56,467,HGB_1_194_110,Spalenberg 56,street_no,1,2611011.1,1267360.7,47.556868,7.584929,high,ok,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-alt,1862,Spalenberg,alt,,,,,0,,,,,,,gb
-1862-B-Spalenberg-NeueHaus-Nr,1862,Spalenberg,NeueHaus-Nr,Alte Haus-Nro.,,,,0,,,,,,,gb
+1862-B-Spalenberg-NeueHaus-Nr-2,1862,Spalenberg,NeueHaus-Nr,Alte Haus-Nro.,,,,0,,,,,,,gb
 1862-B-Spalenberg-57,1862,Spalenberg,57,452,HGB_1_194_055,Spalenberg 57,street_no,1,2611001.7,1267349.7,47.556769,7.584804,high,ok,gb
 1862-B-Spalenberg-58,1862,Spalenberg,58,466,HGB_1_194_111,Spalenberg 58,street_no,1,2611006.4,1267362.6,47.556885,7.584866,high,ok,gb
 1862-B-Spalenberg-59,1862,Spalenberg,59,453,HGB_1_194_056,Spalenberg 59,street_no,1,2610997.5,1267352.6,47.556796,7.584747,high,ok,gb
@@ -7113,15 +7026,15 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Weiße-Gasse-26,1862,Weiße-Gasse,26,1143,HGB_1_229_040;HGB_1_229_040,Weisse Gasse 26 | Weisse Gasse 26,street_no,2,2611372.1,1267199.0,47.555408,7.589721,high,ok,gb
 1862-B-Weiße-Gasse-28,1862,Weiße-Gasse,28,1144—45—46,HGB_1_229_041;HGB_1_229_041;HGB_1_229_042;HGB_1_229_042,"Weisse Gasse 28 | Weisse Gasse 28 | Weisse Gasse Theil von 28, Mitte",street_no,4,2611362.2,1267166.5,47.555115,7.589588,high,abweichend,gb
 1862-B-GB-11,1862,Weiße-Gasse,11,11,HGB_1_229_014;HGB_1_229_014,Weisse Gasse 11 | Weisse Gasse 11,street_no,2,2611376.9,1267222.1,47.555615,7.589785,high,abweichend,gb
-1862-B-Weiße-Gasse-1,1862,Weiße-Gasse,1,330,HGB_1_229_009;HGB_1_229_009,"Weisse Gasse Theil von 1, Ecke | Weisse Gasse Theil von 1, Ecke",street_no,2,2611362.5,1267262.1,47.555975,7.589595,high,abweichend,kb
-1862-B-Weiße-Gasse-2,1862,Weiße-Gasse,2,324,HGB_1_229_026;HGB_1_229_026,Weisse Gasse 2 | Weisse Gasse 2,street_no,2,2611353.8,1267257.1,47.555930,7.589479,high,abweichend,kb
-1862-B-Weiße-Gasse-3,1862,Weiße-Gasse,3,329,HGB_1_229_010;HGB_1_229_010,Weisse Gasse 3 | Weisse Gasse 3,street_no,2,2611367.2,1267250.2,47.555868,7.589656,high,abweichend,kb
-1862-B-Weiße-Gasse-5,1862,Weiße-Gasse,5,327—328,HGB_1_229_012;HGB_1_229_012,Weisse Gasse 5 | Weisse Gasse 5,street_no,2,2611370.8,1267242.8,47.555801,7.589704,high,abweichend,kb
-1862-B-Weiße-Gasse-6,1862,Weiße-Gasse,6,325,HGB_1_229_029;HGB_1_229_029,Weisse Gasse 6 | Weisse Gasse 6,street_no,2,2611357.0,1267248.0,47.555849,7.589521,high,abweichend,kb
-1862-B-Weiße-Gasse-8,1862,Weiße-Gasse,8,326 A,HGB_1_229_030;HGB_1_229_030,Weisse Gasse 8 | Weisse Gasse 8,street_no,2,2611358.3,1267244.1,47.555813,7.589538,high,abweichend,kb
-1862-B-Weiße-Gasse-10,1862,Weiße-Gasse,10,,HGB_1_229_031;HGB_1_229_031,Weisse Gasse 10 | Weisse Gasse 10,street_no,2,2611360.1,1267240.2,47.555778,7.589561,high,,kb
-1862-B-Weiße-Gasse-12,1862,Weiße-Gasse,12,326,HGB_1_229_033;HGB_1_229_033,Weisse Gasse 12 | Weisse Gasse 12,street_no,2,2611361.6,1267236.0,47.555740,7.589582,high,abweichend,kb
-1862-B-Weiße-Gasse-14,1862,Weiße-Gasse,14,353,HGB_1_229_034;HGB_1_229_034,Weisse Gasse 14 | Weisse Gasse 14,street_no,2,2611363.3,1267231.3,47.555698,7.589605,high,abweichend,kb
+1862-B-Badergäßlein-1,1862,Badergäßlein,1,330,HGB_1_017_007,Badergässlein 1,street_no,1,2611470.9,1267901.1,47.561720,7.591050,high,ok,kb
+1862-B-Badergäßlein-2,1862,Badergäßlein,2,324,HGB_1_017_012,"Badergässlein 2, 4",street_no_multi,1,2611469.5,1267895.1,47.561667,7.591032,medium,ok,kb
+1862-B-Badergäßlein-3,1862,Badergäßlein,3,329,HGB_1_017_008,Badergässlein 3,street_no,1,2611478.9,1267904.7,47.561752,7.591158,high,ok,kb
+1862-B-Badergäßlein-5,1862,Badergäßlein,5,327—328,HGB_1_017_009,Badergässlein 5,street_no,1,2611488.0,1267908.2,47.561784,7.591279,high,ok,kb
+1862-B-Badergäßlein-6,1862,Badergäßlein,6,325,HGB_1_017_013,Badergässlein 6,street_no,1,2611479.8,1267899.3,47.561704,7.591169,high,ok,kb
+1862-B-Badergäßlein-8,1862,Badergäßlein,8,326 A,,,no_location,0,,,,,,,kb
+1862-B-Badergäßlein-10,1862,Badergäßlein,10,,HGB_1_017_016,"Badergässlein 8, 10, 12",street_no_multi,1,2611488.2,1267902.0,47.561728,7.591282,medium,,kb
+1862-B-Badergäßlein-12,1862,Badergäßlein,12,326,HGB_1_017_016,"Badergässlein 8, 10, 12",street_no_multi,1,2611488.2,1267902.0,47.561728,7.591282,medium,ok,kb
+1862-B-Badergäßlein-14,1862,Badergäßlein,14,353,HGB_1_017_018,Badergässlein 14,street_no,1,2611501.8,1267907.1,47.561774,7.591462,high,ok,kb
 1862-B-Bäumleinhofweg-5,1862,Bäumleinhofweg,5,74,,,no_location,0,,,,,,,kb
 1862-B-Bäumleinhofweg-7,1862,Bäumleinhofweg,7,90,HGB_1_117_024,Lindenberg 2,old_no_1862,1,2611704.5,1267569.0,47.558729,7.594146,medium,ok,kb
 1862-B-Bäumleinhofweg-10,1862,Bäumleinhofweg,10,91,HGB_1_117_025,Lindenberg 4,old_no_1862,1,2611702.7,1267565.0,47.558693,7.594122,medium,ok,kb
@@ -7240,8 +7153,6 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Fischerweg-11,1862,Fischerweg,11,52 C,,,,0,,,,,,,kb
 1862-B-Freiburger-Straße-1,1862,Freiburger-Straße,1,63 A,,,,0,,,,,,,kb
 1862-B-Freiburger-Straße-2,1862,Freiburger-Straße,2,62 A,,,,0,,,,,,,kb
-1862-B-Freiburger-Straße-alt,1862,Freiburger-Straße,alt,,,,,0,,,,,,,kb
-1862-B-Freiburger-Straße-alt,1862,Freiburger-Straße,alt,,,,,0,,,,,,,kb
 1862-B-Freiburger-Straße-3,1862,Freiburger-Straße,3,63,HGB_1_159_122;HGB_1_159_123,"Rheingasse 58, 60 | Rheingasse 60",old_no_1862,2,2611619.4,1267627.1,47.559253,7.593016,medium,ok,kb
 1862-B-Gotterbarmweg-10,1862,Gotterbarmweg,10,,,,no_location,0,,,,,,,kb
 1862-B-Gotterbarmweg-15,1862,Gotterbarmweg,15,86,HGB_1_159_141,Rheingasse 84,old_no_1862,1,2611683.4,1267587.2,47.558893,7.593867,medium,ok,kb
@@ -7754,7 +7665,7 @@ building_id,volume,street_raw,building_no,house_no_old,dossier_id,dossier_title,
 1862-B-Riehenstraße-14,1862,Riehenstraße,14,20 c,,,,0,,,,,,,kb
 1862-B-Riehenstraße-15,1862,Riehenstraße,15,14,HGB_1_159_032,Rheingasse 15,old_no_1862,1,2611526.5,1267760.9,47.560458,7.591786,medium,ok,kb
 1862-B-Riehenstraße-16,1862,Riehenstraße,16,21,HGB_1_179_008;HGB_1_179_009;HGB_1_179_010,"Schafgässlein 1, 3, 5 | Schafgässlein 1, 3, 5, 7 | Schafgässlein 3",old_no_1862,3,2611565.8,1267762.5,47.560472,7.592309,medium,ok,kb
-1862-B-Riehenstraße-17,1862,Riehenstraße,17,16,HGB_1_159_090;HGB_1_229_013,Rheingasse 10 | Weisse Gasse 7,old_no_1862,2,2611446.2,1267488.2,47.558008,7.590712,medium,ok,kb
+1862-B-Riehenstraße-17,1862,Riehenstraße,17,16,HGB_1_159_090,Rheingasse 10,old_no_1862,1,2611520.4,1267742.3,47.560291,7.591705,medium,ok,kb
 1862-B-Riehenstraße-18,1862,Riehenstraße,18,21 a,,,,0,,,,,,,kb
 1862-B-Riehenstraße-19,1862,Riehenstraße,19,15,HGB_1_159_087,Rheingasse 8,old_no_1862,1,2611510.8,1267756.5,47.560419,7.591577,medium,ok,kb
 1862-B-Riehenstraße-20,1862,Riehenstraße,20,21 b,,,,0,,,,,,,kb

@@ -226,6 +226,12 @@ Flag-Durchgang auf der Kontrollseite ist die zweite Stufe.
 Nach den Korrekturen über alle Seiten: 13827 Adresszeilen (13688 high, 135 medium,
 4 review), 7986 Gebäude (7958 high), 6941 Bewohner.
 
+Stand 27.11.2026 (#5): 7897 Gebäude, 7030 Bewohner, jede `building_id` eindeutig. Strassentitel in Zeile 3 einer
+Seite galten als Kolumnentitel (236 Gebäude auf 30 Seiten bei der Strasse der Vorseite), 1862 wurden Tabellenzeilen
+ohne Nummer als Gebäude gelesen (89, jetzt Bewohner bzw. Hausname), und 1862 beginnt eine neue Strasse ohne eigenen
+Titel nach dem Kolumnentitel (St. Peters-Gasse, Badergäßlein). Dieselbe Nummer zweimal (zwei Eigentümerzeilen)
+gibt `-2`, `-3`; die erste Zeile behält ihre ID.
+
 ## 3. Architektur der Pipeline
 
 Wie Aarau: `01` Seitenbilder → `02` ATR (zwei Leser) → `03` Zeilen/Einträge → `04` Parser

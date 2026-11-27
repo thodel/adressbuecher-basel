@@ -162,7 +162,7 @@ def main() -> None:
     auth, tel = authority(), phone()
     zrel, zstat = zuzuege()
     labels = {**site_nav.LABELS["de"], **K.LABELS, **EXTRA_LABELS}
-    recs, seen = [], defaultdict(int)
+    recs = []
     for key, _label, files, _id, cols in K.TABS:
         if key in SKIP_TABS:
             continue
@@ -172,10 +172,7 @@ def main() -> None:
             vol = r.get("volume", "")
             if not vol[:4].isdigit():
                 continue
-            rid = r[cols[0]]
-            seen[rid] += 1
-            if seen[rid] > 1:  # 05_buildings.csv: zwei Eigentümer-Zeilen mit derselben building_id
-                rid = f"{rid}#{seen[rid]}"
+            rid = r[cols[0]]  # eindeutig; zweite Adresse eines Eintrags «#2» (aus 90_erstblick.load)
             eid = rid.split("#")[0]
             no = r.get("building_no") or r.get("building_nos", "")
             st = r.get("street_raw", "")

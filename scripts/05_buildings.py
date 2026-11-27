@@ -84,6 +84,18 @@ def _owner_fields(owner_text: str, prev_surname: str = "") -> tuple[str, str]:
     return e["surname"], oentry
 
 
+_USED_IDS: dict[str, int] = {}
+
+
+def unique_id(bid: str) -> str:
+    """Gebäude-ID eindeutig machen: steht dieselbe Nummer zweimal (zwei Eigentümerzeilen eines Hauses, «404 Dättwyler …»
+    und «404 Geigy …»), bekommt die zweite «-2», die dritte «-3». Die erste behält die ID, also bleiben bestehende
+    Verweise (Flags, Verortung) gültig. Reihenfolge = Lesefolge, darum stabil von Lauf zu Lauf."""
+    n = _USED_IDS.get(bid, 0) + 1
+    _USED_IDS[bid] = n
+    return bid if n == 1 else f"{bid}-{n}"
+
+
 def _resident(s: str, cur: dict, volume: str, page: int, i: int, n: int, street: str) -> dict:
     e = parse_entry(s, cur["owner_surname"], addresses_override=[])
     e = {k: v for k, v in e.items() if k != "_addresses"}
@@ -104,6 +116,7 @@ def parse_building_page_basel(text: str, volume: str, page: int, street: str = "
     prev = prev_owner or {}
     quarter_name = (prev_owner or {}).get("quarter", "") if volume != "1862" else ""
     lines = prenormalise(text).split("\n")
+    head_street = ""   # 1862: erste Strasse laut Kolumnentitel, bis ein Strassentitel oder die erste Nummer kommt
     for i, raw in enumerate(lines, start=1):
         line = raw.rstrip()
         s = line.strip()
@@ -115,10 +128,18 @@ def parse_building_page_basel(text: str, volume: str, page: int, street: str = "
         qm = re.match(r"^(?:[A-H]\.\s+)?(?P<q>[A-ZÄÖÜ][\w.\- ]*?-Quartier)\.?$", s)
         if qm and not line.startswith("  "):
             quarter_name = qm.group("q"); continue           # «A. St. Johann-Quartier.» (1841/1850)
-        if i <= 3 and not line.startswith("  ") and (re.match(r"^\d+\s*$", s) or (RUNHEAD_RE.match(s) and "|" not in s and "," not in s)):
-            # Kolumnentitel: «Steinen-Quartier. 33», «74 St. Johann-Vorstadt. — Kanonengasse.»
-            if not street and volume == "1862" and "—" in s:
-                street = re.sub(r"^\d+\s+", "", s).split("—")[0].strip().rstrip(".")   # erste Strasse der Seite
+        sr = re.sub(r"\s*\|\s*", " ", s) if volume == "1862" and s.count("|") == 1 else s   # «108 | St. Peters-Gasse.»
+        if i <= 3 and not line.startswith("  ") and (re.match(r"^\d+\s*$", s) or (RUNHEAD_RE.match(sr) and "|" not in sr and "," not in sr
+                                                                                and re.search(r"\d|—|Quartier", sr))):
+            # Kolumnentitel nur mit Seitenzahl, «—» oder «Quartier» («Steinen-Quartier. 33», «74 St. Johann-Vorstadt. —
+            # Kanonengasse.», 1850 «Spahlen - Quartier.»); «St. Alban-Graben.» oder «Heuberg.» in Zeile 3 ist ein
+            # Strassentitel. 1862 nennt der Kolumnentitel die erste Strasse der Seite; sie gilt erst, wenn die Seite ohne
+            # eigenen Strassentitel mit einer kleineren Nummer neu beginnt (siehe head_street unten), z. B.
+            # «Badergäßlein. — Bäumleinhofweg.» nach Weiße-Gasse 28 oder «St. Peters-Gasse.» nach St. Peters-Berg 36.
+            first = re.sub(r"^\d+\s+|\s+\d+$", "", sr).split("—")[0].strip().rstrip(".")
+            if volume == "1862" and first and not re.match(r"^\d+$", first) \
+                    and ". " not in re.sub(r"\bSt\.\s", "St ", first):   # «Gerbergäßl. Grünpfahlgäßlein. …» ist eine Liste
+                head_street = first
             continue
         indented = line.startswith("  ")
         tm = TABLE_RE.match(s) if volume == "1862" and "|" in s else None
@@ -127,7 +148,19 @@ def parse_building_page_basel(text: str, volume: str, page: int, street: str = "
             new, quarter, old, name, rest = (tm.group(k).strip() for k in ("new", "quarter", "old", "name", "rest"))
             if not new and not old and not rest:
                 continue
+            if not new and not old and cur is not None and not quarter:
+                # «  |   |   | z. gold. Lamm. |   Bohny-Krumm, …»: Fortsetzung des Hauses darüber (Hausname, Bewohner)
+                if name:
+                    cur["house_name"] = (cur["house_name"] + " " + name.rstrip(".")).strip()
+                if rest:
+                    residents.append(_resident(rest.rstrip("."), cur, volume, page, i, len(residents) + 1, street))
+                continue
             rest = rest.strip()
+            if head_street and new:
+                n_new, n_prev = re.match(r"\d*", new).group(0), re.match(r"\d*", prev.get("building_no", "")).group(0)
+                if n_new and n_prev and int(n_new) < int(n_prev):
+                    street = head_street       # neue Strasse ohne eigenen Titel: die aus dem Kolumnentitel
+                head_street = ""
             owner_text, btype = split_type(rest) if rest else ("", "")
             d = DITTO_RE.match(owner_text) if owner_text else None
             if d:
@@ -138,7 +171,7 @@ def parse_building_page_basel(text: str, volume: str, page: int, street: str = "
                 surname, oentry = _owner_fields(owner_text) if owner_text else ("", "")
             first = re.sub(r"\s+", "", new.split("u.")[0].split("—")[0]) if new else ("alt" + re.sub(r"\s+", "", old))
             key = re.sub(r"[^\wäöüÄÖÜ-]+", "", street.replace(" ", "-"))[:40]
-            cur = {"building_id": f"{volume}-B-{key}-{first}", "volume": volume, "page": str(page), "line": i,
+            cur = {"building_id": unique_id(f"{volume}-B-{key}-{first}"), "volume": volume, "page": str(page), "line": i,
                    "building_no": first, "building_nos": re.sub(r"\s+", " ", new), "marker": "",
                    "house_no_new": re.sub(r"\s+", " ", new), "house_no_old": re.sub(r"\s+", " ", old),
                    "quarter": quarter.rstrip("."), "house_name": name.rstrip("."), "city_part": city_part,
@@ -178,7 +211,7 @@ def parse_building_page_basel(text: str, volume: str, page: int, street: str = "
                     conf, same = "medium", "teil"
             cp_key = "KB" if re.search(r"Klein", city_part or "") else ("GB" if city_part else "")
             bid = f"{volume}-B-" + (cp_key + "-" if cp_key else "") + (pre + "-" if pre else "") + first
-            cur = {"building_id": bid, "volume": volume, "page": str(page), "line": i,
+            cur = {"building_id": unique_id(bid), "volume": volume, "page": str(page), "line": i,
                    "building_no": (pre + " " if pre else "") + first, "building_nos": (pre + " " if pre else "") + nos,
                    "marker": (nm.group("mark") or "").strip("()"),
                    "house_no_new": "", "house_no_old": (pre + " " if pre else "") + first, "quarter": quarter_name,
@@ -214,7 +247,7 @@ def parse_building_page_basel(text: str, volume: str, page: int, street: str = "
                 cur["owner_text"], cur["building_type"] = split_type(joined.strip())
                 cur["owner_surname"], cur["owner_entry"] = _owner_fields(cur["owner_text"])
         elif STREET_RE.match(s) and "|" not in s and "," not in s:
-            street = s.rstrip(".:").strip()
+            street, head_street = s.rstrip(".:").strip(), ""
         elif cur is not None and not indented and ("," in s or s.endswith(".")) and "|" not in s:
             residents.append(_resident(s.rstrip("."), cur, volume, page, i, len(residents) + 1, street))   # Bewohner ohne Einzug
         else:
@@ -253,7 +286,7 @@ def parse_building_page(text: str, volume: str, page: int, street: str = "", pre
                 surname = e["surname"]
                 oentry = json.dumps({k: e[k] for k in ("surname", "alliance_name", "forename", "occupation_raw", "origin_raw", "civil_status") if e.get(k)}, ensure_ascii=False)
                 conf = "high" if surname else "medium"
-            cur = {"building_id": f"{volume}-B-{first}", "volume": volume, "page": str(page), "line": i,
+            cur = {"building_id": unique_id(f"{volume}-B-{first}"), "volume": volume, "page": str(page), "line": i,
                    "building_no": first, "building_nos": nos, "marker": (m.group("mark") or "").strip("()"),
                    "street_raw": street, "owner_text": owner_text, "owner_same_as_prev": same,
                    "owner_surname": surname, "owner_entry": oentry, "building_type": btype,

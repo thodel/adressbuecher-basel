@@ -6327,7 +6327,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-318-L051,1862,1850,neu_familie,,,,Ackermann,Alois,Appreteur,Nadelberg,36,501
 1862-einwohner-318-L052,1862,1850,bleibt,1850-einwohner-109-L010,3,vorname+1 haus,Ackermann,Pet.,Oekon,Sternengäßlein,9,977
 1862-einwohner-318-L053,1862,1850,neu_familie,,,,Adammann,Anton,Schneider,St. Johann-Vorstadt,53,9B
-1862-einwohner-318-L055,1862,1850,neu,,,,Adler,Christian,Kutscher,St. Peters-Gasse,2,
+1862-einwohner-318-L055,1862,1850,neu,,,,Adler,Christian,Kutscher,St. Peters-Gasse,2,101
 1862-einwohner-318-L056,1862,1850,neu,,,,Adler,Maria Magdal.,Zettlerin,St. Peters-Berg,34,193
 1862-einwohner-318-L058,1862,1850,neu,,,,Adler,Joh.,Maurer,Utengasse,41,100
 1862-einwohner-318-L059,1862,1850,neu,,,,Adolf,Barbara,Taglöhnerin,Greifengasse,26,230
@@ -6404,8 +6404,8 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-319-L094,1862,1850,haushalt,,,,Anstein,Margaretha,Part,Bäumleingasse,13,1378
 1862-einwohner-319-L096,1862,1850,neu_familie,,,,Antony,Carl,Bereiter,Rheingasse,2,3
 1862-einwohner-319-L097,1862,1850,neu,,,,Arber,Jakob,Posamenter,Greifengasse,32,225
-1862-einwohner-319-L099,1862,1850,neu,,,,Arles,Alphons,Seidenhändler,St. Peters-Gasse,7,
-1862-einwohner-319-L101,1862,1850,neu,,,,Arles,Gustav,Seidenhändler,St. Peters-Gasse,7,
+1862-einwohner-319-L099,1862,1850,neu,,,,Arles,Alphons,Seidenhändler,St. Peters-Gasse,7,221
+1862-einwohner-319-L101,1862,1850,neu,,,,Arles,Gustav,Seidenhändler,St. Peters-Gasse,7,221
 1862-einwohner-319-L102,1862,1850,neu,,,,Arnold,Alb.,Seidenfärbergeselle,Rebgasse,22,184
 1862-einwohner-319-L103,1862,1850,neu,,,,Arnold,Carl,Telegraphist,Kirchgasse,13,134
 1862-einwohner-319-L104,1862,1850,neu,,,,Arnold,Dorothea Elisabeth,Taglöhnerin,Rheingasse,24,35
@@ -6449,10 +6449,10 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-320-L050,1862,1850,bleibt,1841-einwohner-085-L008,3,vorname+1 haus,Bachofen,Joh. Mathias. Tuchscheerer,,Steinenthorstraße,13,875
 1862-einwohner-320-L052,1862,1850,neu_familie,,,,Bachofen,Joh. Rud.,Ausläufer,Weiße Gasse,16,1138
 1862-einwohner-320-L054,1862,1850,bleibt,1850-einwohner-109-L049,5,vorname+1 beruf haus,Bachofen,Sam.,eidg. Oberst u. Metzger,St. Peters-Platz,3,308
-1862-einwohner-320-L056,1862,1850,neu_familie,,,,Bachofen,J. J.,J. U. D. u. Prof,St. Alban-Graben,7,
+1862-einwohner-320-L056,1862,1850,bleibt,1841-einwohner-085-L006,4,vorname+2 haus,Bachofen,J. J.,J. U. D. u. Prof,St. Alban-Graben,7,1209
 1862-einwohner-320-L058,1862,1850,bleibt,1841-einwohner-154-L022,7,vorname+3 beruf haus,Bachofen,Joh. Jak.,Tuchscheerer,Steinenthorstraße,13,875
 1862-einwohner-320-L060,1862,1850,haushalt,,,,Bachofen,Joh. Jak. u. Sohn,Bandfabrik,Rheinsprung,18,1510
-1862-einwohner-320-L062,1862,1850,neu_familie,,,,Bachofen,Kaufm,,St. Alban-Graben,7,
+1862-einwohner-320-L062,1862,1850,haushalt,,,,Bachofen,Kaufm,,St. Alban-Graben,7,1209
 1862-einwohner-320-L064,1862,1850,neu_familie,,,,Bachofen,Heinrich,Steindrucker,Freie Straße,67,1427
 1862-einwohner-320-L066,1862,1850,bleibt,1850-einwohner-109-L054,3,vorname+1 beruf,Bachofen,Wilhelm,Bandfabrikant,St. Alban-Vorstadt,87,1311A
 1862-einwohner-320-L068,1862,1850,neu_familie,,,,Bader,Conrad,Maurergesell,Freie Straße,67,1427
@@ -6461,7 +6461,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-320-L074,1862,1850,neu_familie,,,,Bader,Part,,Vogelsangweg,14,84C
 1862-einwohner-320-L075,1862,1850,bleibt,1850-einwohner-109-L059,5,vorname+3 beruf,Bader,Adolf,Sattler und Tapezierer,Fischmarkt,2,1524
 1862-einwohner-320-L077,1862,1850,bleibt,1841-einwohner-193-L011,5,vorname+3 beruf,Bader,Jakob,Lehenbeständer,Allschwyler Straße,69,133
-1862-einwohner-320-L079,1862,1850,neu_familie,,,,Bader,Math.,Taglöhner,St. Peters-Gasse,9,
+1862-einwohner-320-L079,1862,1850,neu_familie,,,,Bader,Math.,Taglöhner,St. Peters-Gasse,9,225
 1862-einwohner-320-L081,1862,1850,neu_familie,,,,Bader,Ursula,Näth,Freie Straße,14,1633
 1862-einwohner-320-L082,1862,1850,neu_familie,,,,Bader,Heinrich. Lehenbeständer,,Bachlettenstraße,11,180
 1862-einwohner-320-L084,1862,1850,bleibt,1841-einwohner-179-L027,3,vorname+1 beruf,Bader,J. H.,Lehenmann,Riehenstraße,75,88
@@ -6471,7 +6471,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-320-L092,1862,1850,neu_familie,,,,Bader,Martin,Kutscher,Unterer Heuberg,27,399B
 1862-einwohner-320-L094,1862,1850,neu_familie,,,,Bader,Urs,Maurermeister,Vogelsangweg,14,84C
 1862-einwohner-320-L096,1862,1850,neu_familie,,,,Bader,Franz Fidel,Gärtner,Mattweg,16,77E
-1862-einwohner-320-L098,1862,1850,bleibt,1841-einwohner-174-L007,3,vorname+1 beruf,Bächlin,Joh. Jak.,Schreiber beim Bau-Collegium,St. Peters-Gasse,5,
+1862-einwohner-320-L098,1862,1850,bleibt,1841-einwohner-174-L007,3,vorname+1 beruf,Bächlin,Joh. Jak.,Schreiber beim Bau-Collegium,St. Peters-Gasse,5,220
 1862-einwohner-320-L100,1862,1850,neu_familie,,,,Bächlin,Joh.,Fabrikarbeiter,Grenzacher Straße,73,67
 1862-einwohner-320-L102,1862,1850,neu_familie,,,,Bächtold,Anton,Arbeiter in der Armenanstalt,Riehenthorstraße,9,117
 1862-einwohner-320-L104,1862,1850,neu,,,,Bächtold,Joseph Jakob,Seidenfärbergehülfe,Blumenrain,26,102
@@ -6489,7 +6489,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-321-L003,1862,1850,bleibt,1841-einwohner-085-L014,8,vorname+3 allianz haus strasse,Bärwart,Joh.,Kaufm,St. Alban-Vorstadt,37,1334
 1862-einwohner-321-L005,1862,1850,neu_familie,,,,Bärwart,Sam.,Posamenter,Nadelberg,16,523
 1862-einwohner-321-L007,1862,1850,neu_familie,,,,Bärwart,Theobald,Bäcker,St. Clara-Straße,14,5P
-1862-einwohner-321-L009,1862,1850,neu,,,,Bäumlin,Eduard,Schriftsetzer,St. Peters-Gasse,10,
+1862-einwohner-321-L009,1862,1850,neu,,,,Bäumlin,Eduard,Schriftsetzer,St. Peters-Gasse,10,213
 1862-einwohner-321-L011,1862,1850,neu,,,,Bäumlin,J.,Victualienhandlung,Marktplatz,7,1643
 1862-einwohner-321-L015,1862,1850,neu,,,,Bais,Theophil,Eisenbahnbeamter,Wallstr.,6,896H
 1862-einwohner-321-L016,1862,1850,neu,,,,Ballis,S. Louis,Buchhdl,Klingelbergstr.,7,36
@@ -6591,12 +6591,12 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-322-L054,1862,1850,neu_familie,,,,Baumgartner,Josef,Taglöhner,Rappoltshof,18,261
 1862-einwohner-322-L055,1862,1850,neu_familie,,,,Baumgartner,Ludw. Rud.,Maler,Rheingasse,19,28
 1862-einwohner-322-L057,1862,1850,neu_familie,,,,Baumgartner,Franz.,Wäscherin,Utengasse,41,100
-1862-einwohner-322-L058,1862,1850,neu_familie,,,,Baumgartner,Wilhelm,Schlosser,St. Peters-Gasse,8,
+1862-einwohner-322-L058,1862,1850,haushalt,,,,Baumgartner,Wilhelm,Schlosser,St. Peters-Gasse,8,212
 1862-einwohner-322-L060,1862,1850,neu_familie,,,,Baumgartner,Sam.,Maler,Utengasse,12,403
 1862-einwohner-322-L061,1862,1850,neu_familie,,,,Baumgartner,Wilhelm,Commis,Gerbergasse,55,1162
 1862-einwohner-322-L066,1862,1850,neu_familie,,,,Baumgartner,Dorothea,,Webergasse,3,332
 1862-einwohner-322-L068,1862,1850,bleibt,1841-einwohner-134-L019,6,vorname+3 beruf strasse,Baumgartner,Leonhard,Kübler u. Holzsetzer,Untere Rebgasse,12,197A
-1862-einwohner-322-L070,1862,1850,neu,,,,Baumüller,Carl,Architect,St. Peters-Gasse,52,
+1862-einwohner-322-L070,1862,1850,neu,,,,Baumüller,Carl,Architect,St. Peters-Gasse,52,237A
 1862-einwohner-322-L072,1862,1850,neu_familie,,,,Baur,Barbara,Glätterin,Steinenvorst.,35,812
 1862-einwohner-322-L073,1862,1850,neu_familie,,,,Baur,Georg,Commis,St. Elisabethen-Straße,5,922
 1862-einwohner-322-L075,1862,1850,neu_familie,,,,Baur,Caspar,Mechaniker,Ochsengasse,5,240
@@ -6698,7 +6698,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-323-L115,1862,1850,neu_familie,,,,Bernoulli,Gust.,Seidenspinnerei,St. Clara-Straße,3,7A
 1862-einwohner-323-L117,1862,1850,neu_familie,,,,Bernoulli,Christ. Professor,,Missionsstraße,8,98
 1862-einwohner-323-L119,1862,1850,neu_familie,,,,Bernoulli,J. F. Phil. Dr,,Kanonengasse,19,754O
-1862-einwohner-323-L120,1862,1850,neu_familie,,,,Bernoulli,Marg,,St. Peters-Gasse,7,
+1862-einwohner-323-L120,1862,1850,neu_familie,,,,Bernoulli,Marg,,St. Peters-Gasse,7,221
 1862-einwohner-323-L122,1862,1850,neu_familie,,,,Bernoulli,Ed.,Banquier,St. Elisabethen-Straße,30,894
 1862-einwohner-324-L003,1862,1850,neu_familie,,,,Bernoulli,J. J. Phil. Dr.,Alt-Apotheker,Heuberg,18,439
 1862-einwohner-324-L005,1862,1850,haushalt,,,,Bernoulli,Wilhelm Leonh.,,Sporengasse,1,1600
@@ -6796,7 +6796,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-325-L046,1862,1850,neu_familie,,,,Bischoff,Benedict,Tuchhandlung,Nadelberg,10,549
 1862-einwohner-325-L047,1862,1850,bleibt,1841-einwohner-087-L035,7,vorname+2 allianz haus strasse,Bischoff,Hier.,Kaufmann,St. Alban-Vorstadt,34,1229
 1862-einwohner-325-L049,1862,1850,bleibt,1841-einwohner-134-L030,6,vorname+1 beruf haus strasse,Bischoff,Johann Jacob,Pfarrer,Rebgasse,30,176
-1862-einwohner-325-L051,1862,1850,neu_familie,,,,Bischoff,Joh.,Kutscher,St. Peters-Gasse,8,
+1862-einwohner-325-L051,1862,1850,neu_familie,,,,Bischoff,Joh.,Kutscher,St. Peters-Gasse,8,212
 1862-einwohner-325-L052,1862,1850,bleibt,1850-einwohner-111-L039,7,vorname+3 allianz haus,Bischoff,Wilh.,Bandfabrik,Rheinsprung,20,1511
 1862-einwohner-325-L054,1862,1850,haushalt,,,,Bischoff,Adeline,Rentiere,Rheinsprung,24,1513
 1862-einwohner-325-L056,1862,1850,bleibt,1841-einwohner-087-L045,6,vorname+3 haus strasse,Bischoff,Carl,Kaufmann,St. Alban-Vorstadt,15,1347
@@ -6849,7 +6849,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-326-L028,1862,1850,haushalt,,,,Blendinger,Johs. Jac.,eidg. Zollangestellter,St. Alban-Vorstadt,47,1329
 1862-einwohner-326-L030,1862,1850,neu,,,,Blenk,Elisabeth,Nätherin,Spalenvorstadt,18,287
 1862-einwohner-326-L032,1862,1850,neu,,,,Bleß,Louise,Fabrikarbeiterin,Spalenberg,18,605
-1862-einwohner-326-L034,1862,1850,neu,,,,Bleuel,Fridolin,Landjäger,St. Peters-Gasse,8,
+1862-einwohner-326-L034,1862,1850,neu,,,,Bleuel,Fridolin,Landjäger,St. Peters-Gasse,8,212
 1862-einwohner-326-L036,1862,1850,neu,,,,Blick,Joh. Bapt.,Commis,St. Johann-Vorstadt,2,73
 1862-einwohner-326-L038,1862,1850,bleibt,1841-einwohner-193-L016,5,vorname+3 beruf,Blind,Georg,Zimmermstr,Hintere Bahnhofstraße,90,77K
 1862-einwohner-326-L040,1862,1850,neu,,,,Blind,Jac.,Posamenter,Kronengasse,9,1527
@@ -7069,7 +7069,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-329-L060,1862,1850,neu_familie,,,,Brodtbeck,Jac.,Posamenter,Hutgasse,12,1723
 1862-einwohner-329-L061,1862,1850,neu_familie,,,,Brodtbeck,Carl,Kaufmann,Mostackerstraße,26,153A
 1862-einwohner-329-L064,1862,1850,neu_familie,,,,Brodtmann,Joh. Victor,Posamenter,Imbergäßlein,20,533
-1862-einwohner-329-L066,1862,1850,neu_familie,,,,Brodtmann,Rudolf,Fabrikarbeiter,St. Peters-Gasse,44,
+1862-einwohner-329-L066,1862,1850,neu_familie,,,,Brodtmann,Rudolf,Fabrikarbeiter,St. Peters-Gasse,44,233
 1862-einwohner-329-L068,1862,1850,neu,,,,Brödler,Asra,Wäscherin,Rheingasse,72,73
 1862-einwohner-329-L069,1862,1850,neu_familie,,,,Brömmel,Johanna,Part,Leimenstraße,41,172C
 1862-einwohner-329-L071,1862,1850,neu_familie,,,,Brogle,Leop.,Obertelegraphist,Rheingasse,43,61
@@ -7100,7 +7100,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-329-L114,1862,1850,bleibt,1841-einwohner-089-L025,4,vorname+2 allianz,Bruckner,J. J.,Part,Allschwyler Straße,52,128
 1862-einwohner-329-L116,1862,1850,neu_familie,,,,Bruckner,Anna Elisabeth,Part,Rheingasse,35,49
 1862-einwohner-329-L118,1862,1850,bleibt,1841-einwohner-089-L027,5,vorname+3 haus,Bruckner,Abraham,,St. Leonhardskirchplatz,2,693
-1862-einwohner-329-L120,1862,1850,neu_familie,,,,Bruckner,Joh. Jak.,Schreiner,St. Peters-Gasse,50,
+1862-einwohner-329-L120,1862,1850,neu_familie,,,,Bruckner,Joh. Jak.,Schreiner,St. Peters-Gasse,50,236
 1862-einwohner-329-L122,1862,1850,neu_familie,,,,Bruckner,Eduard,Baumeister,Kanonengasse,13,754P
 1862-einwohner-330-L003,1862,1850,neu_familie,,,,Bruckner,Theophil,homöopat. Arzt,Steinenvorstadt,67,797A
 1862-einwohner-330-L005,1862,1850,haushalt,,,,Bruder,Maria Margaretha. Lithographische Anstalt,,Gerbergäßlein,15,637
@@ -7154,7 +7154,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-330-L093,1862,1850,neu_familie,,,,Buchmann,J.,Schreiner,Spalenvorstadt,9,351
 1862-einwohner-330-L094,1862,1850,neu,,,,Buchosen,Susanna,Glätterin,Spalenberg,28,494
 1862-einwohner-330-L096,1862,1850,neu_familie,,,,Buchter,Rudolf,Taglöhner,Gerbergäßlein,12,632
-1862-einwohner-330-L098,1862,1850,bleibt,1850-einwohner-112-L077,3,vorname+1 beruf,Bücher,Joh.,Siegrist,St. Peters-Gasse,54,
+1862-einwohner-330-L098,1862,1850,bleibt,1850-einwohner-112-L077,3,vorname+1 beruf,Bücher,Joh.,Siegrist,St. Peters-Gasse,54,238
 1862-einwohner-330-L100,1862,1850,neu_familie,,,,Bücher,Hans,Schuhmacher,Kanonengasse,3,753
 1862-einwohner-330-L102,1862,1850,neu_familie,,,,Büchi,Felix,Commis,St. Peters-Berg,22,200
 1862-einwohner-330-L104,1862,1850,bleibt,1850-einwohner-112-L078,3,vorname+1 beruf,Büchle,Rudolf,Holzmüller,In der Breite,33,356
@@ -7176,7 +7176,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-331-L014,1862,1850,neu_familie,,,,Bürger,Georg,Agent,Steinenvorst.,24,
 1862-einwohner-331-L015,1862,1850,neu_familie,,,,Bürgin,August,Maurer,Gotterbarmweg,15,86
 1862-einwohner-331-L016,1862,1850,neu_familie,,,,Bürgin,Friedr.,Posamenter,Steinenvorstadt,41,809
-1862-einwohner-331-L018,1862,1850,neu_familie,,,,Bürgin,Rud.,Fabrikarbeiter,St. Peters-Gasse,20,
+1862-einwohner-331-L018,1862,1850,neu_familie,,,,Bürgin,Rud.,Fabrikarbeiter,St. Peters-Gasse,20,217
 1862-einwohner-331-L020,1862,1850,neu_familie,,,,Bürgin,Anna Maria,Taglöhnerin,Unterer Heuberg,5,407B
 1862-einwohner-331-L022,1862,1850,neu_familie,,,,Bürgin,Friedr.,Zettlermeister,Mühlenberg,18,1309B
 1862-einwohner-331-L024,1862,1850,neu_familie,,,,Bürgin,Verena,Part,St. Clara-Straße,37,7C
@@ -7263,9 +7263,9 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-332-L040,1862,1850,neu_familie,,,,Burckhardt,Franz Xaver,Taglöhner,Marktplatz,16,1574
 1862-einwohner-332-L042,1862,1850,haushalt,,,,Burckhardt,Emanuel,Kaufmann,Heuberg,16,440
 1862-einwohner-332-L043,1862,1850,bleibt,1850-einwohner-113-L067,4,vorname+2 allianz,Burckhardt,Emilie,Part,Hintere Spitalgasse,7,275M
-1862-einwohner-332-L045,1862,1850,neu_familie,,,,Burckhardt,Daniel,Bandfabrikant,St. Alban-Graben,14,
+1862-einwohner-332-L045,1862,1850,neu_familie,,,,Burckhardt,Daniel,Bandfabrikant,St. Alban-Graben,14,1051
 1862-einwohner-332-L047,1862,1850,haushalt,,,,Burckhardt,Ludwig,Kaufmann,Aeschenvorstadt,50,984
-1862-einwohner-332-L049,1862,1850,neu_familie,,,,Burckhardt,Wilh.,Rentier,St. Alban-Graben,20,
+1862-einwohner-332-L049,1862,1850,haushalt,,,,Burckhardt,Wilh.,Rentier,St. Alban-Graben,20,1054
 1862-einwohner-332-L051,1862,1850,neu_familie,,,,Burckhardt,Friedr.,Commis,St. Johann-Vorstadt,88,1
 1862-einwohner-332-L052,1862,1850,bleibt,1850-einwohner-113-L011,3,vorname+1 allianz,Burckhardt,Eman.,Rathsherr,St. Peters-Graben,27,566
 1862-einwohner-332-L054,1862,1850,bleibt,1841-einwohner-090-L023,3,vorname+0 allianz strasse,Burckhardt,Emilie,,Neue Vorstadt,30,269
@@ -7279,7 +7279,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-332-L068,1862,1850,haushalt,,,,Burckhardt,Henriette,Part,St. Johann-Vorstadt,3,67
 1862-einwohner-332-L069,1862,1850,bleibt,1841-einwohner-090-L034,8,vorname+3 allianz haus strasse,Burckhardt,Carl Oberstlieut.,Rent,Aeschenvorstadt,13,1039
 1862-einwohner-332-L071,1862,1850,bleibt,1841-einwohner-156-L031,8,vorname+3 allianz haus strasse,Burckhardt,Martin,Dr. med. Arzt,Münsterplatz,2,1470
-1862-einwohner-332-L073,1862,1850,bleibt,1841-einwohner-090-L004,5,vorname+3 allianz,Burckhardt,Achilles,Wechselsensal,St. Peters-Gasse,40,
+1862-einwohner-332-L073,1862,1850,bleibt,1841-einwohner-090-L004,5,vorname+3 allianz,Burckhardt,Achilles,Wechselsensal,St. Peters-Gasse,40,231
 1862-einwohner-332-L075,1862,1850,haushalt,,,,Burckhardt,Jac.,Professor,St. Alban-Vorstadt,41,1332
 1862-einwohner-332-L076,1862,1850,neu_familie,,,,Burckhardt,Jacob,Posamenter,Spalenberg,32,496
 1862-einwohner-332-L077,1862,1850,bleibt,1850-einwohner-113-L053,5,vorname+3 allianz,Burckhardt,Lucie,Part,Stadthausgasse,13,173
@@ -7323,7 +7323,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-333-L012,1862,1850,haushalt,,,,- Stähelin,Rudolf,Graveur,St. Leonhards-Straße,11,747
 1862-einwohner-333-L014,1862,1850,neu,,,,- -Stefani,J. Jacq.,Part,Münsterplatz,2,1470
 1862-einwohner-333-L015,1862,1850,neu_familie,,,,- -Stierlin,Abrah.,Bäcker,Aeschenvorstadt,39,1027
-1862-einwohner-333-L017,1862,1850,neu_familie,,,,- -Thurneysen,Daniel,Bandfabrikant,St. Alban-Graben,14,
+1862-einwohner-333-L017,1862,1850,neu_familie,,,,- -Thurneysen,Daniel,Bandfabrikant,St. Alban-Graben,14,1051
 1862-einwohner-333-L019,1862,1850,neu_familie,,,,- -Vischer,Carl,Rent,Rittergasse,20,1210
 1862-einwohner-333-L020,1862,1850,neu_familie,,,,- -Vischer,Maria,Rentiere,Rittergasse,23,1362A
 1862-einwohner-333-L022,1862,1850,haushalt,,,,- -VonderMühll,Carl,J. U. D. Bürgermeister,St. Alban-Vorstadt,19,1345
@@ -7427,7 +7427,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-334-L078,1862,1850,neu,,,,Cassal,Victoria,Rentiere,Eisengasse,18,1542
 1862-einwohner-334-L079,1862,1850,neu_familie,,,,Caumont,Friedr. Louis,Lehrer,Mittlere Straße,34,46B
 1862-einwohner-334-L081,1862,1850,neu,,,,Centralbahn,technisches Bureau,,Heuberg,7,441
-1862-einwohner-334-L083,1862,1850,neu,,,,Chabrieres,P. M. A. M.,Seidenhändler,St. Peters-Gasse,7,
+1862-einwohner-334-L083,1862,1850,neu,,,,Chabrieres,P. M. A. M.,Seidenhändler,St. Peters-Gasse,7,221
 1862-einwohner-334-L085,1862,1850,neu_familie,,,,Charras,Joh. Bapt.,Oberst,St. Elisabethen-Straße,27,912
 1862-einwohner-334-L087,1862,1850,neu_familie,,,,Cherbuin,Friedr.,"V.D.M., Rector d. Töchterschule",Spitalstraße,11,275
 1862-einwohner-334-L089,1862,1850,neu,,,,Chevre,Josef,Dessinateur,Aeschengraben,30,991A
@@ -7462,7 +7462,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-335-L021,1862,1850,neu_familie,,,,Christen,Johannes,Lehrer,St. Theodorskirchplatz,7,132
 1862-einwohner-335-L023,1862,1850,neu_familie,,,,Christen,Maria,Hebamme,Weiße Gasse,18,1139
 1862-einwohner-335-L025,1862,1850,bleibt,1850-einwohner-114-L041,5,vorname+3 haus,Christen,Peter,Commis,Klosterberg,17,882
-1862-einwohner-335-L027,1862,1850,neu_familie,,,,Christen,Math.,Wascher,Badergäßlein,2,
+1862-einwohner-335-L027,1862,1850,bleibt,1850-einwohner-114-L043,5,vorname+3 haus,Christen,Math.,Wascher,Badergäßlein,2,324
 1862-einwohner-335-L029,1862,1850,neu_familie,,,,Christen,Schwestern,Kleinkinderschule,Freie Straße,33,1445
 1862-einwohner-335-L031,1862,1850,neu_familie,,,,Christmann,Jos.,Weinhandlung,Fischmarkt,3,1523
 1862-einwohner-335-L033,1862,1850,neu,,,,Clamaron,Jean,Appreteur-Gehülfe,Spalenberg,12,602
@@ -7484,7 +7484,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-335-L067,1862,1850,haushalt,,,,Cramer,Gustav,Kaufmann,Rheingasse,1,5
 1862-einwohner-335-L068,1862,1850,neu_familie,,,,Cramer,Jos.,Abwart,Steinenberg,14,733
 1862-einwohner-335-L069,1862,1850,bleibt,1850-einwohner-114-L052,4,vorname+0 allianz haus,Cramer,,Spezereihandlung,Rheingasse,1,5
-1862-einwohner-335-L070,1862,1850,neu_familie,,,,Cramer,Gabriel Franz,Pfarrer,St. Peters-Gasse,30,
+1862-einwohner-335-L070,1862,1850,neu_familie,,,,Cramer,Gabriel Franz,Pfarrer,St. Peters-Gasse,30,223
 1862-einwohner-335-L072,1862,1850,neu_familie,,,,Crousaz,Jac.,Maler,Rümelinsplatz,15,614
 1862-einwohner-335-L074,1862,1850,neu_familie,,,,Crussaire,Vict.,Zuckerbäcker,Schneidergasse,27,1755
 1862-einwohner-335-L076,1862,1850,neu_familie,,,,Crussaire,Marg.,Part,Missionsstraße,37,117
@@ -7493,7 +7493,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-335-L082,1862,1850,neu_familie,,,,Crussaire,Carl,Handelsmann,Missionsstraße,37,117
 1862-einwohner-335-L084,1862,1850,haushalt,,,,Crussaire,Ludw.,Conditor,Barfüßerplatz,1,1149
 1862-einwohner-335-L085,1862,1850,neu,,,,Curiger,Bened.,Schreiner,Heumattstraße,13,213
-1862-einwohner-335-L086,1862,1850,neu,,,,Curiger,Meinrad,Buchbinder,St. Peters-Gasse,2,
+1862-einwohner-335-L086,1862,1850,neu,,,,Curiger,Meinrad,Buchbinder,St. Peters-Gasse,2,101
 1862-einwohner-335-L088,1862,1850,neu,,,,Cuttat,Carl,Fabrikarbeiter,Blumenrain,26,102
 1862-einwohner-335-L090,1862,1850,neu_familie,,,,Cyprian,Benedict,Hausknecht,St. Peters-Berg,33,197
 1862-einwohner-335-L092,1862,1850,neu_familie,,,,Dändliker,Anna,"Cath., Taglöhnerin",Schneidergasse,9,1563
@@ -7552,8 +7552,8 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-336-L068,1862,1850,neu_familie,,,,Degen,Hans Ulrich,Heizer,Mittlere Straße,40,48A
 1862-einwohner-336-L070,1862,1850,neu_familie,,,,Degen,Samuel,Ausläufer,Spalenberg,43,476
 1862-einwohner-336-L072,1862,1850,neu_familie,,,,Degen,Joh.,,Posamenter Horburgstraße,31,
-1862-einwohner-336-L074,1862,1850,neu_familie,,,,Degen,Heinr.,Zimmermann,Badergäßlein,3,
-1862-einwohner-336-L076,1862,1850,neu_familie,,,,Deggeler,Bernh.,Schlosser,St. Peters-Gasse,20,
+1862-einwohner-336-L074,1862,1850,haushalt,,,,Degen,Heinr.,Zimmermann,Badergäßlein,3,329
+1862-einwohner-336-L076,1862,1850,neu_familie,,,,Deggeler,Bernh.,Schlosser,St. Peters-Gasse,20,217
 1862-einwohner-336-L078,1862,1850,neu_familie,,,,DeGoumois,Friedr. Wilh.,Rent,Aeschengraben,8,998A
 1862-einwohner-336-L080,1862,1850,neu,,,,Dehner,Elisabeth,Kostfrau,St. Peters-Berg,31,196
 1862-einwohner-336-L082,1862,1850,neu_familie,,,,Déjosez,W.,Architekt,Aeschengraben,29,216B
@@ -7636,7 +7636,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-337-L106,1862,1850,neu_familie,,,,Dizerens,Louis,Marbrier,Aeschenvorstadt,46,932
 1862-einwohner-337-L107,1862,1850,haushalt,,,,Dobler,Helena,Rentiere,Aeschenvorstadt,4,940
 1862-einwohner-337-L109,1862,1850,neu_familie,,,,Dobler,Cath.,Rent,St. Alban-Grab.,18,
-1862-einwohner-337-L110,1862,1850,neu_familie,,,,Dobler,Maria Margar.,Rentiere,St. Alban-Graben,18,
+1862-einwohner-337-L110,1862,1850,haushalt,,,,Dobler,Maria Margar.,Rentiere,St. Alban-Graben,18,1053
 1862-einwohner-337-L112,1862,1850,neu_familie,,,,Dobler,Chr.,Schriftsetzer,Steinenvorstadt,59,801
 1862-einwohner-337-L114,1862,1850,neu_familie,,,,Dobler,Ursula,Fabrikarbeiterin,Sattelgasse,22,1568
 1862-einwohner-337-L116,1862,1850,neu,,,,Döbele,Agatha,Fabrikarbeiterin,Sternengäßlein,38,907
@@ -7756,7 +7756,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-339-L078,1862,1850,bleibt,1850-einwohner-115-L074,4,vorname+2 haus,Eglinger,Susanna,,St. Peterskirchplatz,1,246
 1862-einwohner-339-L079,1862,1850,neu,,,,Ehinger u. Comp.,,Bankgeschäft,Aeschenvorstadt,15,1038
 1862-einwohner-339-L081,1862,1850,neu_familie,,,,Ehinger u. Comp.,Anna Cath.,Part,Bäumleingasse,7,1381
-1862-einwohner-339-L083,1862,1850,neu_familie,,,,Ehinger u. Comp.,Julie,Rentiere,St. Alban-Graben,6,
+1862-einwohner-339-L083,1862,1850,neu_familie,,,,Ehinger u. Comp.,Julie,Rentiere,St. Alban-Graben,6,1047
 1862-einwohner-339-L085,1862,1850,neu_familie,,,,Ehinger u. Comp.,Dr. Ludwig,Notarius,Augustinergasse,11,1479
 1862-einwohner-339-L087,1862,1850,neu_familie,,,,Ehinger u. Comp.,Christoph Mathias,Banquier,Aeschenvorstadt,15,1038
 1862-einwohner-339-L089,1862,1850,neu_familie,,,,Ehrenfeuchter,Gottl.,Hausknecht,Unterer Heuberg,31,399
@@ -7789,7 +7789,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-340-L013,1862,1850,neu_familie,,,,Elsäßer,Peter Jakob,Fabrikarbeiter,Unterer Rheinweg,25,2A
 1862-einwohner-340-L015,1862,1850,neu_familie,,,,Elser,Agnes,Taglöhnerin,Unterer Heuberg,13,405
 1862-einwohner-340-L017,1862,1850,neu_familie,,,,Elsner,Christof,Kellner,Lindenberg,20,110A
-1862-einwohner-340-L018,1862,1850,bleibt,1850-einwohner-115-L081,5,vorname+3 beruf,Elsner,Joh.,Schuhmacher u. Weinsticher,St. Peters-Gasse,4,
+1862-einwohner-340-L018,1862,1850,bleibt,1850-einwohner-115-L081,7,vorname+3 beruf haus,Elsner,Joh.,Schuhmacher u. Weinsticher,St. Peters-Gasse,4,210
 1862-einwohner-340-L020,1862,1850,haushalt,,,,Elsner,Joh. Jak.,Zunftabwart,Eisengasse,5,1589
 1862-einwohner-340-L022,1862,1850,neu_familie,,,,Elsner,Julie,,St. Peters-Graben,57,457
 1862-einwohner-340-L023,1862,1850,haushalt,,,,Elsner,Christch. Dorothea Friederika,Hebamme,Steinenvorstadt,23,816
@@ -8074,7 +8074,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-344-L025,1862,1850,neu_familie,,,,Frey,Jos.,Zimmermeister,Grenzacher-Straße,37,50A
 1862-einwohner-344-L027,1862,1850,neu_familie,,,,Frey,Georg,Posamenter,Herrenmattweg,22,45
 1862-einwohner-344-L029,1862,1850,neu_familie,,,,Frey,Maria,Fabrikarbeiterin,Riehenthorstraße,3,112
-1862-einwohner-344-L031,1862,1850,neu_familie,,,,Frey,,Steinhauerparlier,Badergäßlein,14,
+1862-einwohner-344-L031,1862,1850,neu_familie,,,,Frey,,Steinhauerparlier,Badergäßlein,14,353
 1862-einwohner-344-L033,1862,1850,neu_familie,,,,Frey,Joh. Ulrich,Kostgeber,Rebgasse,29,168
 1862-einwohner-344-L035,1862,1850,neu_familie,,,,Frey,Jakob Melchior,Courier und Portier,Spitalstraße,11,275
 1862-einwohner-344-L037,1862,1850,neu_familie,,,,Frey,Rud.,Fabrikarbeiter,Schnabelgäßlein,5,1701
@@ -8208,7 +8208,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-346-L025,1862,1850,neu_familie,,,,Gansser,Wilh.,Pelzwaaren- u. Huthandlung,Freie Straße,24,1170
 1862-einwohner-346-L027,1862,1850,neu,,,,Ganz,Johs.,Trödler,Hutgasse,11,1672
 1862-einwohner-346-L028,1862,1850,neu,,,,Gardé,Jac.,Cassadiener,Aeschenvorstadt,17,1037
-1862-einwohner-346-L029,1862,1850,neu_familie,,,,Garnaus,Cath.,Part,St. Peters-Gasse,42,
+1862-einwohner-346-L029,1862,1850,neu_familie,,,,Garnaus,Cath.,Part,St. Peters-Gasse,42,231A
 1862-einwohner-346-L031,1862,1850,neu_familie,,,,Garnaus,Johs.,Knecht,Lehenmattweg,40,285
 1862-einwohner-346-L033,1862,1850,neu_familie,,,,Garnjobst,J. U.,Briefträger,Steinenvorstadt,42,786
 1862-einwohner-346-L035,1862,1850,neu_familie,,,,Garnjobst,Joh.,"Säckler u. Kappenmach., Ehe-Ger.-Amtmann",Freie Straße,59,1431
@@ -8484,7 +8484,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-350-L035,1862,1850,neu_familie,,,,Graf,Joh. Jak.,Bahnvart,St. Alban-Vorstadt,29,1338
 1862-einwohner-350-L037,1862,1850,neu_familie,,,,Graf,Rudolf,Zimmermann,Gellertstraße,52,274A
 1862-einwohner-350-L039,1862,1850,neu_familie,,,,Graf,Joh.,Eisenbahnangestellter,Gerbergasse,68,672
-1862-einwohner-350-L041,1862,1850,neu_familie,,,,Graf,Barbara,Taglöhnerin,St. Peters-Gasse,10,
+1862-einwohner-350-L041,1862,1850,neu_familie,,,,Graf,Barbara,Taglöhnerin,St. Peters-Gasse,10,213
 1862-einwohner-350-L043,1862,1850,neu_familie,,,,Graf,Josef,Orgelbauer,Steinenthorstraße,8,849
 1862-einwohner-350-L045,1862,1850,neu_familie,,,,Graf,Ant.,Schuhmacher,Schnabelgäßlein,12,612
 1862-einwohner-350-L047,1862,1850,bleibt,1841-einwohner-175-L027,4,vorname+2 beruf,Graf,Joh. Jak.,Maler,Streitgasse,20,1106
@@ -8512,7 +8512,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-350-L086,1862,1850,neu,,,,Grethner,Babette,Schneiderin,St. Peterskirchplatz,14,237
 1862-einwohner-350-L088,1862,1850,neu,,,,Greuter,Friedr.,Materialist,Steinenthorstraße,39,862
 1862-einwohner-350-L090,1862,1850,neu,,,,Grentert,Joh.,Taglöhner,Sternengäßlein,9,977
-1862-einwohner-350-L092,1862,1850,neu_familie,,,,Grey,Anna Maria,Strickerin,St. Petersgasse,44,
+1862-einwohner-350-L092,1862,1850,neu_familie,,,,Grey,Anna Maria,Strickerin,St. Petersgasse,44,233
 1862-einwohner-350-L094,1862,1850,neu_familie,,,,Grieder,Melch.,Posamenter,Hammerstraße,96,64D
 1862-einwohner-350-L096,1862,1850,neu_familie,,,,Grieder,Dan.,Posamenter,Burgweg,7,49B
 1862-einwohner-350-L097,1862,1850,neu_familie,,,,Grieder,Friedrich,Posamenter,Gellertstraße,52,274A
@@ -8563,7 +8563,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-351-L051,1862,1850,neu_familie,,,,Grollimund,Johanna,Sattler,Rheingasse,22,34
 1862-einwohner-351-L053,1862,1850,neu,,,,Gromann,Magd.,Fabrikarb,Lindenberg,7,101
 1862-einwohner-351-L054,1862,1850,neu,,,,Grosholz,Ludwig,Schiffer,Rheingasse,58,62
-1862-einwohner-351-L055,1862,1850,neu_familie,,,,Groß,Emanuel,Zimmermann,St. Peters-Gasse,12,
+1862-einwohner-351-L055,1862,1850,neu_familie,,,,Groß,Emanuel,Zimmermann,St. Peters-Gasse,12,214
 1862-einwohner-351-L057,1862,1850,neu_familie,,,,Groß,Andreas,Eisenbahnarb,Bahnhofstraße,45,73E
 1862-einwohner-351-L059,1862,1850,neu_familie,,,,Groß,Heinr.,Taglöhner,Riehenthorstraße,14,126
 1862-einwohner-351-L061,1862,1850,neu_familie,,,,Groß,Rud.,Gärtner,Klybeckstr.,119,58B
@@ -8659,7 +8659,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-352-L102,1862,1850,neu_familie,,,,Gysin,Friedrich,Commis,Mostackerstraße,62,161A
 1862-einwohner-352-L103,1862,1850,neu_familie,,,,Gysin,Friedrich,Dessinateur,Freie Straße,55,1433
 1862-einwohner-352-L104,1862,1850,neu_familie,,,,Gysin,Fritz,Briefträger,Freie Straße,75,1423
-1862-einwohner-352-L105,1862,1850,neu_familie,,,,Gysin,Emma Cath.,Part,St. Peters-Gasse,42,
+1862-einwohner-352-L105,1862,1850,neu_familie,,,,Gysin,Emma Cath.,Part,St. Peters-Gasse,42,231A
 1862-einwohner-352-L107,1862,1850,bleibt,1850-einwohner-119-L052,3,vorname+1 beruf,Gysin,Joh.,Posam,Gellertstr.,48,266
 1862-einwohner-352-L108,1862,1850,neu_familie,,,,Gysin,Friedr. Joh.,Posamenter,St. Jakobs-Straße,54,261
 1862-einwohner-352-L110,1862,1850,neu_familie,,,,Gysin,Häring,"Jak. Christof, Posam",Spalenthorweg,4,101E
@@ -8710,7 +8710,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-353-L068,1862,1850,neu_familie,,,,Haagen,Schwest. Margar. und Verena,Mangerinnen,Gerbergasse,25,651
 1862-einwohner-353-L070,1862,1850,neu_familie,,,,Haas,Jacob,Schriftgießer,Steinenvorstadt,16,770
 1862-einwohner-353-L072,1862,1850,neu_familie,,,,Haas,Gustav,Schreinergeselle,Heuberg,50,392
-1862-einwohner-353-L074,1862,1850,neu_familie,,,,Haas,Rudolf,Küfer,St. Peters-Gasse,5,
+1862-einwohner-353-L074,1862,1850,neu_familie,,,,Haas,Rudolf,Küfer,St. Peters-Gasse,5,220
 1862-einwohner-353-L076,1862,1850,neu_familie,,,,Haas,Adolf,Part,Hasenberg,9,157
 1862-einwohner-353-L077,1862,1850,neu_familie,,,,Haas,Joh. Jak.,Kaufmann,Hammerstraße,66,73
 1862-einwohner-353-L079,1862,1850,neu_familie,,,,Haas,Hieron. Rud.,Dessinateur,St. Peters-Berg,6,150
@@ -8811,7 +8811,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-355-L014,1862,1850,neu_familie,,,,Hagenbach,Maria,,St. Peters-Berg,27,230
 1862-einwohner-355-L015,1862,1850,haushalt,,,,Hagenbach,K. Rud.,Professor,Heuberg,33,691
 1862-einwohner-355-L017,1862,1850,bleibt,1850-einwohner-119-L083,5,vorname+3 haus,Hagenbach,Friedr.,Stadtrath,Schneidergasse,34,596
-1862-einwohner-355-L019,1862,1850,neu_familie,,,,Hagenbach,Peter,Part,St. Peters-Gasse,11,
+1862-einwohner-355-L019,1862,1850,haushalt,,,,Hagenbach,Peter,Part,St. Peters-Gasse,11,226
 1862-einwohner-355-L020,1862,1850,neu,,,,Hager,Beate,Hausmutter d. Kinder-Missionshauses,Missionsstraße,21,110
 1862-einwohner-355-L022,1862,1850,neu,,,,Hagist,Joh. Jac.,Lehenbeständer,Burgweg,9,49B
 1862-einwohner-355-L023,1862,1850,neu,,,,Hagist,Margaretha,Lehrerin,St. Theodorskirchplatz,7,132
@@ -9016,7 +9016,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-358-L020,1862,1850,neu_familie,,,,Hersperger,Johannes,Eisenbahnarbeiter,Aeschenvorstadt,66,994
 1862-einwohner-358-L022,1862,1850,neu,,,,Hertner,Heinrich,Wirth,Steinenringweg,17,158B
 1862-einwohner-358-L023,1862,1850,neu_familie,,,,Hertner,Jakob,Posamenter,St. Alban-Vorstadt,48,1234
-1862-einwohner-358-L025,1862,1850,neu,,,,Herzer,Hugo,Kaufmann,St. Peters-Gasse,7,
+1862-einwohner-358-L025,1862,1850,neu,,,,Herzer,Hugo,Kaufmann,St. Peters-Gasse,7,221
 1862-einwohner-358-L027,1862,1850,neu_familie,,,,Herzog,Achilles Emanuel,Commis,St. Peters-Platz,16,251B
 1862-einwohner-358-L029,1862,1850,haushalt,,,,Herzog,Adolf,Notariatsgehülfe,Nadelberg,23,521
 1862-einwohner-358-L030,1862,1850,neu_familie,,,,Herzog,Bernhard,Klavierhändler,St. Clara-Straße,20,5M
@@ -9031,7 +9031,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-358-L044,1862,1850,neu_familie,,,,Herzog,Josepha,Nätherin,Spitalstraße,13,275A
 1862-einwohner-358-L045,1862,1850,neu_familie,,,,Herzog,Joh. Nep.,Taglöhnerin,Hammerstraße,44,82C
 1862-einwohner-358-L047,1862,1850,neu_familie,,,,Herzog,,"Kaister, Wb. Ursula, Wäscherin",Gerbergäßlein,16,634
-1862-einwohner-358-L049,1862,1850,neu_familie,,,,Herzog,Franz Xaver. Photograph,,St. Peters-Gasse,6,
+1862-einwohner-358-L049,1862,1850,neu_familie,,,,Herzog,Franz Xaver. Photograph,,St. Peters-Gasse,6,211
 1862-einwohner-358-L051,1862,1850,neu_familie,,,,Herzog,Nicolaus,Fabrikarbeiter,Ochsengasse,21,336
 1862-einwohner-358-L053,1862,1850,neu_familie,,,,Herzog,Maria Elisabeth,Nätherin,Imbergäßlein,28,545
 1862-einwohner-358-L055,1862,1850,neu_familie,,,,Herzog,Emanuel,Rentier,Schlüsselberg,11,1453A
@@ -9058,9 +9058,9 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-358-L098,1862,1850,neu,,,,Heuberger,Jacob,Schreiner,St. Clara-Graben,11,
 1862-einwohner-358-L100,1862,1850,neu,,,,Heusler,Abel,Kaufmann,Freie Straße,90,1059
 1862-einwohner-358-L101,1862,1850,neu_familie,,,,Heusler,Maria,Part,Untere Rheingasse,1,5
-1862-einwohner-358-L103,1862,1850,neu_familie,,,,Heusler,Rudolf,Bandfabrikant,St. Alban-Graben,8,
+1862-einwohner-358-L103,1862,1850,neu_familie,,,,Heusler,Rudolf,Bandfabrikant,St. Alban-Graben,8,1048
 1862-einwohner-358-L105,1862,1850,neu,,,,Heusler,Carl,Dr. Phil,Greifengasse,4,4
-1862-einwohner-358-L106,1862,1850,neu_familie,,,,Heusler,Daniel,Bandfabrikant,St. Alban-Graben,8,
+1862-einwohner-358-L106,1862,1850,neu_familie,,,,Heusler,Daniel,Bandfabrikant,St. Alban-Graben,8,1048
 1862-einwohner-358-L108,1862,1850,neu,,,,Heusler,Eduard,Anwalt u. Notar,Freie Straße,90,1059
 1862-einwohner-358-L110,1862,1850,neu,,,,Heusler,Esther,Rent,St. Alban-Thal,52,1278
 1862-einwohner-358-L112,1862,1850,bleibt,1841-einwohner-102-L025,7,vorname+3 beruf haus,Heusler,Friedrich,Rentier,Blumenrain,32,94
@@ -9231,12 +9231,12 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-361-L025,1862,1850,neu_familie,,,,Holweg,Anna Maria,Modiste,Freie Straße,80,1079
 1862-einwohner-361-L027,1862,1850,neu_familie,,,,Holzach,Joh. Bernhard,Bannwart,Riehen-Straße,15,14
 1862-einwohner-361-L029,1862,1850,neu_familie,,,,Holzach,Friedr.,Ziegler,Gellertstraße,14,
-1862-einwohner-361-L030,1862,1850,neu_familie,,,,Holzach,Eman. Friedr.,Seidenagent,St. Peters-Gasse,34,
+1862-einwohner-361-L030,1862,1850,neu_familie,,,,Holzach,Eman. Friedr.,Seidenagent,St. Peters-Gasse,34,224
 1862-einwohner-361-L032,1862,1850,neu_familie,,,,Holzach,Eucharius,Lohndiener,Spalenberg,16,604
 1862-einwohner-361-L034,1862,1850,neu_familie,,,,Holzach,,Krankenwärterin,Spalenberg,24,491
 1862-einwohner-361-L035,1862,1850,bleibt,1850-einwohner-121-L066,5,vorname+3 beruf,Holzach,Franz,Kaufmann,Wallstraße,17,897H
 1862-einwohner-361-L036,1862,1850,neu_familie,,,,Holzach,Eman.,Müller,Greifengasse,35,220
-1862-einwohner-361-L037,1862,1850,bleibt,1850-einwohner-121-L069,3,vorname+1 allianz,Holzach,Margaretha,Part,St. Peters-Gasse,28,
+1862-einwohner-361-L037,1862,1850,bleibt,1850-einwohner-121-L069,5,vorname+1 allianz haus,Holzach,Margaretha,Part,St. Peters-Gasse,28,222
 1862-einwohner-361-L039,1862,1850,neu_familie,,,,Holzach,Lucas,Almosendiener,Missionsstraße,46,84
 1862-einwohner-361-L041,1862,1850,neu_familie,,,,Holzach,Anna Magdal.,Part,Rheingasse,78,79
 1862-einwohner-361-L043,1862,1850,neu_familie,,,,Holzbacher,Maria,Rentiere,Kaufhausgasse,1,1083A
@@ -9309,7 +9309,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-362-L039,1862,1850,neu_familie,,,,Huber,Michael,Maurergeselle,St. Leonhards-Berg,8,687
 1862-einwohner-362-L041,1862,1850,bleibt,1850-einwohner-122-L017,8,vorname+2 allianz beruf haus,Huber,J. J.,Apotheker,Eisengasse,2,1533
 1862-einwohner-362-L043,1862,1850,neu_familie,,,,Huber,Andreas,Maurer,Untere Rheingasse,25,39
-1862-einwohner-362-L045,1862,1850,neu_familie,,,,Huber,David,Seidenfärbergeselle,Badergäßlein,6,
+1862-einwohner-362-L045,1862,1850,neu_familie,,,,Huber,David,Seidenfärbergeselle,Badergäßlein,6,325
 1862-einwohner-362-L047,1862,1850,neu_familie,,,,Huber,Salomea,Part,Heuberg,12,442
 1862-einwohner-362-L049,1862,1850,neu_familie,,,,Huber,Jacob,Gärtner,Schützenmattstraße,43,140
 1862-einwohner-362-L051,1862,1850,neu_familie,,,,Huber,Heinr.,Seidenfärbergeselle,Riehenteichweg,32,39O
@@ -9336,7 +9336,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-362-L092,1862,1850,bleibt,1841-einwohner-104-L017,5,vorname+2 beruf strasse,Hübscher,Wilh.,Zimmermeister,St. Johann-Vorstadt,88,1
 1862-einwohner-362-L094,1862,1850,neu_familie,,,,Hübscher,Rudolf,Spengler,Marktplatz,14,1734
 1862-einwohner-362-L095,1862,1850,neu_familie,,,,Hübscher,Joh. Mart.,Lehrer,St. Peterskirchplatz,5,565
-1862-einwohner-362-L097,1862,1850,neu_familie,,,,Hübscher,Charlotte,Part,St. Peters-Gasse,34,
+1862-einwohner-362-L097,1862,1850,neu_familie,,,,Hübscher,Charlotte,Part,St. Peters-Gasse,34,224
 1862-einwohner-362-L099,1862,1850,neu_familie,,,,Hügin,Lorenz,Seidenfärber,Steinenvorstadt,40,785
 1862-einwohner-362-L101,1862,1850,neu,,,,Hügin,Martin,Zimmergeselle,St. Johann-Vorstadt,63,4
 1862-einwohner-362-L103,1862,1850,neu_familie,,,,Hügin,Peter,Maurergesell,Sternengäßlein,10,965
@@ -9435,7 +9435,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-364-L027,1862,1850,haushalt,,,,Iberg,Gottlieb,Optiker und Mechaniker,Freie Straße,60,1190
 1862-einwohner-364-L029,1862,1850,neu_familie,,,,Jeannot,Jacob,Commis,Heumattstraße,12,203B
 1862-einwohner-364-L031,1862,1850,neu,,,,Jehl,J. G.,Wirth,Hutgasse,2,1728
-1862-einwohner-364-L032,1862,1850,neu,,,,Jeisy,Agnes,Part,St. Peters-Gasse,48,
+1862-einwohner-364-L032,1862,1850,neu,,,,Jeisy,Agnes,Part,St. Peters-Gasse,48,235
 1862-einwohner-364-L033,1862,1850,neu,,,,Jeisy,Franz,Packer,St. Alban-Vorstadt,39,1333
 1862-einwohner-364-L034,1862,1850,neu_familie,,,,Jenni,Barbara,Zettlerin,St. Leonhards-Berg,15,692
 1862-einwohner-364-L036,1862,1850,neu_familie,,,,Jenni,Daniel,Fabrikarbeiter,Spalenvorstadt,39,315
@@ -9475,7 +9475,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-364-L098,1862,1850,neu_familie,,,,Jenzer,,Schreiner,Rappoltshof,5,268
 1862-einwohner-364-L100,1862,1850,neu_familie,,,,Jessonig,Part,,St. Alban-Vorstadt,98,1274
 1862-einwohner-364-L102,1862,1850,neu_familie,,,,Jezler,Heinrich,Kaufmann,Aeschenvorstadt,3,1044
-1862-einwohner-364-L104,1862,1850,neu,,,,Jsert,Barbara,Zettlerin,St. Peters-Gasse,22,
+1862-einwohner-364-L104,1862,1850,neu,,,,Jsert,Barbara,Zettlerin,St. Peters-Gasse,22,218
 1862-einwohner-364-L105,1862,1850,neu,,,,Iff,Ulrich,Posamenter,Binninger-Straße,23,192
 1862-einwohner-364-L107,1862,1850,neu,,,,Iffenthaler,Ludw.,Schuhmacher,Freie Straße,82,1063
 1862-einwohner-364-L109,1862,1850,neu,,,,Iffenthaler,Part,,St. Elisabethen-Straße,13,918A
@@ -9496,7 +9496,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-365-L017,1862,1850,bleibt,1841-einwohner-105-L007,5,vorname+3 haus,ImHof,Andreas,Bäcker,Spalenvorstadt,27,321
 1862-einwohner-365-L019,1862,1850,haushalt,,,,ImHof,Melchior,Commis,Spalenvorstadt,27,321
 1862-einwohner-365-L020,1862,1850,neu_familie,,,,ImHof,Johann Martin,Buchhändler,Spalenthorweg,10,101B
-1862-einwohner-365-L022,1862,1850,neu_familie,,,,ImHof,Barbara,Part,St. Alban-Graben,8,
+1862-einwohner-365-L022,1862,1850,neu_familie,,,,ImHof,Barbara,Part,St. Alban-Graben,8,1048
 1862-einwohner-365-L024,1862,1850,neu_familie,,,,ImHof,Wilhelm,Rentier,Schützengraben,13,147
 1862-einwohner-365-L025,1862,1850,neu_familie,,,,Imhoff,Hieron.,Kaufmann,Freie Straße,2,1639
 1862-einwohner-365-L027,1862,1850,neu_familie,,,,Imhoff,Ludwig,Arzt,Rittergasse,16,1208
@@ -9539,7 +9539,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-365-L095,1862,1850,neu_familie,,,,Iselin,Daniel Ludwig,Kaufmann,Aeschengraben,39,202C
 1862-einwohner-365-L097,1862,1850,bleibt,1850-einwohner-123-L018,5,vorname+1 allianz haus,Iselin,Joh. Jak.,Rentier,Todtentanz,17,71
 1862-einwohner-365-L099,1862,1850,bleibt,1850-einwohner-123-L019,3,vorname+1 allianz,Iselin,Heinr.,,"Med., Blumenrain",34,
-1862-einwohner-365-L101,1862,1850,neu_familie,,,,Iselin,Emilie,Rent,St. Alban-Graben,5,
+1862-einwohner-365-L101,1862,1850,neu_familie,,,,Iselin,Emilie,Rent,St. Alban-Graben,5,1203A
 1862-einwohner-365-L103,1862,1850,bleibt,1841-einwohner-105-L039,5,vorname+3 haus,Iselin,Rud. de Rud.,Part,St. Johann-Vorstadt,6,70
 1862-einwohner-365-L105,1862,1850,neu_familie,,,,Iselin,Friedr.,Gymnasiallehrer,Spalenberg,63,455
 1862-einwohner-365-L107,1862,1850,neu_familie,,,,Iselin,Theresia,Landwirthin,Mostackerstr.,78,159
@@ -9607,7 +9607,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-366-L096,1862,1850,neu_familie,,,,Kaufmann,Anton,Fuhrhalter,Riehenthorstraße,15,120
 1862-einwohner-366-L098,1862,1850,neu_familie,,,,Kaufmann,Joh.,Wein- u. Spirituosenhandlung,Aeschengraben,29,216B
 1862-einwohner-366-L100,1862,1850,neu_familie,,,,Kaufmann,Carl,,Aeschengraben,29,216B
-1862-einwohner-366-L101,1862,1850,neu_familie,,,,Kaufmann,Gottlieb,Schlosser,St. Peters-Gasse,6,
+1862-einwohner-366-L101,1862,1850,neu_familie,,,,Kaufmann,Gottlieb,Schlosser,St. Peters-Gasse,6,211
 1862-einwohner-366-L102,1862,1850,neu_familie,,,,Kaufmann,Alfred,Kaufmann,Schützengraben,15,146B
 1862-einwohner-366-L104,1862,1850,neu_familie,,,,Kaufmann,Herbst,"Wb. Louise Carol., Part",St. Clara-Straße,18,5L
 1862-einwohner-366-L106,1862,1850,neu_familie,,,,Kaufmann,Wilh.,Commis,Vogelsangweg,8,32B
@@ -9637,7 +9637,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-367-L025,1862,1850,neu_familie,,,,Keller,Conrad,Zimmermann,Schafgäßl.,1,20
 1862-einwohner-367-L026,1862,1850,neu_familie,,,,Keller,Paul Joh.,Todtengräber,Rheingasse,67,95
 1862-einwohner-367-L028,1862,1850,neu_familie,,,,Keller,,Kostgeberin,Grünpfahlgäßlein,6,1691
-1862-einwohner-367-L029,1862,1850,neu_familie,,,,Keller,Caspar,Zimmermann,Badergäßlein,2,
+1862-einwohner-367-L029,1862,1850,neu_familie,,,,Keller,Caspar,Zimmermann,Badergäßlein,2,324
 1862-einwohner-367-L031,1862,1850,neu_familie,,,,Keller,Meinrad,Kostgeber und Posamenter,Greifengasse,34,222
 1862-einwohner-367-L033,1862,1850,neu_familie,,,,Keller,Andreas,Schiffmann,Rheingasse,20,33
 1862-einwohner-367-L035,1862,1850,neu_familie,,,,Keller,Cath.,Spinnerin,Vogelsangweg,4,32
@@ -9651,7 +9651,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-367-L047,1862,1850,neu_familie,,,,Keller,Barbara,Wascherin,Rheingasse,49,68
 1862-einwohner-367-L049,1862,1850,neu_familie,,,,Keller,Paul,Commis,St. Leonhards-Straße,25,154
 1862-einwohner-367-L051,1862,1850,neu_familie,,,,Keller,Anton,Knecht,Münzgäßl.,15,1683
-1862-einwohner-367-L052,1862,1850,neu_familie,,,,Keller,Joh.,Seidenfärbergeselle,St. Peters-Gasse,2,
+1862-einwohner-367-L052,1862,1850,neu_familie,,,,Keller,Joh.,Seidenfärbergeselle,St. Peters-Gasse,2,101
 1862-einwohner-367-L054,1862,1850,neu_familie,,,,Keller,Maria,Nätherin,Rebgasse,37,161
 1862-einwohner-367-L055,1862,1850,neu_familie,,,,Keller,Bernh.,Zimmermann,Schützenmattstraße,8,328
 1862-einwohner-367-L057,1862,1850,bleibt,1850-einwohner-123-L062,4,vorname+2 haus,Keller,Friedrich,Handelsmann u. Kostgeber,Schafgäßlein,4,28
@@ -9780,13 +9780,13 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-369-L047,1862,1850,neu,,,,Klingler,Ruprecht,Kutscher,Allschwyler Straße,68,134
 1862-einwohner-369-L049,1862,1850,neu_familie,,,,Klingler,Cath.,Kostgeberin,Webergasse,24,295
 1862-einwohner-369-L051,1862,1850,neu_familie,,,,Klipfel,G. Heinr.,Weinhandlung,St. Johann-Vorstadt,70,15
-1862-einwohner-369-L053,1862,1850,neu_familie,,,,Kloor,Jac.,Musterweber,St. Peters-Gasse,42,
+1862-einwohner-369-L053,1862,1850,neu_familie,,,,Kloor,Jac.,Musterweber,St. Peters-Gasse,42,231A
 1862-einwohner-369-L055,1862,1850,neu,,,,Klotz,Johs.,Gärtner,Klybeckstraße,49,33
 1862-einwohner-369-L057,1862,1850,neu_familie,,,,Klump,Heinr.,Silberarbeiter,Greifengasse,15,393
 1862-einwohner-369-L059,1862,1850,neu_familie,,,,Knecht,Josef,Ladendiener,Riehenteichweg,32,39O
 1862-einwohner-369-L060,1862,1850,neu_familie,,,,Knecht,Johs.,Maler,Kohlenberggasse,13,773
 1862-einwohner-369-L061,1862,1850,neu_familie,,,,Knecht,Peter,Knecht,Imbergäßlein,25,530
-1862-einwohner-369-L064,1862,1850,neu_familie,,,,Knecht,Joh. Mich.,Appreteurgehülfe,St. Peters-Gasse,22,
+1862-einwohner-369-L064,1862,1850,neu_familie,,,,Knecht,Joh. Mich.,Appreteurgehülfe,St. Peters-Gasse,22,218
 1862-einwohner-369-L066,1862,1850,neu_familie,,,,Knecht,,"Valentin, Fabrikarbeiter",Riehenteichweg,32,39O
 1862-einwohner-369-L068,1862,1850,neu_familie,,,,Knecht,Joh. Rud.,Posamenter,Rebgasse,43,155
 1862-einwohner-369-L070,1862,1850,neu_familie,,,,Knecht,Johs.,Posamenter,Weiße Gasse,14,1137
@@ -9825,7 +9825,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-370-L011,1862,1850,neu_familie,,,,Kocherhans,J. J.,Fabrikarbeiter,Imbergäßlein,21,521A
 1862-einwohner-370-L013,1862,1850,neu,,,,Kochler,Salomea,Krankenwärterin,Münsterberg,16,1401
 1862-einwohner-370-L015,1862,1850,neu_familie,,,,Kochta,Anton,Schneider,Imbergäßlein,24,
-1862-einwohner-370-L017,1862,1850,neu_familie,,,,Köchlin,Eugen,Bandfabrikant,St. Alban-Graben,22,
+1862-einwohner-370-L017,1862,1850,neu_familie,,,,Köchlin,Eugen,Bandfabrikant,St. Alban-Graben,22,1213
 1862-einwohner-370-L019,1862,1850,bleibt,1850-einwohner-124-L048,7,vorname+3 allianz haus,Köchlin,Sam.,Rentier,St. Johann-Vorstadt,58,24
 1862-einwohner-370-L021,1862,1850,haushalt,,,,Köchlin,Eduard,Bandfabrikant,St. Johann-Vorstadt,58,24
 1862-einwohner-370-L023,1862,1850,bleibt,1850-einwohner-124-L049,6,vorname+2 allianz beruf,Köchlin,Alphons,Bandfabrikant,St. Albanthorgraben,11,1006A
@@ -10020,7 +10020,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-373-L020,1862,1850,neu_familie,,,,Lang,Bernhard,Wirth,Rüdengäßlein,2,1651
 1862-einwohner-373-L022,1862,1850,neu_familie,,,,Lang,Samuel,Schuhmacher,Kirchgasse,9,136
 1862-einwohner-373-L024,1862,1850,neu_familie,,,,Lang,Rudolf,Quincailleriewaarenhandlung,Freie Straße,43,1440
-1862-einwohner-373-L026,1862,1850,neu_familie,,,,Lang,Josef,Weinhändler,St. Peters-Gasse,6,
+1862-einwohner-373-L026,1862,1850,neu_familie,,,,Lang,Josef,Weinhändler,St. Peters-Gasse,6,211
 1862-einwohner-373-L028,1862,1850,bleibt,1850-einwohner-125-L034,6,vorname+2 beruf haus,Lang,Simon,Musiker,Theaterstraße,11,834
 1862-einwohner-373-L029,1862,1850,neu_familie,,,,Lang,,"Straumann, Andreas, Commis",Kaufhausgasse,8,1084D
 1862-einwohner-373-L031,1862,1850,neu,,,,Lange,Hermann,Schreiner,Rheingasse,47,67
@@ -10071,12 +10071,12 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-373-L111,1862,1850,neu,,,,Lefèvre,Peter,Modewaarenhandlung,Schifflände,7,125A
 1862-einwohner-373-L113,1862,1850,neu_familie,,,,Legrand,Geschwister,Rent,Vogelsangweg,3,33
 1862-einwohner-373-L114,1862,1850,neu_familie,,,,Legrand,Joh. Lucas,Missionar,St. Leonhards-Straße,4,384
-1862-einwohner-373-L116,1862,1850,neu_familie,,,,Legrand,Nicolaus,Banquier u. Baumwollspinnerei,St. Peters-Gasse,36,
-1862-einwohner-373-L118,1862,1850,neu_familie,,,,Legrand,Marg.,Rentiere,St. Peters-Gasse,38,
+1862-einwohner-373-L116,1862,1850,neu_familie,,,,Legrand,Nicolaus,Banquier u. Baumwollspinnerei,St. Peters-Gasse,36,228D
+1862-einwohner-373-L118,1862,1850,haushalt,,,,Legrand,Marg.,Rentiere,St. Peters-Gasse,38,228
 1862-einwohner-373-L120,1862,1850,neu_familie,,,,Legrand,Wilh.,Pfarrer u. Inspector d. Alumneums,Neue Vorstadt,17,264
 1862-einwohner-373-L122,1862,1850,neu_familie,,,,Lehmann,Joh. Bapt.,Handlanger,Horburgstraße,35,63H
 1862-einwohner-374-L003,1862,1850,neu_familie,,,,Lehmann,Jacob Niclaus,Seidenfärberges,St. Leonhards-Graben,4,355
-1862-einwohner-374-L005,1862,1850,neu_familie,,,,Lehmann,Johann,Schreiner,St.Peters-Gasse,12,
+1862-einwohner-374-L005,1862,1850,neu_familie,,,,Lehmann,Johann,Schreiner,St.Peters-Gasse,12,214
 1862-einwohner-374-L007,1862,1850,neu_familie,,,,Lehmann,Anna,Schneiderin,Rebgasse,46,158
 1862-einwohner-374-L008,1862,1850,neu_familie,,,,Lehmann,Joh. Jac.,Zettlermeister,Mittlere Straße,26,43
 1862-einwohner-374-L010,1862,1850,neu_familie,,,,Lehmann,Johs.,Taglöhner,Missionsstraße,65,79
@@ -10141,7 +10141,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-374-L112,1862,1850,neu_familie,,,,Lichtenhahn,u. Heusler,Notariats- und Advokaturbureau und Ohmgeldschreiberei,Freie Straße,90,1059
 1862-einwohner-374-L115,1862,1850,neu_familie,,,,Lichtenhahn,Carl Benedict,Spezereihandlg,Steinenthorstraße,8,849
 1862-einwohner-374-L117,1862,1850,neu_familie,,,,Lichtenhahn,Jakob,Gypser u. Stuckator,Spalenberg,55,451
-1862-einwohner-374-L119,1862,1850,neu_familie,,,,Lichtenhahn,Rosine Julie,Part,St.Peters-Gasse,28,
+1862-einwohner-374-L119,1862,1850,neu_familie,,,,Lichtenhahn,Rosine Julie,Part,St.Peters-Gasse,28,222
 1862-einwohner-374-L120,1862,1850,neu_familie,,,,Lichtenhahn,Friedrich,Waisenvater,St. Theodorskirchplatz,7,132
 1862-einwohner-374-L122,1862,1850,neu,,,,Lichtensteiger,Friedrich,Postbeamter,Freie Straße,71,1425
 1862-einwohner-375-L004,1862,1850,neu,,,,Lieb,Andreas,Kutscher,Aeschenvorstadt,12,944
@@ -10178,7 +10178,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-375-L059,1862,1850,neu_familie,,,,Linder,Sus. Valeria,Zimmerhof,St. Clara-Straße,37,7C
 1862-einwohner-375-L061,1862,1850,neu_familie,,,,Linder,Elisab.,Part,Missionsstraße,41,118A
 1862-einwohner-375-L065,1862,1850,neu_familie,,,,Linder,Jak. Ludwig,Merceriewaarengeschäft. Schwanengasse 16. Firma Joh. Linder,älter,,
-1862-einwohner-375-L068,1862,1850,neu_familie,,,,Linder,Heinrich,Part,St. Peters-Gasse,26,
+1862-einwohner-375-L068,1862,1850,neu_familie,,,,Linder,Heinrich,Part,St. Peters-Gasse,26,219
 1862-einwohner-375-L070,1862,1850,bleibt,1841-einwohner-110-L024,5,vorname+3 beruf,Linder,Joh. Jak.,Bandfabrikant,Missionsstraße,36,88
 1862-einwohner-375-L072,1862,1850,bleibt,1841-einwohner-110-L018,8,vorname+3 beruf haus strasse,Linder,Gottlieb Niklaus',Mechaniker,Schnabelgäßlein,17,1698
 1862-einwohner-375-L074,1862,1850,bleibt,1841-einwohner-110-L019,4,vorname+1 haus strasse,Linder,Joh. Jakob,Ofenfabrikant,Sternengäßlein,23,972
@@ -10422,7 +10422,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-379-L015,1862,1850,neu_familie,,,,Massini,Giovanni,Telegraphist,Blumenrain,25,96
 1862-einwohner-379-L017,1862,1850,neu_familie,,,,Massini,Rud.,Kaufmann,Marktplatz,6,1617
 1862-einwohner-379-L019,1862,1850,neu_familie,,,,Mast,Jac.,Färbergeselle,Hammerstraße,57,72B
-1862-einwohner-379-L020,1862,1850,neu_familie,,,,Mast,Joh. Jac.,Postfactor,Badergäßlein,8,
+1862-einwohner-379-L020,1862,1850,neu_familie,,,,Mast,Joh. Jac.,Postfactor,Badergäßlein,8,326A
 1862-einwohner-379-L022,1862,1850,neu_familie,,,,Mast,Wernh.,Färber,Klingenthal,18,308A
 1862-einwohner-379-L024,1862,1850,bleibt,1841-einwohner-164-L021,6,vorname+2 allianz beruf,Mast,J. J.,Buchdruckereibesitzer,Gerbergäßlein,24,677
 1862-einwohner-379-L026,1862,1850,neu_familie,,,,Mast,Jac. Friedr.,Commis,Utengasse,38,425
@@ -10525,7 +10525,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-380-L081,1862,1850,neu_familie,,,,Merian,H.,Manufacturwaaren- u. Tapetenlager,Fischmarkt,9,156
 1862-einwohner-380-L083,1862,1850,bleibt,1850-einwohner-128-L020,3,vorname+1 allianz,Merian,Maria Magd.,Part,Münsterberg,4,1394
 1862-einwohner-380-L085,1862,1850,neu_familie,,,,Merian,Rudolf,Ingenieur,Rittergasse,20,1210
-1862-einwohner-380-L087,1862,1850,neu_familie,,,,Merian,Marg.,Rentiere,St. Alban-Graben,4,
+1862-einwohner-380-L087,1862,1850,haushalt,,,,Merian,Marg.,Rentiere,St. Alban-Graben,4,1046
 1862-einwohner-380-L089,1862,1850,haushalt,,,,Merian,Valeria,Rentiere,Münsterplatz,17,1459
 1862-einwohner-380-L091,1862,1850,haushalt,,,,Merian,Benedict,Sattler,Aeschenvorstadt,20,948
 1862-einwohner-380-L093,1862,1850,neu_familie,,,,Merian,Daniel,Kaufm,St. Peters-Graben,22,255A
@@ -10701,7 +10701,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-383-L033,1862,1850,neu_familie,,,,Meyer,Albert,Kutscher,Unterer Heuberg,25,401
 1862-einwohner-383-L035,1862,1850,neu_familie,,,,Meyer,Conrad,Seidenfärbergeselle,Rebgasse,36,166
 1862-einwohner-383-L037,1862,1850,neu_familie,,,,Meyer,Gg.,Maurermeister,Klosterberg,13,884
-1862-einwohner-383-L039,1862,1850,neu_familie,,,,Meyer,Barb.,Part,St. Peters-Gasse,10,
+1862-einwohner-383-L039,1862,1850,neu_familie,,,,Meyer,Barb.,Part,St. Peters-Gasse,10,213
 1862-einwohner-383-L041,1862,1850,bleibt,1850-einwohner-128-L061,3,vorname+1 beruf,Meyer,Jacob,Magazinknecht,Unterer Heuberg,13,405
 1862-einwohner-383-L043,1862,1850,neu_familie,,,,Meyer,Theod.,Buchbinder,Freie Straße,64,1192
 1862-einwohner-383-L045,1862,1850,neu_familie,,,,Meyer,Ursula,Mägdeverdingerin,St. Peters-Berg,30,187
@@ -10910,7 +10910,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-386-L047,1862,1850,neu_familie,,,,Müller,Rudolf,Schuhmacher,Imbergäßl.,25,530
 1862-einwohner-386-L048,1862,1850,neu_familie,,,,Müller,Heinrich,Schreiner,Gerbergasse,34,644
 1862-einwohner-386-L050,1862,1850,neu_familie,,,,Müller,Rud.,Schreiner,Rebgasse,40,164
-1862-einwohner-386-L051,1862,1850,neu_familie,,,,Müller,Joh.,Spezierer,Badergäßl.,12,
+1862-einwohner-386-L051,1862,1850,haushalt,,,,Müller,Joh.,Spezierer,Badergäßl.,12,326
 1862-einwohner-386-L052,1862,1850,neu_familie,,,,Müller,Carl,Gürtler,Aeschenvorst.,75,1004
 1862-einwohner-386-L053,1862,1850,neu_familie,,,,Müller,Joh. Nep.,Wirth,Roßhofgasse,10,458
 1862-einwohner-386-L055,1862,1850,bleibt,1850-einwohner-129-L060,4,vorname+0 allianz haus,Müller,Maria,Part,St. Johann-Vorstadt,30,45
@@ -10947,12 +10947,12 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-386-L119,1862,1850,neu_familie,,,,Müry,Samuel,Kostgeber,Gerbergäßlein,20,636
 1862-einwohner-386-L121,1862,1850,neu_familie,,,,Müry,Jacob,Schachtelmacher,St. Leonhards-Graben,53,431A
 1862-einwohner-386-L123,1862,1850,neu,,,,Muff,Schwestern,"Susanna und Dorothea, Glätterinnen",Todtentanz,2,89
-1862-einwohner-387-L004,1862,1850,neu,,,,Muggli,Barbara,Wascherin,St. Peters-Gasse,2,
+1862-einwohner-387-L004,1862,1850,neu,,,,Muggli,Barbara,Wascherin,St. Peters-Gasse,2,101
 1862-einwohner-387-L006,1862,1850,neu,,,,Muggli,Jacob,Landjäger,Elsässer-Straße,42,10
 1862-einwohner-387-L008,1862,1850,neu,,,,Multner,Catharina,Taglöhnerin,Rebgasse,5,190
 1862-einwohner-387-L009,1862,1850,neu_familie,,,,Mund,Adolf Georg,Fabrikarbeiter,Schneidergasse,31,1757
 1862-einwohner-387-L011,1862,1850,neu,,,,Munding,Johannes,Eisenbahnbeamter,Mostackerstraße,52,162A
-1862-einwohner-387-L013,1862,1850,neu,,,,Mundwiler,Jacob,Möbelhandlung,St. Peters-Gasse,13,
+1862-einwohner-387-L013,1862,1850,neu,,,,Mundwiler,Jacob,Möbelhandlung,St. Peters-Gasse,13,227
 1862-einwohner-387-L015,1862,1850,neu,,,,Mundwiler,Th.,Schuhmacher,Hirschgasse,5,985
 1862-einwohner-387-L016,1862,1850,neu_familie,,,,Mundwyler,Jacob,Windenmeister,Heuberg,4,446
 1862-einwohner-387-L018,1862,1850,neu,,,,Mundwyler,Th.,Schuhmacher,Hirschgasse,5,985
@@ -10979,7 +10979,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-387-L057,1862,1850,neu,,,,Näher,Carl Ludw.,Commis,Breite Str.,43,338
 1862-einwohner-387-L058,1862,1850,neu_familie,,,,Näher,Carl Ludwig,Förster,Breite Straße,43,338
 1862-einwohner-387-L060,1862,1850,neu_familie,,,,Nast,Heinrich,Stuhlschreiner,Imbergäßlein,7,539
-1862-einwohner-387-L062,1862,1850,neu_familie,,,,Natter,Johannes,Posamenter,St. Peters-Gasse,8,
+1862-einwohner-387-L062,1862,1850,neu_familie,,,,Natter,Johannes,Posamenter,St. Peters-Gasse,8,212
 1862-einwohner-387-L067,1862,1850,neu,,,,Naumann,Heinrich,Apotheker,Gerbergasse,44,639
 1862-einwohner-387-L069,1862,1850,neu_familie,,,,Neeracher,Matthias,Hafner,Spalenberg,31,485
 1862-einwohner-387-L071,1862,1850,neu,,,,Nees,Friederika,Mägdleverchafferin,St. Peters-Berg,42,199
@@ -11026,8 +11026,8 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-388-L020,1862,1850,neu,,,,Nordmann,Elie,Kaufmann,Greifengasse,1,378
 1862-einwohner-388-L022,1862,1850,neu,,,,Nordmann,Elie,Geschäftsmann,Schwanengasse,16,149
 1862-einwohner-388-L023,1862,1850,neu_familie,,,,Nordmann,Bernh.,Geschäftsmann,Steinenvorstadt,10,765
-1862-einwohner-388-L025,1862,1850,neu,,,,Nowack,Heinr.,Schuhmacher,Badergäßlein,1,
-1862-einwohner-388-L027,1862,1850,neu,,,,Nuser,Jac.,Färbergeselle,Badergäßlein,2,
+1862-einwohner-388-L025,1862,1850,neu,,,,Nowack,Heinr.,Schuhmacher,Badergäßlein,1,330
+1862-einwohner-388-L027,1862,1850,neu,,,,Nuser,Jac.,Färbergeselle,Badergäßlein,2,324
 1862-einwohner-388-L029,1862,1850,neu,,,,Nußbaum,Joh. Bapt.,Posamenter,Riehenthorstraße,13,119
 1862-einwohner-388-L031,1862,1850,neu,,,,Nußbaum,Constant.,Posamenter,Rebgasse,29,168
 1862-einwohner-388-L033,1862,1850,neu,,,,Nußbaumer,Fridol.,Schreiner,Webergasse,28,291
@@ -11070,7 +11070,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-388-L102,1862,1850,neu,,,,Oppliger,Joh.,Färbergeselle,Rappoltshof,7,267
 1862-einwohner-388-L103,1862,1850,neu,,,,Oppliger,Rud.,Schuhmacher,Utengasse,56,436
 1862-einwohner-388-L105,1862,1850,neu,,,,Oppliger,Maria Magdal.,Modiste,Rappoltshof,7,267
-1862-einwohner-388-L107,1862,1850,neu,,,,Oppliger,Daniel,Dessinateur,St. Peters-Gasse,6,
+1862-einwohner-388-L107,1862,1850,neu,,,,Oppliger,Daniel,Dessinateur,St. Peters-Gasse,6,211
 1862-einwohner-388-L109,1862,1850,neu,,,,Oppliger,Rudolf,Schreiner,Mostackerstraße,52,162A
 1862-einwohner-388-L110,1862,1850,neu_familie,,,,Orelli,Josef,Glaser,Spalenvorstadt,25,322
 1862-einwohner-388-L112,1862,1850,bleibt,1850-einwohner-130-L025,7,vorname+3 beruf haus,Oser,Adam,"Louise u. Emma, Färbereibesitzer",Barfüsserplatz,9,739
@@ -11086,7 +11086,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-389-L007,1862,1850,haushalt,,,,Oser,Chr. Rud.,Papierfabrikt,St. Alban-Thal,24,1292
 1862-einwohner-389-L009,1862,1850,neu_familie,,,,Oser,Elis.,Part,Wallstraße,18,899B
 1862-einwohner-389-L010,1862,1850,bleibt,1850-einwohner-130-L035,4,vorname+0 beruf haus,Osiander,Johs. August,Stuhlschreiner,Brunngäßlein,13,1021
-1862-einwohner-389-L012,1862,1850,neu_familie,,,,Osiander,Marg. Elis.,Part,St. Peters-Gasse,48,
+1862-einwohner-389-L012,1862,1850,neu_familie,,,,Osiander,Marg. Elis.,Part,St. Peters-Gasse,48,235
 1862-einwohner-389-L013,1862,1850,neu,,,,Ostermann,Jean,Lingeriehandlung,Eisengasse,17,1595
 1862-einwohner-389-L015,1862,1850,neu_familie,,,,Ostermann,Joh,,Klybeckstraße,75,49
 1862-einwohner-389-L016,1862,1850,neu_familie,,,,Ostertag,Alois,Cigarren- u. Tabakhandlung,Stadthausgasse,11,1558
@@ -11131,7 +11131,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-389-L089,1862,1850,neu_familie,,,,Paravicini,Em. de Felix,Handelsmann,Herbergsgasse,1,229A
 1862-einwohner-389-L091,1862,1850,neu,,,,Pariset = Schnäbelin,Balthasar Ferdinand,Photograph,Barfüßerplatz,30,717
 1862-einwohner-389-L093,1862,1850,neu_familie,,,,Parmentier,Benedikt,Wirth,Spalenvorstadt,44,300
-1862-einwohner-389-L095,1862,1850,neu_familie,,,,Passavant,Emanuel,Banquier,St. Alban-Graben,7,
+1862-einwohner-389-L095,1862,1850,neu_familie,,,,Passavant,Emanuel,Banquier,St. Alban-Graben,7,1209
 1862-einwohner-389-L097,1862,1850,neu_familie,,,,Passavant u. Comp.,Banquiers (Comptoir),,Rheinsprung,22,1512
 1862-einwohner-389-L099,1862,1850,haushalt,,,,Passavant u. Comp.,Henriette,Rentiere,Blumenrain,34,92
 1862-einwohner-389-L101,1862,1850,neu_familie,,,,Passavant u. Comp.,Theophil,Alt-Pfarrer,Rittergasse,23,1362A
@@ -11389,7 +11389,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-393-L051,1862,1850,bleibt,1850-einwohner-131-L073,4,vorname+0 allianz haus,Respinger,Anna Maria,Rent,Aeschenvorstadt,22,949
 1862-einwohner-393-L053,1862,1850,bleibt,1850-einwohner-131-L068,4,vorname+2 haus,Respinger,J. Rud.,Pfarrer,St. Leonhardskirchplatz,5,693A
 1862-einwohner-393-L055,1862,1850,neu_familie,,,,Respinger,Friedr.,Kaufmann,Luftgäßlein,3,1204
-1862-einwohner-393-L057,1862,1850,bleibt,1841-einwohner-118-L017,5,vorname+3 beruf,Respinger,Leonhard,Kaufmann,St. Alban-Graben,2,
+1862-einwohner-393-L057,1862,1850,bleibt,1841-einwohner-118-L017,5,vorname+3 beruf,Respinger,Leonhard,Kaufmann,St. Alban-Graben,2,1045A
 1862-einwohner-393-L059,1862,1850,neu_familie,,,,Rettig,Friedrich,Bauführer,Fabrikstraße,31,86F
 1862-einwohner-393-L061,1862,1850,neu,,,,Reuille,Constant,Sprachlehrer,St. Johann-Vorstadt,46,32
 1862-einwohner-393-L064,1862,1850,neu,,,,Reuschle,Christina,Wascherin,Rheingasse,45,66
@@ -11405,7 +11405,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-393-L082,1862,1850,neu,,,,Rickenbach,Jacob,Lehenbeständer,Austraße,71,137
 1862-einwohner-393-L083,1862,1850,neu,,,,Rickenbach,Jacob,Magazinarbeiter,Münzgäßlein,11,1682
 1862-einwohner-393-L085,1862,1850,neu,,,,Rickenbacher,Gottlieb,Büchsenmacher,Unterer Heuberg,2,419
-1862-einwohner-393-L087,1862,1850,neu,,,,Rickert,Heinr. Friedr.,Hausvater d. Arbeiterkosthaus,St. Peters-Gasse,23,
+1862-einwohner-393-L087,1862,1850,neu,,,,Rickert,Heinr. Friedr.,Hausvater d. Arbeiterkosthaus,St. Peters-Gasse,23,232
 1862-einwohner-393-L089,1862,1850,neu_familie,,,,Rieber,Eduard,Commis,Untere Rheingasse,4,10
 1862-einwohner-393-L091,1862,1850,neu_familie,,,,Rieber,Karl,"Mercerie- und Bandhdlg., Firma Karl Rieber",Eisengasse,32,1549
 1862-einwohner-393-L093,1862,1850,neu_familie,,,,Rieber,Wilhelmine,Partikul,Fischmarkt,1,1525
@@ -11472,7 +11472,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-394-L082,1862,1850,neu_familie,,,,Ritter,Anton,Magazanarbeiter,St. Leonhards-Graben,18,365
 1862-einwohner-394-L084,1862,1850,neu_familie,,,,Ritter,Sophia,Taglöhnerin,St. Peters-Platz,10,309A
 1862-einwohner-394-L086,1862,1850,haushalt,,,,Ritter,Rudolf,Gasthofbesitzer,Barfüßerplatz,3,1145
-1862-einwohner-394-L087,1862,1850,neu_familie,,,,Rittmann,Peter,Zahnarzt,St. Peters-Gasse,26,
+1862-einwohner-394-L087,1862,1850,neu_familie,,,,Rittmann,Peter,Zahnarzt,St. Peters-Gasse,26,219
 1862-einwohner-394-L089,1862,1850,neu_familie,,,,Ritzmann,Beat.,Commis,Spalenberg,52,469
 1862-einwohner-394-L091,1862,1850,neu_familie,,,,Ritzmann,Jacob,Fabrikarbeiter,Ochsengasse,18,298
 1862-einwohner-394-L093,1862,1850,neu,,,,Robert,Emil,Wirth u. Eisenbahnbeamter,Freie Straße,109,1069
@@ -11491,8 +11491,8 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-394-L118,1862,1850,neu,,,,Rössiger,Johs. Wilh.,Kutscher,St. Alban-Vorstadt,98,1274
 1862-einwohner-394-L120,1862,1850,neu_familie,,,,Röth,Heinr.,Musterweber,Spalenvorstadt,34,295
 1862-einwohner-394-L122,1862,1850,neu_familie,,,,Roethlisperger,Friedr.,Lehenbeständer,Riehen-Straße,76,89
-1862-einwohner-394-L124,1862,1850,neu_familie,,,,Rognon,Eugen,Kaufmann,St. Alban-Graben,1,
-1862-einwohner-395-L004,1862,1850,neu_familie,,,,Rognon,Ed.,Kaufmann,St. Alban-Graben,1,
+1862-einwohner-394-L124,1862,1850,neu_familie,,,,Rognon,Eugen,Kaufmann,St. Alban-Graben,1,1202
+1862-einwohner-395-L004,1862,1850,neu_familie,,,,Rognon,Ed.,Kaufmann,St. Alban-Graben,1,1202
 1862-einwohner-395-L006,1862,1850,neu_familie,,,,Rognon,Valeria,Rentiere,St. Jakobs-Straße,5,256
 1862-einwohner-395-L008,1862,1850,neu,,,,Rohmann,Erhardt,Seidenfärbergeselle,St. Peters-Berg,21,189
 1862-einwohner-395-L010,1862,1850,neu_familie,,,,Rohmer,Herm.,Musiker,Klosterberg,25,879
@@ -11503,7 +11503,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-395-L019,1862,1850,bleibt,1850-einwohner-132-L026,6,vorname+2 allianz haus,Rohr,Johs.,Kaufmann,Spalenvorstadt,31,319
 1862-einwohner-395-L021,1862,1850,neu_familie,,,,Rohr,Johs.,Steinhauer,Gerbergasse,53,1163
 1862-einwohner-395-L023,1862,1850,neu_familie,,,,Rohrbach,Johs.,Zimmermann. Bei d,Wiesenschanze,33,
-1862-einwohner-395-L025,1862,1850,neu,,,,Rohrer,Anna Barb.,Reinwascherin,St. Peters-Gasse,2,
+1862-einwohner-395-L025,1862,1850,neu,,,,Rohrer,Anna Barb.,Reinwascherin,St. Peters-Gasse,2,101
 1862-einwohner-395-L027,1862,1850,neu_familie,,,,Rohrer,Johs.,Part,St. Jakobs-Straße,54,261
 1862-einwohner-395-L029,1862,1850,neu_familie,,,,Rohweder,Peter,Hausmeister der Strafanstalt,St. Peters-Graben,2,271
 1862-einwohner-395-L031,1862,1850,neu_familie,,,,Rolle,Johs.,Posamenter,Spalenberg,42,478
@@ -11556,7 +11556,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-395-L113,1862,1850,neu_familie,,,,Roth,Rudolf,Schuhmacher,St. Alban-Vorst.,29,1338
 1862-einwohner-395-L114,1862,1850,neu_familie,,,,Roth,Joh.,Director des Kinderspitals,Burgweg,22,48A
 1862-einwohner-395-L116,1862,1850,neu_familie,,,,Roth,Heinr.,Posamenter,Steinenthorstraße,38,857
-1862-einwohner-395-L118,1862,1850,neu_familie,,,,Roth,Jak.,Heizer,St. Peters-Gasse,2,
+1862-einwohner-395-L118,1862,1850,neu_familie,,,,Roth,Jak.,Heizer,St. Peters-Gasse,2,101
 1862-einwohner-395-L119,1862,1850,neu_familie,,,,Roth,Friedrich,Seifensieder,Horburgstraße,45,63E
 1862-einwohner-395-L121,1862,1850,haushalt,,,,Roth,Heinr.,Metzger,Blumenrain,1,121
 1862-einwohner-395-L122,1862,1850,bleibt,1841-einwohner-119-L018,8,vorname+3 beruf haus strasse,Roth,Wernhard u. Sohn,Schuhmacher,St. Johann-Vorstadt,4,72
@@ -11566,7 +11566,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-396-L007,1862,1850,neu,,,,Rothplez,August,"Ingenieur, Adjunkt d. Centralbahn",Nauenstraße,2,215A
 1862-einwohner-396-L009,1862,1850,neu_familie,,,,Rottermann,Frz. Josef,Zimmergeselle,Steinenthorstraße,16,852
 1862-einwohner-396-L011,1862,1850,neu,,,,Rotzinger,Conrad,Cartonnier,Münsterberg,10,1398
-1862-einwohner-396-L013,1862,1850,neu_familie,,,,Roulet,Georgina,Rent,St. Alban-Graben,5,
+1862-einwohner-396-L013,1862,1850,neu_familie,,,,Roulet,Georgina,Rent,St. Alban-Graben,5,1203A
 1862-einwohner-396-L015,1862,1850,neu_familie,,,,Rubli,Joh.,Fabrikarbeiter,Gerbergasse,2,1666
 1862-einwohner-396-L017,1862,1850,haushalt,,,,Rublin,Conrad,Zimmermann,St. Alban-Vorstadt,48,1234
 1862-einwohner-396-L019,1862,1850,neu_familie,,,,Rublin,Heinrich,Eisenbahnbeamter,St. Elisabethen-Straße,51,901
@@ -11607,7 +11607,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-396-L085,1862,1850,neu,,,,Ruegg,Sam.,Seidenfärbergeselle,Rappoltshof,1,269
 1862-einwohner-396-L087,1862,1850,neu_familie,,,,Ruegg,Joh. Emil,Maler,Riehenthorstraße,13,119
 1862-einwohner-396-L089,1862,1850,neu_familie,,,,Ruegger,,Posamenter,Hintere Bahnhofstraße,48,77F
-1862-einwohner-396-L091,1862,1850,neu_familie,,,,Rüegsegger,Christian,Taglöhner,St. Peters-Gasse,22,
+1862-einwohner-396-L091,1862,1850,neu_familie,,,,Rüegsegger,Christian,Taglöhner,St. Peters-Gasse,22,218
 1862-einwohner-396-L093,1862,1850,bleibt,1850-einwohner-132-L066,4,vorname+2 haus,Rühlin,J. G.,Wäscherei,Rappoltshof,14,258
 1862-einwohner-396-L094,1862,1850,neu,,,,Rümelin,Trudbert,Part,Malzgasse,18,1245
 1862-einwohner-396-L095,1862,1850,neu,,,,Rümmelin,Carl,Ferger,Steinenbachgäßlein,10,767
@@ -11735,7 +11735,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-398-L078,1862,1850,neu_familie,,,,Sautter,Michael,Handelsmann,Greifengasse,38,217
 1862-einwohner-398-L080,1862,1850,neu_familie,,,,Sautter,David,Maschinist,Kronengasse,4,128
 1862-einwohner-398-L081,1862,1850,neu_familie,,,,Sauvain,Salomon,Kaufmann,Herbergsgasse,2,229
-1862-einwohner-398-L083,1862,1850,neu_familie,,,,Saxer,Joh. Friedr.,Taglöhner,Badergäßlein,12,
+1862-einwohner-398-L083,1862,1850,neu_familie,,,,Saxer,Joh. Friedr.,Taglöhner,Badergäßlein,12,326
 1862-einwohner-398-L085,1862,1850,neu_familie,,,,Schaad,Jacob,Fabrikarbeiter,St. Leonhards-Stapfelberg,2,683
 1862-einwohner-398-L087,1862,1850,neu,,,,Schaad,Johannes,Bauführer,Wallstraße,5,898D
 1862-einwohner-398-L088,1862,1850,neu,,,,Schaad,Jonas,Taglöhner,In der Breite,9,357
@@ -11802,7 +11802,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-399-L079,1862,1850,neu,,,,- Heinrich,,Schneider,Schwanengasse,12,146
 1862-einwohner-399-L080,1862,1850,neu,,,,- J. J. Wirth,,,St. Clara-Straße,17,6K
 1862-einwohner-399-L081,1862,1850,neu,,,,- Rudolf,Seidenfärbergeselle,,Münzgäßlein,20,1694
-1862-einwohner-399-L083,1862,1850,neu_familie,,,,- -Maurer,Jac. Barth.,Fabrikarbeiter,St. Peters-Gasse,22,
+1862-einwohner-399-L083,1862,1850,neu_familie,,,,- -Maurer,Jac. Barth.,Fabrikarbeiter,St. Peters-Gasse,22,218
 1862-einwohner-399-L085,1862,1850,neu_familie,,,,- -Schäffer,Friedr.,Oberlehrer,Kirchgasse,8,137A
 1862-einwohner-399-L087,1862,1850,neu_familie,,,,- -Schrenk,Wilhelmine,Aromatische Räucherbäder,Gerbergäßlein,3,643
 1862-einwohner-399-L089,1862,1850,neu,,,,- Sebastian,,Kaufhausarbeiter,Aeschenvorstadt,24,951
@@ -11824,7 +11824,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-399-L119,1862,1850,neu_familie,,,,- -Wohnlich,Maria Magdal.,Bandputzerin,Rheingasse,63,85
 1862-einwohner-399-L121,1862,1850,neu,,,,Scharpf,Maria Anna,,Spalenberg,40,479
 1862-einwohner-399-L122,1862,1850,neu,,,,- -Weizmann,Alois,Lehrer,Schneidergasse,28,593
-1862-einwohner-400-L003,1862,1850,neu_familie,,,,Schatz,Carl,Commis,St. Peters-Gasse,9,
+1862-einwohner-400-L003,1862,1850,neu_familie,,,,Schatz,Carl,Commis,St. Peters-Gasse,9,225
 1862-einwohner-400-L005,1862,1850,neu,,,,Schatzmann,Heinr.,Zimmermann,Rheingasse,90,89
 1862-einwohner-400-L007,1862,1850,neu_familie,,,,Schatzmann,Rudolf,Schreiner,St. Alban-Rheinweg,106,
 1862-einwohner-400-L009,1862,1850,neu_familie,,,,Schaub,Bernh.,Mechaniker,Rheingasse,49,68
@@ -11925,7 +11925,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-401-L071,1862,1850,neu_familie,,,,Schetty,Jos.,Seidenfärber,Rappoltshof,10,257
 1862-einwohner-401-L073,1862,1850,neu,,,,Scheuble,Aug.,Ellenwaarenlager,Hutgasse,3,1668
 1862-einwohner-401-L075,1862,1850,neu,,,,Scheuch,Jak.,Schneider,Hutgasse,10,1724
-1862-einwohner-401-L076,1862,1850,neu,,,,Scheuchzer,Aug.,Eisenhändler,St. Peters-Gasse,46,
+1862-einwohner-401-L076,1862,1850,neu,,,,Scheuchzer,Aug.,Eisenhändler,St. Peters-Gasse,46,234
 1862-einwohner-401-L078,1862,1850,neu_familie,,,,Scheurmann,Christ.,Posamenter,Heuberg,17,424
 1862-einwohner-401-L080,1862,1850,neu_familie,,,,Schickler,Jos.,Mechaniker,Kohlenberggasse,29,794
 1862-einwohner-401-L082,1862,1850,neu_familie,,,,Schieferli,Lucas,Piqueur,Freie Straße,60,1190
@@ -11949,7 +11949,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-401-L113,1862,1850,neu_familie,,,,Schilling,Joh.,Heizer,Rheingasse,12,17
 1862-einwohner-401-L114,1862,1850,haushalt,,,,Schilling,Barb.,Part,Webergasse,20,297
 1862-einwohner-401-L116,1862,1850,neu_familie,,,,Schilling,Conrad,,Untere Rebgasse,16,192
-1862-einwohner-401-L117,1862,1850,neu_familie,,,,Schilling,Maria Elisab.,Flachmaler,St. Peters-Gasse,48,
+1862-einwohner-401-L117,1862,1850,haushalt,,,,Schilling,Maria Elisab.,Flachmaler,St. Peters-Gasse,48,235
 1862-einwohner-401-L119,1862,1850,bleibt,1850-einwohner-134-L036,5,vorname+3 beruf,Schilling,Peter,Schneider,St. Elisabethen-Straße,18,888
 1862-einwohner-401-L121,1862,1850,neu_familie,,,,Schimpf,Joh. Andr.,Kunstmaler,Spalenberg,25,488
 1862-einwohner-401-L123,1862,1850,neu_familie,,,,Schimpf,Niclaus,Schreiner,Todtentanz,4,87
@@ -11977,7 +11977,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-402-L038,1862,1850,neu_familie,,,,Schlueb,Philipp,Wirth,Greifengasse,1,378
 1862-einwohner-402-L039,1862,1850,neu,,,,Schlueb,J. J.,Schreiber,Rappoltshof,6,255
 1862-einwohner-402-L041,1862,1850,neu,,,,Schlueb,Carl,Kondukteur,Hasenberg,12,156
-1862-einwohner-402-L042,1862,1850,neu_familie,,,,Schlumberger,Oskar,Kaufmann,St. Peters-Gasse,38,
+1862-einwohner-402-L042,1862,1850,neu_familie,,,,Schlumberger,Oskar,Kaufmann,St. Peters-Gasse,38,228
 1862-einwohner-402-L044,1862,1850,neu_familie,,,,Schlumberger,Albert Julius,Chemiker,Bahnhofstraße,3,18B
 1862-einwohner-402-L046,1862,1850,haushalt,,,,Schlumpf,Joh. Rud.,Musterweber,Steinenbachgäßlein,22,777
 1862-einwohner-402-L048,1862,1850,neu,,,,Schmäh,Felix,Parquetier,Heumattstraße,10,203C
@@ -12068,7 +12068,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-403-L080,1862,1850,neu,,,,Schmitt,,"Severin, Eisenbahnbureau-Diener",Bahnhofstraße,12,74A
 1862-einwohner-403-L082,1862,1850,neu,,,,Schmitter,Joh.,Eisenbahnbeamter,Heumattstraße,14,203A
 1862-einwohner-403-L084,1862,1850,neu_familie,,,,Schmoll,Sal.,Leder- u. Fetthändl,Greifengasse,30,226
-1862-einwohner-403-L086,1862,1850,neu,,,,Schmolz,C. Ferdinand,Stadtmissionar,St. Peters-Gasse,46,
+1862-einwohner-403-L086,1862,1850,neu,,,,Schmolz,C. Ferdinand,Stadtmissionar,St. Peters-Gasse,46,234
 1862-einwohner-403-L088,1862,1850,neu_familie,,,,Schnäbelin,Joh.,Färber,Rheingasse,45,66
 1862-einwohner-403-L090,1862,1850,neu_familie,,,,Schnäbelin,Leonhard,Alt-Almosendiener,Heuberg,44,396
 1862-einwohner-403-L092,1862,1850,neu_familie,,,,Schnäbelin,Adam,Küfer,Barfüßerplatz,30,717
@@ -12078,7 +12078,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-403-L098,1862,1850,neu,,,,Schneckenburger,Agathe,,St. Leonhards-Graben,49,433
 1862-einwohner-403-L100,1862,1850,neu_familie,,,,Schneebeli,Jean,Commis,St. Alban-Thal,41,1281
 1862-einwohner-403-L102,1862,1850,neu_familie,,,,Schneeberger,Cath.,Schneiderin,Hutgasse,17,1675
-1862-einwohner-403-L103,1862,1850,neu_familie,,,,Schneeberger,Rudolf,Schuhmacher,Badergäßlein,12,
+1862-einwohner-403-L103,1862,1850,neu_familie,,,,Schneeberger,Rudolf,Schuhmacher,Badergäßlein,12,326
 1862-einwohner-403-L105,1862,1850,neu_familie,,,,Schnegg,Elise,,Sägergäßlein,3,358
 1862-einwohner-403-L106,1862,1850,bleibt,1841-einwohner-123-L016,6,vorname+1 beruf haus strasse,Schnegg,Joh. Jak.,Glocken- u. Zinngießer,Freie Straße,57,1432
 1862-einwohner-403-L108,1862,1850,haushalt,,,,Schnegg,Part,,Freie Straße,57,1432
@@ -12132,7 +12132,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-404-L066,1862,1850,bleibt,1841-einwohner-186-L040,6,vorname+2 allianz beruf,Schneider,Dan.,Gutsbesitzer,Im Davidsboden,10,19F
 1862-einwohner-404-L068,1862,1850,bleibt,1850-einwohner-135-L010,4,vorname+2 haus,Schneider,Frz.,Lohnkutscher,Rümelinsplatz,17,613
 1862-einwohner-404-L070,1862,1850,neu_familie,,,,Schneider,Joh.,Lehrer,Mostackerstr.,62,161A
-1862-einwohner-404-L071,1862,1850,neu_familie,,,,Schneider,Joh.,Ausläufer,St. Peters-Gasse,5,
+1862-einwohner-404-L071,1862,1850,neu_familie,,,,Schneider,Joh.,Ausläufer,St. Peters-Gasse,5,220
 1862-einwohner-404-L073,1862,1850,neu_familie,,,,Schneider,Verena,Part,Nauenstraße,6,214B
 1862-einwohner-404-L075,1862,1850,bleibt,1841-einwohner-186-L034,8,vorname+3 beruf haus strasse,Schneider,Martin,Gutsbesitzer,Burgfelder-Straße,16,75B
 1862-einwohner-404-L077,1862,1850,neu_familie,,,,Schneider,Cath.,Kleiderputzerin,Schnabelgäßlein,1,1703
@@ -12332,7 +12332,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-407-L070,1862,1850,neu_familie,,,,Senn,Fried,,Stadthausgasse,19,167
 1862-einwohner-407-L071,1862,1850,neu_familie,,,,Senn,Gustav,Part,Stadthausgasse,19,167
 1862-einwohner-407-L072,1862,1850,bleibt,1850-einwohner-136-L020,4,vorname+2 allianz,Senn,D.,"Major und Kriegskommissär, Unternehmer des Packträger-Instituts",Nonnenweg,51,119A
-1862-einwohner-407-L075,1862,1850,neu_familie,,,,Senn,Friedrich,Schreiner,St. Peters-Gasse,9,
+1862-einwohner-407-L075,1862,1850,neu_familie,,,,Senn,Friedrich,Schreiner,St. Peters-Gasse,9,225
 1862-einwohner-407-L077,1862,1850,bleibt,1850-einwohner-136-L017,4,vorname+2 haus,Senn,J. J.,Gastwirth,Blumenrain,8,115
 1862-einwohner-407-L079,1862,1850,neu_familie,,,,Senn,Karl,,Freie Straße,96,1055
 1862-einwohner-407-L080,1862,1850,neu_familie,,,,Senn,Julius,Fabrikarbeiter,Hutgasse,17,1675
@@ -12525,7 +12525,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-410-L058,1862,1850,neu_familie,,,,Spreyermann,Elias,Part,Missionsstraße,52,83A
 1862-einwohner-410-L060,1862,1850,bleibt,1850-einwohner-137-L011,5,vorname+1 beruf haus,Spreyermann,Joh. Georg,Schneider und Geschirrhandlung,Weiße Gasse,13,1113
 1862-einwohner-410-L062,1862,1850,neu,,,,Springer,Jul.,Musik,Steinenvorst,52,790A
-1862-einwohner-410-L066,1862,1850,neu,,,,Sprüngli,Elisa,Part,St. Peters-Gasse,28,
+1862-einwohner-410-L066,1862,1850,neu,,,,Sprüngli,Elisa,Part,St. Peters-Gasse,28,222
 1862-einwohner-410-L068,1862,1850,bleibt,1841-einwohner-170-L007,5,vorname+3 allianz,Sprüngli,David,Baumeister,St. Albanthorgraben,3,1000
 1862-einwohner-410-L070,1862,1850,neu,,,,Sphyr,Conrad,Seidenfärbergeselle,Klybeckstraße,21,13
 1862-einwohner-410-L072,1862,1850,neu_familie,,,,Staab,Heinrich Wilh.,Coiffeur,Greifengasse,5,380
@@ -12549,7 +12549,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-410-L102,1862,1850,neu_familie,,,,Stähelin,Christof,Professor,Aeschengraben,10,998B
 1862-einwohner-410-L104,1862,1850,neu_familie,,,,Stähelin,Sam.,Kaufmann,Heuberg,16,440
 1862-einwohner-410-L106,1862,1850,neu_familie,,,,Stähelin,Chr.,Bandfabrikant,Spalenberg,53,450
-1862-einwohner-410-L107,1862,1850,neu_familie,,,,Stähelin,Christof,Kaufmann,St. Peters-Gasse,42,
+1862-einwohner-410-L107,1862,1850,neu_familie,,,,Stähelin,Christof,Kaufmann,St. Peters-Gasse,42,231A
 1862-einwohner-410-L108,1862,1850,neu_familie,,,,Stähelin,Anna,Part,Klingelbergstraße,21,32U
 1862-einwohner-410-L111,1862,1850,neu_familie,,,,Stähelin,Ernst,,Steinenberg,1,931
 1862-einwohner-410-L112,1862,1850,haushalt,,,,Stähelin,Benedict,Bandfabrikant,St. Leonhards-Graben,40,377
@@ -12582,7 +12582,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-411-L038,1862,1850,neu_familie,,,,Stauber,Ulr. Rud.,Kostgeber,Spiegelgasse,12,203
 1862-einwohner-411-L040,1862,1850,bleibt,1850-einwohner-137-L034,6,vorname+2 beruf haus,Stauber,Rud.,Appreteur,Heuberg,36,431
 1862-einwohner-411-L041,1862,1850,neu,,,,Stebler,Josef,Portier,Spitalstraße,4,64B
-1862-einwohner-411-L042,1862,1850,neu,,,,Stebler,Josef,Fabrikarbeiter,St. Peters-Gasse,22,
+1862-einwohner-411-L042,1862,1850,neu,,,,Stebler,Josef,Fabrikarbeiter,St. Peters-Gasse,22,218
 1862-einwohner-411-L044,1862,1850,neu,,,,Stecher,David,,Spalenberg,24,491
 1862-einwohner-411-L045,1862,1850,neu,,,,Stecklin,Jakob,Kriminalgerichtsweibel,Sternengäßlein,29,971
 1862-einwohner-411-L047,1862,1850,bleibt,1850-einwohner-137-L036,3,vorname+1 haus,Steffan,Rudolf,Part,Steinenvorstadt,5,825
@@ -12654,7 +12654,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-412-L047,1862,1850,neu_familie,,,,Stocker,Erasmus,Taglöhner,Spalenthorweg,4,101E
 1862-einwohner-412-L049,1862,1850,neu_familie,,,,Stocker,Joh. Paul,Schreinergeselle,Unt. Heuberg,5,
 1862-einwohner-412-L051,1862,1850,neu_familie,,,,Stocker,Maria,Fabrikarbeiterin,Neue Vorstadt,8,257B
-1862-einwohner-412-L053,1862,1850,neu_familie,,,,Stocker,Joh.,Zimmermeister,St. Peters-Gasse,13,
+1862-einwohner-412-L053,1862,1850,neu_familie,,,,Stocker,Joh.,Zimmermeister,St. Peters-Gasse,13,227
 1862-einwohner-412-L055,1862,1850,neu_familie,,,,Stocker,Marcel,Zimmergeselle,Heuberg,44,396
 1862-einwohner-412-L057,1862,1850,haushalt,,,,Stockmeyer,Imman.,Th. Dr.,St. Martinskirchplatz,3,1499
 1862-einwohner-412-L059,1862,1850,neu_familie,,,,Stockmeyer,Niclaus,Kaufmann,Marktplatz,4,1615
@@ -12785,7 +12785,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-414-L038,1862,1850,neu_familie,,,,Stupanus,Christof,Part,Missionsstr.,60,82
 1862-einwohner-414-L039,1862,1850,neu_familie,,,,Stupanus,Maria,Nätherin,Heuberg,4,446
 1862-einwohner-414-L040,1862,1850,neu_familie,,,,Stutz,Barbara,Fabrikarbeiterin,St. Peters-Berg,7,177
-1862-einwohner-414-L042,1862,1850,neu_familie,,,,Stutz,Friedr. Gustav,Spengler,St. Peters-Gasse,10,
+1862-einwohner-414-L042,1862,1850,neu_familie,,,,Stutz,Friedr. Gustav,Spengler,St. Peters-Gasse,10,213
 1862-einwohner-414-L044,1862,1850,neu,,,,Subit,Octave,Commis,St. Peters-Platz,15,251A
 1862-einwohner-414-L046,1862,1850,neu_familie,,,,Süffert,Gustav,Geschäftsmann,Steinenvorstadt,24,
 1862-einwohner-414-L048,1862,1850,neu,,,,Sütterlin,Friedrich,Schreiner,St. Alban-Vorstadt,72,1266
@@ -12804,7 +12804,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-414-L073,1862,1850,haushalt,,,,Sulzmann,Fch. Julius,Briefträger,Spalenberg,30,495
 1862-einwohner-414-L074,1862,1850,bleibt,1850-einwohner-138-L041,5,vorname+1 beruf haus,Sulzmann,Wilhelm,Schuhmacher,Spalenberg,30,495
 1862-einwohner-414-L076,1862,1850,neu_familie,,,,Surgand,Marie Eugenie,Lehrerin,Riehenthorstraße,5,112C
-1862-einwohner-414-L078,1862,1850,neu_familie,,,,Surgand,Franz Ignaz,Kaufmann,St. Peters-Gasse,40,
+1862-einwohner-414-L078,1862,1850,neu_familie,,,,Surgand,Franz Ignaz,Kaufmann,St. Peters-Gasse,40,231
 1862-einwohner-414-L080,1862,1850,neu,,,,Suter,August,Kaufmann,Untere Rheingasse,2,3
 1862-einwohner-414-L082,1862,1850,neu,,,,Suter,Christn.,Commis,Heumattstraße,5,215A
 1862-einwohner-414-L083,1862,1850,neu,,,,Suter,Jacob,Posamenter,Utengasse,46,430
@@ -12822,7 +12822,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-414-L105,1862,1850,neu_familie,,,,Sutter,Jac.,Fabrikarbeiter,St. Johann-Vorstadt,11,62
 1862-einwohner-414-L107,1862,1850,neu_familie,,,,Sutter,Jacob,Taglöhner,Sternengäßlein,36,969
 1862-einwohner-414-L108,1862,1850,neu_familie,,,,Sutter,Jost Joseph,Mercerie-Detailgeschäft,Gerbergasse,23,650
-1862-einwohner-414-L110,1862,1850,neu_familie,,,,Sutter,Caspar,Appreteur,St. Peters-Gasse,22,
+1862-einwohner-414-L110,1862,1850,neu_familie,,,,Sutter,Caspar,Appreteur,St. Peters-Gasse,22,218
 1862-einwohner-414-L112,1862,1850,neu_familie,,,,Sutter,Joh. Rud.,Landwirth,St. Albanringweg,23,289
 1862-einwohner-414-L114,1862,1850,neu_familie,,,,Sutter,Fried.,Posamenter,Steinenvorstadt,59,801
 1862-einwohner-414-L116,1862,1850,neu_familie,,,,Sutter,Carl Friedr.,Bäcker,Riehenthorstraße,26,147
@@ -13052,10 +13052,10 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-418-L030,1862,1850,neu_familie,,,,Ulrich,Valeria,Part,St. Peters-Platz,5,306
 1862-einwohner-418-L032,1862,1850,neu,,,,Ulrich,Eman. Friedr.,Piqueur,Theaterstraße,8,832
 1862-einwohner-418-L034,1862,1850,neu,,,,Umhauer,Jac.,Schmiedgeselle,Hintere Bahnhofstraße,16,76A
-1862-einwohner-418-L036,1862,1850,neu,,,,Ummel,Christian,Droschkenführer,St. Peters-Gasse,13,
+1862-einwohner-418-L036,1862,1850,neu,,,,Ummel,Christian,Droschkenführer,St. Peters-Gasse,13,227
 1862-einwohner-418-L038,1862,1850,neu_familie,,,,Ungerer,Jacob,Kaufm,Schneidergasse,24,591
 1862-einwohner-418-L040,1862,1850,neu_familie,,,,Ungerer,August,Kaufmann,Allschwyler Straße,15,102E
-1862-einwohner-418-L042,1862,1850,neu_familie,,,,Ungerer,u. Stumm,Tabakblätterhandlung,St. Peters-Gasse,9,
+1862-einwohner-418-L042,1862,1850,neu_familie,,,,Ungerer,u. Stumm,Tabakblätterhandlung,St. Peters-Gasse,9,225
 1862-einwohner-418-L044,1862,1850,neu_familie,,,,Ungerer,J. F.,Schneider,Gerbergasse,8,1663
 1862-einwohner-418-L045,1862,1850,neu,,,,Unkel,Martin,Kutscher,Kohlenberg,3,759
 1862-einwohner-418-L046,1862,1850,neu,,,,Urberger,Jak.,Seidenfärber,Kirchgasse,1,138
@@ -13085,7 +13085,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-418-L093,1862,1850,neu,,,,Vetterlin,Heinrich,Wirth,Rebgasse,29,168
 1862-einwohner-418-L094,1862,1850,neu_familie,,,,Villars,Celestine,Lehrerin,Blumenrain,18,107
 1862-einwohner-418-L096,1862,1850,neu_familie,,,,Villinger,Anna Maria,Part,Klybeckstraße,41,27
-1862-einwohner-418-L098,1862,1850,neu,,,,Villoutreys de,C. Vicomte,französischer Consul,St. Peters-Gasse,40,
+1862-einwohner-418-L098,1862,1850,neu,,,,Villoutreys de,C. Vicomte,französischer Consul,St. Peters-Gasse,40,231
 1862-einwohner-418-L100,1862,1850,haushalt,,,,Vischer,Wilh.,Professor,Rittergasse,31,1358
 1862-einwohner-418-L102,1862,1850,haushalt,,,,Vischer,Fritz,Kaufmann,Rittergasse,19,1364
 1862-einwohner-418-L104,1862,1850,haushalt,,,,Vischer,Peter,Bandfabrikant,St. Martins-Gasse,1,1509
@@ -13112,7 +13112,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-419-L017,1862,1850,neu_familie,,,,Vögtlin,Ludwig,Part,Missionsstraße,57,122A
 1862-einwohner-419-L019,1862,1850,neu,,,,Voelcklin,Hch.,Postangestellter,Gerbergäßlein,33,670
 1862-einwohner-419-L021,1862,1850,neu,,,,Völmli,Johann Ludwig,Schneider,Spalenberg,54,468
-1862-einwohner-419-L023,1862,1850,neu_familie,,,,Völmy,Hch.,Fabrikarbeiter,St. Peters-Gasse,12,
+1862-einwohner-419-L023,1862,1850,neu_familie,,,,Völmy,Hch.,Fabrikarbeiter,St. Peters-Gasse,12,214
 1862-einwohner-419-L025,1862,1850,neu_familie,,,,Völmy,Wwe. Maria,Part,Hutgasse,21,1678
 1862-einwohner-419-L027,1862,1850,neu_familie,,,,Völmy,Johann Georg,Posamenter,Hammerstraße,98,64B
 1862-einwohner-419-L029,1862,1850,neu_familie,,,,Völmy,Jakob,Fabrikarbeiter,St. Alban-Vorstadt,20,1223
@@ -13165,12 +13165,12 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-419-L116,1862,1850,neu_familie,,,,VonderMühll,M.,Rentier,Augustinergasse,8,1473A
 1862-einwohner-419-L118,1862,1850,haushalt,,,,VonderMühll,Alfred,Seidenstofffabrikant,St. Alban-Vorstadt,36,1230
 1862-einwohner-419-L122,1862,1850,haushalt,,,,VonderMühll,A. Cathar.,Rentiere,St. Alban-Vorstadt,36,1230
-1862-einwohner-420-L003,1862,1850,neu_familie,,,,VonderMühll,Emilie,Rentiere,St. Alban-Graben,5,
+1862-einwohner-420-L003,1862,1850,neu_familie,,,,VonderMühll,Emilie,Rentiere,St. Alban-Graben,5,1203A
 1862-einwohner-420-L005,1862,1850,haushalt,,,,VonderMühll,Wwe. Margaretha,Rentiere,Stadthausgasse,2,1553
 1862-einwohner-420-L007,1862,1850,haushalt,,,,VonderMühll,Carl,Handelsmann,St. Alban-Vorstadt,24,1225
 1862-einwohner-420-L009,1862,1850,bleibt,1850-einwohner-140-L008,6,vorname+2 allianz haus,VonderMühll,Johann,Kaufmann,Eisengasse,23,1598
 1862-einwohner-420-L013,1862,1850,neu_familie,,,,VonderMühll,Valeria,Part,Rittergasse,31,1358
-1862-einwohner-420-L014,1862,1850,bleibt,1850-einwohner-139-L091,6,vorname+2 allianz beruf,VonderMühll,Friedrich,Stofffabrikant,St. Alban-Graben,22,
+1862-einwohner-420-L014,1862,1850,bleibt,1850-einwohner-139-L091,8,vorname+2 allianz beruf haus,VonderMühll,Friedrich,Stofffabrikant,St. Alban-Graben,22,1213
 1862-einwohner-420-L016,1862,1850,neu_familie,,,,Von Gunten,Christian,Victualienhändler,Trillengäßlein,1,611
 1862-einwohner-420-L018,1862,1850,neu_familie,,,,Von Kilch,Georg,Part,Hutgasse,21,1678
 1862-einwohner-420-L019,1862,1850,neu_familie,,,,Von Kilch,Benedict,Metzger,Hutgasse,21,1678
@@ -13213,7 +13213,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-420-L088,1862,1850,neu_familie,,,,Wagner,Mathias,Gutsbesitzer,Elsässer-Straße,42,10
 1862-einwohner-420-L089,1862,1850,witwe,,,,Wagner,Wwe. Elisa,Leinwandhandlg,Bäumleingasse,2,1076
 1862-einwohner-420-L091,1862,1850,neu_familie,,,,Wagner,Gottlieb,Fabrikarbeiter,Lindenberg,11,103A
-1862-einwohner-420-L093,1862,1850,neu_familie,,,,Wagner,Jch.,Posamenter,St. Peters-Gasse,20,
+1862-einwohner-420-L093,1862,1850,neu_familie,,,,Wagner,Jch.,Posamenter,St. Peters-Gasse,20,217
 1862-einwohner-420-L095,1862,1850,neu_familie,,,,Wagner,Jacob,Landmann,Elsässer-Straße,42,10
 1862-einwohner-420-L097,1862,1850,neu_familie,,,,Wagner,Jacob,Posamenter,Steinenvorstadt,37,811
 1862-einwohner-420-L099,1862,1850,neu_familie,,,,Wagner,Adam,Bauführer,Klingenthal,19,312
@@ -13690,7 +13690,7 @@ entry_id,volume,prev_volume,status,linked_from,points,evidence,surname,forename,
 1862-einwohner-427-L117,1862,1850,neu_familie,,,,Zehntner,Heinr.,Redactor d. Basler Nachrichten,Spalenthorweg,6,101D
 1862-einwohner-427-L119,1862,1850,neu_familie,,,,Zeller,Anton,GrenzAusseher,Hint. Bahnhofstraße,16,
 1862-einwohner-427-L121,1862,1850,neu_familie,,,,Zeller,Joh. Jakob,Zolleinnehmer,Elsässer-Straße,37,9
-1862-einwohner-427-L123,1862,1850,neu_familie,,,,Zeller,Dionis,Schneider,St. Peters-Gasse,44,
+1862-einwohner-427-L123,1862,1850,neu_familie,,,,Zeller,Dionis,Schneider,St. Peters-Gasse,44,233
 1862-einwohner-427-L125,1862,1850,neu_familie,,,,Zeller,Haberthür,"Heinrich Rudolf, Eisenbahnarbeiter",Rappoltshof,13,264B
 1862-einwohner-428-L003,1862,1850,neu_familie,,,,Zeller,Margaretha,Nätherin,St. Petersberg,34,193
 1862-einwohner-428-L005,1862,1850,neu_familie,,,,Zeller,Friedrich,Kunstmaler,Fabrikstraße,33,86G
