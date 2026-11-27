@@ -390,3 +390,26 @@ Wie Aarau: `scripts/01_render_pages.py` (JPG-Ordner statt PDF), `02_atr_batch.py
    (Label `analyse`): Bleiben, Umzug innerhalb Basels, Verschwinden; braucht Personen-
    und Gebäudeidentität über die Bände (Gebäude über die HGB-Verortung), Ausgabe
    `07_residence_changes.csv`.
+   **Erster Schritt 27.11.2026: Zuzüge** (`make zuzuege`, `scripts/60_zuzuege.py`, Ausgabe
+   `60_zuzuege.csv` je Person mit Status und Verknüpfung, `60_zuzuege_stats.csv`). Personen des
+   Einwohnerregisters von Band zu Band verknüpft (Regeln wie `zuzuege.py` in Vernetzte Schweiz, Vorname wie
+   `81_baende.py`). Schlüssel ist die **alte, stadtweite Hausnummer**: 1841 und 1850 direkt, 1862 über das
+   Häuserverzeichnis (neue Nummer je Strasse → alte Nummer; 7 130 von 7 463 Personen, es fehlen v. a. die
+   St. Peters-Gasse, die im Häuserverzeichnis nicht vorkommt, und der St. Alban-Graben). 1850 nennt im Register
+   keine Strasse; die Strasse zählt nur 1841 ↔ 1862, mit einer von Hand durchgesehenen Liste von 30 Kürzungen, die
+   `street_key` nicht ausschreibt («Albvst.», «Fischm.», «Schneiderg.»; mehrdeutige wie «Gerberg.» nicht).
+   Der Vorname allein verknüpft nicht (in der Stichprobe meist verschiedene Personen: «Burckhardt-Dürand, Joh.
+   Conrad, Hauptmann» 1841 → «Burckhardt, Joh., Metzger» 1850), ein anderer Allianzname schliesst aus.
+
+   | Band | Vorband | Personen | Zuzüge | davon Name neu | bleibt | witwe, haushalt |
+   |---|---|---|---|---|---|---|
+   | 1850 | 1841 | 2 826 | 1 483 (52 %) | 485 | 717 | 626 |
+   | 1862 | 1850 | 7 463 | 6 205 (83 %) | 1 976 | 768 (435 aus 1850, 333 aus 1841) | 490 |
+
+   Stichprobe je 10 Paare (Seed 2711): 1841→1850 10 plausibel; 1850→1862 8 plausibel, 2 unklar (anderer Beruf
+   im selben Haus); 1841→1862 9 plausibel, 1 unklar (Vater oder Sohn). **Vorsicht beim Lesen:** Das Register
+   1850 ist mit 2 826 Personen kleiner als 1841 (3 470) und viel kleiner als 1862 (7 463); 1862 nennt mehr
+   Haushalte und Einzelpersonen. «Zuzug» heisst darum «neu im Register», 1862 grösstenteils durch den
+   grösseren Umfang. Viele «haushalt» 1850 sind Witwen am Haus des Mannes («Day, Wwe. M. M. 559» nach
+   «Day, Joh., Schreiner, 559»), die ohne Vornamen und Beruf nicht verknüpft werden. Offen für #1: Umzug
+   innerhalb Basels (alte Nummer verschieden) und Verschwinden.
