@@ -221,6 +221,7 @@ def main() -> None:
                 "origin": r.get("origin_raw", ""), "title": r.get("title", ""), "heading": r.get("heading", ""),
                 "text": r.get("text") or r.get("owner_text", ""), "page": r.get("page", ""),
                 "page_url": K.DLS.get(vol, ""), "lat": pt[0] if pt else None, "lon": pt[1] if pt else None,
+                "point": (float(g["lat"]), float(g["lon"])) if g else None,
                 "fields": fields, "links": links, "related": related,
             })
     site_search.build(args.out, city=CITY, records=recs, labels=labels)

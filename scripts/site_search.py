@@ -14,14 +14,14 @@ Geschrieben wird nach `out/`:
 - `s/`           der Index, als .gz (Pages liefert .gz unverändert aus, der Browser entpackt mit DecompressionStream):
     - `meta.json`         Stadt, Bände, Teile, Gebiete, Strassen mit Koordinaten, Zahlen je Jahr
     - `occ.json.gz`       Berufe (häufigste Schreibung je Schlüssel; nur Berufe, die mindestens zweimal vorkommen)
-    - `c.bin.gz`          je Eintrag Strasse, Beruf (Uint16), Band, Teil, Gebiet (Uint8) — für Facetten und Karte
+    - `c.bin.gz`          je Eintrag Strasse, Beruf, Gebiet (Uint16), Band, Teil (Uint8) — für Facetten und Karte
     - `t/<xy>.json.gz`    Wortindex: «<Feld><Wort>» → Eintragsnummern (Differenzen), Teil = die ersten zwei Buchstaben
     - `r/<n>.json.gz`     Einträge in Blöcken zu BLOCK, nach Name, Vorname, Jahr geordnet
     - `i/<xx>.json.gz`    entry_id → Eintragsnummer (FNV-1a, 64 Teile)
 
 Ein Eintrag (dict) hat mindestens `id`, `vol`, `year`, `part`; dazu nach Bedarf `name`, `forename`, `alliance`,
 `occupation`, `street`, `no`, `area`, `origin`, `title`, `text` (gelesene Zeile), `page`, `page_url`, `lat`/`lon`
-(Strasse), `fields` (weitere Spalten als [[Spalte, Wert], …], beschriftet über `labels`), `links`
+(Strasse), `point` ([lat, lon] des Hauses, für die Karte der Eintragsseite), `place` (Ort für die Karte, wenn keine Strasse da ist, z. B. die Gemeinde), `fields` (weitere Spalten als [[Spalte, Wert], …], beschriftet über `labels`), `links`
 ([[Art, Text, URL, Notiz], …]; Art tel, vs, wd, hls, mg, img, ext), `related` ([[Band, Stufe, entry_id], …]).
 Helfer für die gemeinsamen Zellformate der Seiten (Telefon, Normdaten, andere Bände): `std_links()`.
 """
@@ -129,7 +129,7 @@ def build(out: Path, *, city: dict, records: list[dict], labels: dict[str, str] 
     """city: key (wie in site_nav.CITIES), name («Aarau»), span («1833–1913»), title, lead, repo, lang («de»/«fr»),
     center [lat, lon], korr (Vorlage mit {id} {vol} {part}, relativ zur Startseite), nav (weitere Seiten als
     [[href, Label], …], z. B. Karte), parts {Schlüssel: Label}, volumes {Schlüssel: Titel}, note (Hinweis zur Lesung),
-    page_note (woher die Seitenbilder kommen). block = Einträge je Datei in s/r/ (grosse Städte mehr: der Pages-Deploy
+    page_note (woher die Seitenbilder kommen), ui (eigene Wörter der Oberfläche, z. B. {"area": "Commune", "area_l": "Commune"}). block = Einträge je Datei in s/r/ (grosse Städte mehr: der Pages-Deploy
     bricht bei rund 3 500 Dateien ab)."""
     out = Path(out)
     s = out / "s"
@@ -149,18 +149,19 @@ def build(out: Path, *, city: dict, records: list[dict], labels: dict[str, str] 
     part_keys = [p for p in part_keys if part_n[p]]
     part_ix = {p: i for i, p in enumerate(part_keys)}
     area_n = Counter(r.get("area", "") for r in recs if r.get("area"))
-    areas = [a for a, _ in area_n.most_common(254)]
+    areas = [a for a, _ in area_n.most_common(65535)]
     area_ix = {a: i + 1 for i, a in enumerate(areas)}
 
     # Strassen: Schlüssel = gefaltete Schreibung; Anzeige = häufigste Schreibung; Koordinaten aus den Einträgen
     st_cnt, st_lab, st_geo = Counter(), defaultdict(Counter), {}
+    loc = lambda r: r.get("street") or r.get("place") or ""  # noqa: E731
     for r in recs:
-        if r.get("street"):
-            k = occ_key(r["street"])
+        if loc(r):
+            k = occ_key(loc(r))
             if not k:
                 continue
             st_cnt[k] += 1
-            st_lab[k][r["street"].strip()] += 1
+            st_lab[k][loc(r).strip()] += 1
             if r.get("lat") and k not in st_geo:
                 st_geo[k] = (round(float(r["lat"]), 5), round(float(r["lon"]), 5))
     st_keys = [k for k, _ in st_cnt.most_common(65535)]
@@ -176,11 +177,11 @@ def build(out: Path, *, city: dict, records: list[dict], labels: dict[str, str] 
     oc_keys = [k for k, c in oc_cnt.most_common(65535) if c > 1]
     oc_ix = {k: i + 1 for i, k in enumerate(oc_keys)}
 
-    # Spalten (binär): Strasse u16, Beruf u16, Band u8, Teil u8, Gebiet u8
-    cs, cb, cv, cp, ca = array("H"), array("H"), array("B"), array("B"), array("B")
+    # Spalten (binär): Strasse u16, Beruf u16, Gebiet u16, Band u8, Teil u8
+    cs, cb, ca, cv, cp = array("H"), array("H"), array("H"), array("B"), array("B")
     post = defaultdict(list)
     for i, r in enumerate(recs):
-        cs.append(st_ix.get(occ_key(r.get("street", "")), 0))
+        cs.append(st_ix.get(occ_key(loc(r)), 0))
         cb.append(oc_ix.get(occ_key(r.get("occupation", "")), 0))
         cv.append(vol_ix[r["vol"]])
         cp.append(part_ix[r["part"]])
@@ -191,10 +192,10 @@ def build(out: Path, *, city: dict, records: list[dict], labels: dict[str, str] 
                 ws.update(words(r.get(k, "")))
             for w in ws:
                 post[f + w].append(i)
-    for a in (cs, cb):
+    for a in (cs, cb, ca):
         if a.itemsize != 2:
             raise RuntimeError("array('H') ist nicht 16 Bit")
-    blob = cs.tobytes() + cb.tobytes() + cv.tobytes() + cp.tobytes() + ca.tobytes()  # little endian auf x86/arm
+    blob = cs.tobytes() + cb.tobytes() + ca.tobytes() + cv.tobytes() + cp.tobytes()  # little endian auf x86/arm
     _gz(s / "c.bin.gz", blob)
 
     shards = defaultdict(dict)
@@ -216,7 +217,8 @@ def build(out: Path, *, city: dict, records: list[dict], labels: dict[str, str] 
                          r.get("alliance", ""), r.get("occupation", ""), r.get("street", ""), r.get("no", ""),
                          r.get("area", ""), r.get("page", ""), r.get("text", ""), r.get("page_url", ""),
                          [[k, v] for k, v in r.get("fields", []) if v not in ("", None)], r.get("links", []),
-                         r.get("related", []), cs[i], r.get("title", ""), r.get("origin", "")])
+                         r.get("related", []), cs[i], r.get("title", ""), r.get("origin", ""),
+                         [round(float(x), 6) for x in r["point"]] if r.get("point") else None])
             ids[fnv(r["id"])][r["id"]] = i
         _gz(s / "r" / f"{b // block}.json.gz", rows)
     for sh, obj in ids.items():
@@ -226,7 +228,7 @@ def build(out: Path, *, city: dict, records: list[dict], labels: dict[str, str] 
     years = Counter(r["year"] for r in recs)
     meta = {
         "city": {k: city.get(k) for k in ("key", "name", "span", "title", "lead", "repo", "lang", "center", "korr", "note",
-                                          "page_note", "nav")},
+                                          "page_note", "nav", "ui")},
         "n": n, "block": block,
         "volumes": [{"k": v, "year": y, "label": city.get("volumes", {}).get(v, str(v)), "n": vol_n[v]} for y, v in vols],
         "parts": [{"k": p, "label": city.get("parts", {}).get(p, p), "n": part_n[p]} for p in part_keys],
@@ -537,14 +539,14 @@ async function loadCols() {
   if (COL) return COL;
   const [buf, occ] = await Promise.all([gz('s/c.bin.gz'), gz('s/occ.json.gz')]);
   OCC = occ;
-  COL = { s: new Uint16Array(buf, 0, N), b: new Uint16Array(buf, 2 * N, N), v: new Uint8Array(buf, 4 * N, N), p: new Uint8Array(buf, 5 * N, N), a: new Uint8Array(buf, 6 * N, N) };
+  COL = { s: new Uint16Array(buf, 0, N), b: new Uint16Array(buf, 2 * N, N), a: new Uint16Array(buf, 4 * N, N), v: new Uint8Array(buf, 6 * N, N), p: new Uint8Array(buf, 7 * N, N) };
   return COL;
 }
 function rowName(r) { return [r[3], r[5] && r[5] !== r[3] ? r[5] : ''].filter(Boolean).join('-'); }
 function addr(r) { return [r[7], r[8]].filter(Boolean).join(' '); }
 function korrUrl(r) {
   const v = M.volumes[r[1]], p = M.parts[r[2]];
-  return (M.city.korr || 'korrektur/').replace('{id}', encodeURIComponent(r[0])).replace('{vol}', encodeURIComponent(v.k)).replace('{part}', encodeURIComponent(p.k));
+  return (M.city.korr || 'korrektur/').replace('{id}', encodeURIComponent(r[0].split('#')[0])).replace('{vol}', encodeURIComponent(v.k)).replace('{part}', encodeURIComponent(p.k));
 }
 function lv95(lat, lon) {
   const p = (lat * 3600 - 169028.66) / 10000, l = (lon * 3600 - 26782.5) / 10000;
@@ -809,7 +811,8 @@ async function entryPage() {
   const hit = id ? await byId(id) : null;
   if (!hit) { app.innerHTML = `<p class="crumbs"><a href="./">${esc(T.e_back)}</a></p><h1>${esc(T.e_notfound)}</h1><p>${esc(id)}</p>`; return; }
   const [ix, r] = hit;
-  const v = M.volumes[r[1]], p = M.parts[r[2]], s = r[16] ? M.streets[r[16] - 1] : null;
+  const v = M.volumes[r[1]], p = M.parts[r[2]], s0 = r[16] ? M.streets[r[16] - 1] : null;
+  const s = r[19] ? [s0 ? s0[0] : addr(r), r[19][0], r[19][1]] : s0;  // Haus vor Strasse
   const name = rowName(r) || '—';
   document.title = `${name}${r[4] ? ', ' + r[4] : ''} · ${v.year} · ${M.city.name}`;
   const L_ = M.labels || {};
@@ -821,7 +824,7 @@ async function entryPage() {
   const pageHtml = r[12] ? `<a href="${esc(r[12])}" target="_blank" rel="noopener">${esc(T.e_page)} ↗</a>` : '';
   const zeit = s && s[1] != null ? (() => { const [e, n] = lv95(s[1], s[2]); return `https://map.geo.admin.ch/#/map?lang=${M.city.lang}&center=${e},${n}&z=11&crosshair=marker&bgLayer=void&layers=ch.swisstopo.zeitreihen@year=${v.year}`; })() : '';
   const issue = `${M.city.repo}/issues/new?title=${encodeURIComponent('Flag ' + r[0])}&labels=review&body=${encodeURIComponent(`ID: ${r[0]}\nBand ${v.label}, ${T.e_pdf} ${r[10]}\n\n${T.e_read}:\n${r[11]}\n\nProblem:\n`)}`;
-  const streetQ = r[7] ? `./?str=${encodeURIComponent(s ? s[0] : r[7])}` : '';
+  const streetQ = r[7] ? `./?str=${encodeURIComponent(s0 ? s0[0] : r[7])}` : '';
   app.innerHTML = `<p class="crumbs"><a href="./" id="back">${esc(T.e_back)}</a></p>
   <section class="hero" style="padding-top:12px"><p class="kicker">${esc(v.label)} · ${esc(p.label)}${r[10] ? ` · ${esc(T.e_pdf)} ${esc(r[10])}` : ''}</p>
     <h1>${esc(name)}${r[4] ? `<span style="font-weight:400">, ${esc(r[4])}</span>` : ''}</h1>
@@ -835,7 +838,7 @@ async function entryPage() {
   </div><div>
     <div class="card"><h2>${esc(T.e_map)}</h2>${s && s[1] != null ? '<div id="emap"></div>' : `<p class="muted">${esc(T.e_nogeo)}</p>`}
       <ul class="links" style="margin-top:8px">${zeit ? `<li><a href="${esc(zeit)}" target="_blank" rel="noopener">${esc(T.e_zeit)} ${esc(v.year)} ↗</a></li>` : ''}
-      ${streetQ ? `<li><a href="${esc(streetQ)}">${esc(T.e_street_all)}: ${esc(s ? s[0] : r[7])}</a></li>` : ''}
+      ${streetQ ? `<li><a href="${esc(streetQ)}">${esc(T.e_street_all)}: ${esc(s0 ? s0[0] : r[7])}</a></li>` : ''}
       ${r[3] ? `<li><a href="./?name=${encodeURIComponent(r[3])}${r[4] ? '&vorname=' + encodeURIComponent(r[4].split(/[\s,]/)[0]) : ''}">${esc(T.e_name_all)}: ${esc(r[3])}${r[4] ? ' ' + esc(r[4].split(/[\s,]/)[0]) : ''}</a></li>` : ''}</ul></div>
     ${linkHtml ? `<div class="card tel"><h2>${esc(T.e_links)}</h2>${linkHtml}</div>` : ''}
     <div class="card korr"><h2>${esc(T.e_korr)}</h2><p style="font-size:.92rem">${esc(T.e_korr_p)}</p>
@@ -854,7 +857,7 @@ async function entryPage() {
 
 (async () => {
   M = await fetch('s/meta.json').then(r => r.json());
-  T = TX[M.city.lang] || TX.de; N = M.n;
+  T = Object.assign({}, TX[M.city.lang] || TX.de, M.city.ui || {}); N = M.n;
   footer();
   if (document.body.dataset.page === 'eintrag') entryPage(); else searchPage();
 })().catch(e => { $('app').innerHTML = `<p>Fehler: ${esc(e.message)}</p>`; console.error(e); });
