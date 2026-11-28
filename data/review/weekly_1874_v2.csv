@@ -20,7 +20,7 @@ nr,seed,teil,entry_id,bild,text,voll_korrekt,fehler,bemerkung
 19,18742,einwohner,basel1874-125-075,125,"Ruedi-Hunger J., eidg. Zollbeamter, 6 Nauenstr.",ja,,
 20,18742,einwohner,basel1874-044-018,44,"— =Wegner Wwe. Magd., Rent., 8 Riehenstr.",ja,,
 21,18742,berufe,basel1874-201-058,201,"Schluep-Scherrer J. J., 37 Klybeckstr.",ja,,
-22,18742,berufe,basel1874-212-072,212,"Riggenbach Wilh., 33 Barfüßerplaß.",nein,Lesung,"Druck «Barfüßerplatz», gelesen «Barfüßerplaß»"
+22,18742,berufe,basel1874-212-072,212,"Riggenbach Wilh., 33 Barfüßerplatz.",ja,,"Druck «Barfüßerplatz», gelesen «Barfüßerplaß»; behoben 28.11.2026: tz-Ligatur nachträglich korrigiert (scripts/basel_tz.py, collect.py --fix-tz)"
 23,18742,berufe,basel1874-217-038,217,"Dreyfus Eman., 40 Peterſg.",nein,Lesung,«Peterſg.»: ſ nicht als s geschrieben (Prompt-Regel)
 24,18742,berufe,basel1874-196-031,196,"Bratgg-Beidegg Balth., 36 Steinenvorst.",nein,Lesung,"Druck «Braigg=Beidegg», gelesen «Bratgg»"
 25,18742,berufe,basel1874-199-075,199,"Burckhardt-Jecker Carl, 26 Freiestr.",ja,,
@@ -32,7 +32,7 @@ nr,seed,teil,entry_id,bild,text,voll_korrekt,fehler,bemerkung
 31,18742,berufe,basel1874-223-044,223,"Manz-Gloor Ed., 68 Klybeckstr.",ja,,Rubrik seit 28.11.2026 «Wirthe.» (collect.py --carry-heading)
 32,18742,berufe,basel1874-203-062,203,"Borst-Schäublin, 14 Spiegelg.",ja,,
 33,18742,berufe,basel1874-211-045,211,"Hermann-Fischer Heinr., 7 Leonhardsgr.",ja,,
-34,18742,berufe,basel1874-215-024,215,"Thommen Heinr., 15 Petersplätz.",nein,Lesung,"Druck «Petersplatz», gelesen «Petersplätz»"
+34,18742,berufe,basel1874-215-024,215,"Thommen Heinr., 15 Petersplatz.",ja,,"Druck «Petersplatz», gelesen «Petersplätz»; behoben 28.11.2026: tz-Ligatur nachträglich korrigiert (scripts/basel_tz.py, collect.py --fix-tz)"
 35,18742,berufe,basel1874-222-090,222,"Graf-Schweizer Ludw., 49 Johannvorst.",nein,Lesung,"Druck «Graf=Schweitzer», gelesen «Schweizer»"
 36,18742,berufe,basel1874-219-084,219,"Weitnauer=Steiner Rud., 1 Bachlettenstr.",ja,,
 37,18742,berufe,basel1874-201-048,201,"Möcklin-Mai J. H., 44 Mittlerestr.",ja,,
