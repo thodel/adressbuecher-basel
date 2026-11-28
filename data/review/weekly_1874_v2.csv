@@ -1,0 +1,41 @@
+nr,seed,teil,entry_id,bild,text,voll_korrekt,fehler,bemerkung
+1,18742,einwohner,basel1874-044-057,44,"— Samuel, Posam., 2 Johannvorst.",ja,,
+2,18742,einwohner,basel1874-090-060,90,"— =Holinger Wwe. Maria, Part., 26 Wallstr.",ja,,
+3,18742,einwohner,basel1874-113-069,113,"Nöthlin-Langmesser Ulrich, Weinhändler, 2 Gemsberg.",nein,Lesung; Parser,"Druck «Nötzlin=Langmesser», gelesen «Nöthlin»; Allianzname nicht getrennt (surname «Nöthlin-Langmesser», alliance leer)"
+4,18742,einwohner,basel1874-022-002,22,"Bayer, Anna, bad. Telegraphistin, 63 Klingenthalstr.",ja,,
+5,18742,einwohner,basel1874-036-080,36,"— =Stähelin Hier., Pfr., 3 Missionsstr.",ja,,
+6,18742,einwohner,basel1874-074-030,74,"Hofer=Bachmann Theod., Commis, 29 Kohlenbergg.",ja,,"Text «Hofer=Bachmann» wie gedruckt, sonst «-» im Text; Felder richtig"
+7,18742,einwohner,basel1874-016-069,16,"— =Fischer, Pet., Part., 54 Aeschenvorst.",ja,,"Druck «— =Fischer», im Text fehlt «=»; Felder richtig (alliance Fischer); behoben 28.11.2026: «=» nachträglich ergänzt (collect.py --alliance-eq)"
+8,18742,einwohner,basel1874-077-026,77,"Huck-Häfelfinger Johs., Schuhmachermstr., 22 Petersberg.",ja,,
+9,18742,einwohner,basel1874-032-030,32,"— M., Zettlerin, 23 Klosterb.",ja,,
+10,18742,einwohner,basel1874-130-054,130,"— =Huber Rud., Commis, 4 Petersplatz.",ja,,"Druck «— =Huber», im Text fehlt «=»; Felder richtig; behoben 28.11.2026: «=» nachträglich ergänzt (collect.py --alliance-eq)"
+11,18742,einwohner,basel1874-173-034,173,"— =Werder Joh. G., Lehrer, 11 Streitg.",ja,,
+12,18742,einwohner,basel1874-142-066,142,"— =Gubler Mart., Rent., 99 Engelg.",ja,,"Druck «— =Gubler», im Text fehlt «=»; Felder richtig; behoben 28.11.2026: «=» nachträglich ergänzt (collect.py --alliance-eq)"
+13,18742,einwohner,basel1874-052-065,52,"Rosalie, Part., 3 Marktplatz.",nein,Lesung,"Druck «— Rosalie», Gedankenstrich fehlt im Text, dash_prefix 0; Familienzuordnung Früh nicht am Bild geprüft"
+14,18742,einwohner,basel1874-194-002,194,"Stegmund-Entholz Dr. Karl, 12 Leonhardsstr",nein,Lesung; Teilgrenze,"Druck «Siegmund=Enholz Dr. Karl», gelesen «Stegmund-Entholz»; Bild 194 gehört schon zum Berufsverzeichnis (Bäcker), das ab Bild 190 beginnt; seit 28.11.2026 Teilgrenze bei Bild 189, gezogen wurde die Zeile noch als Einwohnerteil"
+15,18742,einwohner,basel1874-085-014,85,"- =Seiffert Ulr., Part., 46 Mostackerstr.",ja,,"Text «- =» statt «— =», unerheblich"
+16,18742,einwohner,basel1874-102-042,102,"Meidel-Burger Johs., Landjäger, 18 Sattelg.",ja,,
+17,18742,einwohner,basel1874-140-026,140,"Schwegler-Mathys Johann, Werksführer, 66 Gartenstr.",nein,Lesung,"Druck «Werkführer», gelesen «Werksführer»"
+18,18742,einwohner,basel1874-193-035,193,"Meißner-Fischer Marc., 34 Greifeng.",ja,,"Bild 193 gehört zum Berufsverzeichnis (Apotheker), Rubrik richtig; seit 28.11.2026 Teilgrenze bei Bild 189, gezogen wurde die Zeile noch als Einwohnerteil"
+19,18742,einwohner,basel1874-125-075,125,"Ruedi-Hunger J., eidg. Zollbeamter, 6 Nauenstr.",ja,,
+20,18742,einwohner,basel1874-044-018,44,"— =Wegner Wwe. Magd., Rent., 8 Riehenstr.",ja,,
+21,18742,berufe,basel1874-201-058,201,"Schluep-Scherrer J. J., 37 Klybeckstr.",ja,,
+22,18742,berufe,basel1874-212-072,212,"Riggenbach Wilh., 33 Barfüßerplaß.",nein,Lesung,"Druck «Barfüßerplatz», gelesen «Barfüßerplaß»"
+23,18742,berufe,basel1874-217-038,217,"Dreyfus Eman., 40 Peterſg.",nein,Lesung,«Peterſg.»: ſ nicht als s geschrieben (Prompt-Regel)
+24,18742,berufe,basel1874-196-031,196,"Bratgg-Beidegg Balth., 36 Steinenvorst.",nein,Lesung,"Druck «Braigg=Beidegg», gelesen «Bratgg»"
+25,18742,berufe,basel1874-199-075,199,"Burckhardt-Jecker Carl, 26 Freiestr.",ja,,
+26,18742,berufe,basel1874-209-021,209,"— -Landolt u. Wintsch, 15 Greifeng.",ja,,"Rubrik seit 28.11.2026 voll «Manufaktur, Nouveautés, Ellenwaaren und Confections.» (collect.py --carry-heading); Text «— -» statt «— =» bleibt (kein Vorname, Korrektur greift nicht)"
+27,18742,berufe,basel1874-195-032,195,"Burckhardt-Bachmann Ol., 28 Rebg.",ja,,«Ol.»/«Dl.» im Druck nicht sicher zu unterscheiden
+28,18742,berufe,basel1874-209-079,209,"Gerber-Kunzmann J. J., 6 Petersg.",ja,,
+29,18742,berufe,basel1874-198-067,198,"Hottensen-Wehrli C. W. F., 1 Streitg.",ja,,
+30,18742,berufe,basel1874-220-086,220,"Plattner-Hasler Heinr., 12 Schützenmattstr.",ja,,
+31,18742,berufe,basel1874-223-044,223,"Manz-Gloor Ed., 68 Klybeckstr.",ja,,Rubrik seit 28.11.2026 «Wirthe.» (collect.py --carry-heading)
+32,18742,berufe,basel1874-203-062,203,"Borst-Schäublin, 14 Spiegelg.",ja,,
+33,18742,berufe,basel1874-211-045,211,"Hermann-Fischer Heinr., 7 Leonhardsgr.",ja,,
+34,18742,berufe,basel1874-215-024,215,"Thommen Heinr., 15 Petersplätz.",nein,Lesung,"Druck «Petersplatz», gelesen «Petersplätz»"
+35,18742,berufe,basel1874-222-090,222,"Graf-Schweizer Ludw., 49 Johannvorst.",nein,Lesung,"Druck «Graf=Schweitzer», gelesen «Schweizer»"
+36,18742,berufe,basel1874-219-084,219,"Weitnauer=Steiner Rud., 1 Bachlettenstr.",ja,,
+37,18742,berufe,basel1874-201-048,201,"Möcklin-Mai J. H., 44 Mittlerestr.",ja,,
+38,18742,berufe,basel1874-195-055,195,"Hägin-Adolf Joh., 30 Weberg.",ja,,
+39,18742,berufe,basel1874-196-077,196,"Schlueb-Otto Ph., 61 Freiestr.",ja,,
+40,18742,berufe,basel1874-203-008,203,"— =Wöhrle Ad., 35 Steinenvorst.",ja,,"Druck «— =Wöhrle», im Text fehlt «=»; Felder richtig; behoben 28.11.2026: «=» nachträglich ergänzt (collect.py --alliance-eq)"

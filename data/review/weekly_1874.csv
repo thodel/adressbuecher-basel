@@ -1,0 +1,41 @@
+nr,seed,teil,entry_id,bild,text,voll_korrekt,fehler,bemerkung
+1,1874,einwohner,basel1874-146-040,146,"—Waivel Wilh., Gärtnergeh., 4 Lohnhofgäßl.",nein,Lesung,"Druck «4 Lohnhofgßl.», gelesen «Lohnhofgäßl.» (Abkürzung normalisiert); «Waivel» steht so im Druck; Familie Stänz richtig"
+2,1874,einwohner,basel1874-185-025,185,"Schneider u. Sprenger, Wollen- u. Baumwollenwaaren, 20 Leonhardsgraben.",ja,,"Seite gehört zum Firmenverzeichnis (einspaltig), nicht zu den Einwohnern; surname = erster Firmenname"
+3,1874,einwohner,basel1874-093-009,93,"— Graf Wilh., Schuhmacher u. Thurmbläser, 46 Herrengrabenweg.",ja,,Familie Langmesser richtig
+4,1874,einwohner,basel1874-031-029,31,"— Sarer, Wwe., C., Part., 3 Steinenvorst.",ja,,Familie Brenner richtig
+5,1874,einwohner,basel1874-090-018,90,"Krucker-Doppler Wwe. Maria Urs., Part., 9 Rebg.",ja,,
+6,1874,einwohner,basel1874-041-049,41,"Doggwyler Heinr., Färberges., 86 Rheing.",ja,,
+7,1874,einwohner,basel1874-057-063,57,"— Meng Wwe. Catharina, Gärtnerin, 51 Klybeckstr.",ja,,Familie Gloor richtig
+8,1874,einwohner,basel1874-042-044,42,"Dürler Nikl., Posam., 15 Riehenthorstr.",ja,,
+9,1874,einwohner,basel1874-119-070,119,"— Rosa, Fabrikarb., 13 Petersg.",ja,,
+10,1874,einwohner,basel1874-036-023,36,"Bury-Bauert Bernh., Lampist, 54 Steinenvst.",ja,,
+11,1874,einwohner,basel1874-118-069,118,"— -Eßig Peter, Tagl., 99 Klybeckstr.",ja,,"Druck «— =Eßig»; Text mit «-» statt «=», Felder richtig"
+12,1874,einwohner,basel1874-057-068,57,"— Völlmy Rud., Posam., 7 i. d. Breite.",ja,,
+13,1874,einwohner,basel1874-107-066,107,"— Plattner Joh., Schreinerges., 8 Kroneng.",ja,,Familie Mohler richtig
+14,1874,einwohner,basel1874-047-050,47,"Favrey-Reinhard Emil, Parquetarbeiter, 19 Schweizerg.",ja,,
+15,1874,einwohner,basel1874-111-057,111,,nein,Parser,"Druck «— =Zänglin Ferd., Tagl., 67 Rheing.»; Lesetext leer (ganze Seite), Allianzname «Zänglin» im Feld forename statt alliance_name"
+16,1874,einwohner,basel1874-115-064,115,,nein,Parser,"Druck «— =Schaffner Heinr., Coiff., 2 Blumenrain.»; Lesetext leer (ganze Seite), «Schaffner» im Feld forename, heading «Otto»"
+17,1874,einwohner,basel1874-164-028,164,"— J. Heinr., Fabrikarb., 7 Kroneng.",ja,,Familie Weibel richtig
+18,1874,einwohner,basel1874-132-010,132,"Scheller gesch. Löffler Magd., Partikul., 54 Clarastr.",nein,Parser,Text richtig; «Löffler» (Name nach Scheidung) im Feld civil_status statt alliance_name
+19,1874,einwohner,basel1874-076-019,76,"— =Mechel Wwe. Suſ., Part., 40 Aeſchenvorſt.",ja,,Familie Horner richtig
+20,1874,einwohner,basel1874-155-026,155,"— Widmer Wwe. Anna, Part., 26 Claragraben.",ja,,Familie Trachsler richtig
+21,1874,berufe,basel1874-224-046,224,"Basler Nachrichten. Gegr. 1856. Des Basler Intelligenzblattes 30. Jahrgang, des „Avisblattes“ 147. Jahrg. Redaktion: E. Frei, F. A. Stocker, Dr. J. G. Wackernagel, J. Börlin. Expedition: 2 Schwaneng. Ersch. wöchentl. sechs Mal. Preis jährl. für Basel Fr. 14.",ja,,"Zeitungsverzeichnis (b. Politische), kein Personeneintrag"
+22,1874,berufe,basel1874-212-037,212,"Burckhardt Chr. v. Chr., 4 Freiestr.",ja,,
+23,1874,berufe,basel1874-198-054,198,"Becker-Meinbold Chr., 24 Spalenberg.",nein,Lesung,"Druck «Becker-Reinbold», gelesen «Becker-Meinbold»"
+24,1874,berufe,basel1874-211-063,211,"Hug Gebrüder, 1 Kaufhausg. Siehe Geschäftsanzeige Seite 14 u. 15",ja,,«Gebrüder» und Verweis auf Geschäftsanzeige nur im Text
+25,1874,berufe,basel1874-201-019,201,"— Eichacker Sam., 28 Herrenmattweg.",ja,,Familie Binz richtig
+26,1874,berufe,basel1874-204-086,204,"Wüst Heinr., 13 Küchegässl.",nein,Lesung,"Druck «Küchegäßl.», gelesen «Küchegässl.» (ß zu ss normalisiert)"
+27,1874,berufe,basel1874-201-037,201,"Hänger-Baumgartner Sam., 110 Grenzacherstr.",nein,Lesung,"Druck «Grenzacherst.», gelesen «Grenzacherstr.» (Abkürzung normalisiert)"
+28,1874,berufe,basel1874-219-002,219,"Schaffner Anna u. Barb., 17 Steinenvorst.",ja,,
+29,1874,berufe,basel1874-199-070,199,"Gnöpff Rud., 15 Gerberberg.",ja,,
+30,1874,berufe,basel1874-218-081,218,"Lötscher-Häfeli Ant., 43 Sperrstr.",ja,,
+31,1874,berufe,basel1874-204-087,204,"Dietrich-Uehlinger Theoph., 12 Friedrichstr.",ja,,
+32,1874,berufe,basel1874-215-055,215,"Christ-Stöcklin Ludw., 6 Petersg.",ja,,
+33,1874,berufe,basel1874-202-043,202,"Müller-Märki Fridol., 34 Weberg.",ja,,
+34,1874,berufe,basel1874-217-031,217,"VonderMühll, Bürgy u. Comp., 5 Davidſg.",nein,Parser,"Text richtig; Firma «VonderMühll, Bürgy u. Comp.» als Person zerlegt (forename «Bürgy», occupation «u. Comp.»)"
+35,1874,berufe,basel1874-218-023,218,"Simon-Brodbeck Charles, 34 Steinenvorst.",ja,,Rubrik Spengler nicht im Ausschnitt geprüft
+36,1874,berufe,basel1874-221-061,221,"Kannengießer Gg., 15 Petersplatz.",ja,,Rubrik Weinhändler nicht im Ausschnitt geprüft
+37,1874,berufe,basel1874-208-072,208,"Roth-Schmidbauer J. P., 18 Sternengäßl.",nein,Rubrik,"Text richtig; steht unter «Malermeister» (Fortsetzung oben rechts), Rubrik aus dem Kolumnentitel «Manufaktur, Nouveautés» übernommen; betrifft 41 Einträge auf Bild 208; nach der Stichprobe korrigiert (fix_1874.py 208), Rubrik jetzt «Malermeister.»"
+38,1874,berufe,basel1874-198-015,198,"Klär-Deiß Ludw., 29 Albanvorst.",ja,,
+39,1874,berufe,basel1874-204-030,204,"Rueff-Braunschweig Leop., 42 Eulerstr.",ja,,Rubrik Holzhändler nicht im Ausschnitt geprüft
+40,1874,berufe,basel1874-208-093,208,"Bloch J. R., 9 Eiseng.",ja,,
