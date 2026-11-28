@@ -1,0 +1,62 @@
+nr,seed,volume,entry_id,bild,text,voll_korrekt,fehler,bemerkung
+1,1865,1865,1865-einwohner-118-E005,118,"182 Genhard-Roth, Heinrich, Mechaniker, v. Sempach, Luzern. 20 Spalenthorweg.",ja,,
+2,1865,1865,1865-einwohner-268-E025,268,"Ott, Johann Caspar, Kappenmacher. 51 Gerbergasse.",ja,,
+3,1865,1865,1865-firmen-420-E028,420,"Iselin, Gebrüder. 71 St. Albanvorstadt.",ja,,
+4,1865,1865,1865-einwohner-030-E018,30,"221 Berlauer-Christen, Stephan, Wirth, v. Therwyl, Baselland.
+39 Steinenthorstraße.",ja,,
+5,1865,1865,1865-einwohner-226-E026,226,"— =Stückelberger, Joh. Leonh., Musiklehrer. 15 Hirschgasse.",ja,,
+6,1865,1865,1865-einwohner-037-E003,37,"13 — =Selinger, Carolina, Bandputzerin, v. Mundingen, Baden. 40 Spalenberg.",ja,,
+7,1865,1865,1865-einwohner-140-E002,140,"192 — =Meier, Conrad, Knecht, v. Flach, Zürich. 38 Henberg.",nein,Lesung,"Druck «38 Heuberg», gelesen «Henberg»"
+8,1865,1865,1865-einwohner-021-E018,21,"5543 Bättig, Cathar., Taglöhnerin, v. Reiden, Luzern. 62 Gerberg.",ja,,
+9,1865,1865,1865-einwohner-202-E027,202,"32 — =Weiß, C. Th., Maler, v. Lupsingen, Baselland. 6 Weißeg.",ja,,
+10,1865,1865,1865-einwohner-065-E020,65,"— =Werthemann, Wb. Charlotte, Rentière. 12 Petersplatz.",ja,,
+11,1865,1865,1865-einwohner-326-E019,326,"517 — =Vögtle, Alois Wirth, v. Hofstetten, Solothurn. 7 Centralbahnplatz.",ja,,
+12,1865,1865,1865-einwohner-275-E011,275,"— =Siegrist, Wb. Maria Claudine. 1 äußere Henmattstraße.",nein,Lesung,"Druck «Heumattstraße», gelesen «Henmattstraße»"
+13,1865,1865,1865-einwohner-217-E023,217,"314 — =Gäng, Maria, Lohnwascherin, v. Witterswyl, Solothurn. 13 Rappoltshof.",ja,,
+14,1865,1865,1865-einwohner-391-E024,391,"17 — =Stöcklin, Rudolf, Magazinknecht, v. Küttingen, Aargau. 18 Aeschenvorstadt.",ja,,
+15,1865,1865,1865-einwohner-339-E017,339,"6397 — Emilie Friederika, Cigarrenmacherin, v. Hofstetten, Solothurn. 10 Hutgasse.",ja,,
+16,1865,1865,1865-einwohner-267-E019,267,"— =Leibundgut, Rud. Vinzenz, Schuhmachermeister. 60 Utengasse.",ja,,
+17,1865,1865,1865-einwohner-280-E015,280,"— Sophie, Partikularin. 31 Petersgraben.",ja,,
+18,1865,1865,1865-einwohner-139-E003,139,"21 — Mathias, Landarbeiter, v. Höllstein, Baselland. 38 Hardtstraße.",ja,,
+19,1865,1865,1865-einwohner-128-E018,128,"315 Gößel-Käser, August Ferdinand, Schmiedgesell, v. Finsterwald, Sachsen. 7 Riechenthorstraße.",nein,Lesung,"Druck «7 Riehenthorstraße», gelesen «Riechenthorstraße»"
+20,1865,1865,1865-einwohner-152-E016,152,"9 — =Degen, Conrad, Maurer, v. Reudern, Württemberg. 20 Weißegasse.",ja,,
+21,1868,1868,1868-einwohner-205-E030,205,"167 — Bader, J. J., Zimmergesell, v. Schlächtenhaus, Baden, 18 Rheingasse.",nein,Lesung,"Druck «— =Bader», «=» nicht gelesen: Allianzname leer, Bader als Vorname-Teil verloren"
+22,1868,1868,1868-einwohner-160-E032,160,"— Johann Rudolf, Uhrmacher, 19 Heuberg.",ja,,
+23,1868,1868,1868-einwohner-168-E044,168,"102 Schlachter-Fäsch, Jos. Franç., Commis, v. Altkirch, Frankreich, 14 Schafgäßlein.",ja,,
+24,1868,1868,1868-einwohner-075-E047,75,"— Maria und Sophia, Partikularinnen, 4 in der Breite.",ja,,
+25,1868,1868,1868-einwohner-132-E039,132,"— Franz August, Kreispostkassier. 17 Kohlenberg.",ja,,
+26,1868,1868,1868-einwohner-092-E019,92,"489 — Tschudi, Peter, Färbergeſ., v. Oftringen, Aargau, 23 Webergaſſe.",nein,Lesung,"Druck «— =Tschudi», «=» nicht gelesen, Allianzname leer"
+27,1868,1868,1868-einwohner-045-E035,45,"6373 — =Balzer, Conrad, v. Unterkutterau, Baden, 13 Sperrstraße.",ja,,
+28,1868,1868,1868-einwohner-106-E012,106,"Kisling-Poiré, Rud., Commis, 17 Spalenthorweg.",nein,Lesung,"Druck «Kißling=Poiré», gelesen «Kisling»"
+29,1868,1868,1868-einwohner-073-E017,73,"104 Grüßer-Beck, Theod., Taglöhner, v. Niedernschach, Baden, 2 Sternengäßlein.",ja,,
+30,1868,1868,1868-einwohner-100-E030,100,"Kaempf-Strübin, Wwe. Sophie, Bäckerin, 25 Riehenthorstraße.",ja,,
+31,1868,1868,1868-einwohner-175-E030,175,"404 — =Scribe, Viktor, Partikular, v. Beyenburg, Preußen, 17 Clarastraße.",ja,,
+32,1868,1868,1868-einwohner-060-E010,60,"55 — =Fleury, Eml., Rechnungsführer, v. Eptingen, Baselland, 28 Johannringweg.",ja,,
+33,1868,1868,1868-einwohner-110-E047,110,"— =Holland, Carl Emil, Commis, 32 mittlere Straße.",ja,,
+34,1868,1868,1868-einwohner-062-E004,62,"92 — =Frey, Wwe. Maria, Näherin, v. Happingen, Baden, 12 Spiegelgasse.",ja,,
+35,1868,1868,1868-einwohner-198-E050,198,"Trueb-Preiswerk, Rudolf, Kaufmann, 34 Hammerstraße.",ja,,
+36,1868,1868,1868-einwohner-144-E029,144,"— Hoffmann, Ludwig, Rentier, 2 Sperrstraße.",nein,Lesung,"Druck «— =Hoffmann», «=» nicht gelesen; Familienname «Oswald-Chodat» übernommen, Allianzname leer"
+37,1868,1868,1868-einwohner-038-E033,38,"304 — =Himmler, J. Ad. Wilh., Ladengehülfe, v. Hemmiken, Bslld., 22 Riehenthorstr.",ja,,
+38,1868,1868,1868-einwohner-054-E017,54,"142 — =Graf, Sal., Papierer, v. Berg a. Irchel, Zürich, 1 St. Jakob.",ja,,
+39,1868,1868,1868-einwohner-203-E006,203,"5 — =Schaubhut, Joh., Taglöhner, v. Gelterkinden, Baselland, 85 Grenzacherstraße.",ja,,
+40,1868,1868,1868-einwohner-147-E010,147,"— =Jetter, Wwe. Ernestine Louise Sophie, Partikularin, 8 Rebgasse.",ja,,
+41,1870,1870,1870-einwohner-114-E050,114,"— =Gocht, Achilles, Färbermstr., 31 Rheingasse.",nein,Lesung,"Familie im Druck «Lotz», gelesen «Loß» (tz im Familiennamen, nicht korrigiert)"
+42,1870,1870,1870-einwohner-048-E051,48,"— =Lotz, Johannes, Prokuraträger, 60 Spalenberg.",ja,,
+43,1870,1870,1870-einwohner-083-E024,83,"— =Wölfflin, Christoph, Waisenhausverw., 7 Theodorskirchplatz.",ja,,
+44,1870,1870,1870-einwohner-096-E030,96,"Kade, Friederike, Nähterin, v. Pfalzgrafenweiler, Baden, 13 Roßhofgasse.",ja,,
+45,1870,1870,1870-einwohner-074-E002,74,"39 — —Wieland, Friedrich, Fabrikarbeiter, v. Gelterkinden, Baselland, 11 Hammerstr.",nein,Lesung,"Druck «— =Wieland», gelesen «— —Wieland»; Felder richtig"
+46,1870,1870,1870-einwohner-151-E044,151,"207 — =Widmer, Jakob, Lehrer, v. Bärentschweil, Zürich, 11 Utengasse.",ja,,
+47,1870,1870,1870-einwohner-202-E037,202,"— Rosine, Part., 3 Rosengartenweg.",nein,Parser,Familienname «Weißenberger-Bader» statt «Weißenberger» (Allianz nicht abgetrennt)
+48,1870,1870,1870-einwohner-035-E026,35,"— Julie, Lehrerin, 4 Rittergasse.",ja,,
+49,1870,1870,1870-einwohner-038-E040,38,"— Wwe. Judith, Part., 5 Hasenberg.",ja,,
+50,1870,1870,1870-einwohner-064-E005,64,"121 Glanzmann-Häfeli, Ma., Magd., Tagl., v. Escholzmatt, Luzern, 119 Klybeckstraße.",nein,Parser,"Druck «Ma. Magd., Tagl.» = Maria Magdalena, Taglöhnerin; Vorname «Ma.», Beruf «Magd., Tagl.»"
+51,1870,1870,1870-einwohner-173-E015,173,"327 — =Döbele, Heinrich, bad. Eisenbahnwart, v. Elfingen, Aargau, 26 Horburgstr.",ja,,
+52,1870,1870,1870-einwohner-120-E016,120,"— =Tschudin, Elisabeth, Zettlerin, 3 Platzgäßlein.",nein,Lesung,"Familie im Druck «Matzinger», gelesen «Mazinger» (tz im Familiennamen, nicht korrigiert)"
+53,1870,1870,1870-einwohner-019-E030,19,"Bernoulli, August, Kaufmann, 81 Freiestraße.",ja,,
+54,1870,1870,1870-einwohner-027-E008,27,"— =Schäublin, Adolf, Maler, 12 Schneidergasse.",ja,,
+55,1870,1870,1870-einwohner-180-E025,180,"— =Lohner, M. Cath., Part., 44 Heuberg.",ja,,
+56,1870,1870,1870-einwohner-068-E013,68,"— =Balmer, Christian, Zettlermstr., 14 Sperrstraße.",ja,,
+57,1870,1870,1870-einwohner-157-E008,157,"606 — =Fuchs, Joseph Lohnkutscher, v. Hornussen, Aargau, 35 Rebgasse.",ja,,
+58,1870,1870,1870-einwohner-116-E014,116,"87 — =Wermuth, Benjamin, Schneidergesell, v. Minseln, Baden, 50 Gerbergasse.",ja,,
+59,1870,1870,1870-einwohner-024-E003,24,"140 Bleß-Gschwind, Louise, Zettlerin, v. Nußhof, Baselland, 55 Petersgraben.",ja,,
+60,1870,1870,1870-einwohner-194-E026,194,"444 — Joh. Jakob, Ferger, v. Dachsen, Zürich, 20 Gerbergasse.",ja,,

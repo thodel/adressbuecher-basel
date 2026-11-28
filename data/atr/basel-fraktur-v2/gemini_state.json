@@ -1,0 +1,99 @@
+{
+ "1865": {
+  "stream": "B",
+  "status": "gelesen",
+  "sections": {
+   "einwohner": [
+    11,
+    427
+   ]
+  },
+  "pages": 435,
+  "v1": {
+   "read": 417,
+   "usd": 11.21,
+   "entries": 10889,
+   "finished": "2026-11-27 15:50"
+  },
+  "started": "2026-11-27 19:07",
+  "read": 417,
+  "usd": 11.99,
+  "not_ended": [],
+  "entries": 10978,
+  "finished": "2026-11-27 19:39"
+ },
+ "1868": {
+  "stream": "B",
+  "status": "gelesen",
+  "sections": {
+   "einwohner": [
+    9,
+    232
+   ]
+  },
+  "pages": 262,
+  "v1": {
+   "read": 224,
+   "usd": 10.81,
+   "entries": 11161,
+   "finished": "2026-11-27 16:19"
+  },
+  "started": "2026-11-27 19:39",
+  "read": 224,
+  "usd": 11.68,
+  "not_ended": [],
+  "entries": 11223,
+  "finished": "2026-11-27 20:12"
+ },
+ "1870": {
+  "stream": "B",
+  "status": "gelesen",
+  "sections": {
+   "einwohner": [
+    9,
+    223
+   ]
+  },
+  "pages": 254,
+  "v1": {
+   "read": 215,
+   "usd": 10.47,
+   "entries": 10883,
+   "finished": "2026-11-27 16:51"
+  },
+  "started": "2026-11-27 20:12",
+  "read": 215,
+  "usd": 11.01,
+  "not_ended": [],
+  "entries": 10878,
+  "finished": "2026-11-27 20:40"
+ },
+ "1874": {
+  "stream": "B",
+  "status": "gelesen",
+  "sections": {
+   "einwohner": [
+    15,
+    188
+   ],
+   "berufe": [
+    189,
+    224
+   ]
+  },
+  "pages": 320,
+  "v1": {
+   "read": 210,
+   "usd": 12.57,
+   "entries": 15631,
+   "finished": "2026-11-27 17:56"
+  },
+  "started": "2026-11-27 20:40",
+  "read": 210,
+  "usd": 13.78,
+  "not_ended": [],
+  "entries": 15875,
+  "finished": "2026-11-27 21:10",
+  "sections_korrektur": "vorher {'einwohner': [15, 194], 'berufe': [195, 224]}; Berufsverzeichnis ab Titelblatt Bild 189 (am Bild geprüft 28.11.2026)"
+ }
+}
