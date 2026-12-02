@@ -54,7 +54,8 @@ with (SRC / "sections.csv").open(encoding="utf-8") as _fh:
         SECTIONS.setdefault(_r["volume"], []).append((_r["section"], int(_r["first"]), int(_r["last"])))
 
 # Gelesen, aber nicht übernommen: Stichprobe unter 80 % voll korrekt (data/review/antiqua.csv). Die Lesung zählt im Wortschatz mit.
-HOLD = {"1900"}   # 11/18 und, nach Korrektur der Feldregeln, 31/40
+# 1900 (31/40 = 78 %) ist auf Entscheid von Tobias vom 02.12.2026 trotzdem übernommen.
+HOLD: set[str] = set()
 PHONE_FROM = 1885   # 1877–1884 steht kein Zeichen vor den Namen
 PHONE_MARK = re.compile(r"^\s*[*()]*\s*[☎‡†§‽]")
 LEAD = re.compile(r"^[\s*☎‡†§‽•}()]+")

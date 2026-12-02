@@ -35,7 +35,8 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   Telefonzeichen; beurteilt von Claude an Bildausschnitten, Einträge ausserhalb des Ausschnitts nicht gezählt). Ziehung 1: je
   20 Einträge vor den letzten Regeln. Ziehung 2: je 40 frische Einträge der Bände, die in Ziehung 1 unter 80 % lagen, nach den
   letzten Regeln. Schwelle zur Übernahme: 80 %.
-- **1900 ist gelesen, aber nicht übernommen** (Ziehung 2: 31 von 40); `HOLD` in `scripts/04_antiqua.py`.
+- **1900 liegt unter der Schwelle** (Ziehung 2: 31 von 40, 78 %) und ist auf Entscheid von Tobias vom 02.12.2026 trotzdem
+  übernommen: Etwa jeder fünfte Eintrag hat einen Fehler in mindestens einem Feld.
 - **Bekannte Lücke:** Rund 3 % der Einträge tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
   also nicht vollständig. Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
   Bände» (`81_baende.py`) gibt es nur für 1841–1862.
@@ -61,7 +62,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 | 1897 | 31286 | 6128 | 17/19 |  |
 | 1898 | 32841 | 6421 | 17/20 |  |
 | 1899 | 34398 | 6452 | 13/19 | 35/38 |
-| 1900 | – | – | 11/18 | 31/40 |
+| 1900 | 36059 | 6934 | 11/18 | 31/40 |
 | 1901 | 36858 | 7134 | 20/20 |  |
 | 1902 | 38293 | 7221 | 18/20 |  |
 | 1903 | 39362 | 6804 | 18/19 |  |

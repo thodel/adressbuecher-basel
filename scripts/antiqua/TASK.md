@@ -9,6 +9,7 @@ Anleitung für den geplanten Claude-Auftrag (1908–1914). Auf tei liest `bs_wee
   erzeugt dieselben CSV, Seite baut). Commits enden mit `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 - Keine Seitenbilder ins Repo. Keine Schlüssel ausgeben. Auf tei nichts ändern ausser eigenen Dateien in `/tmp`.
 - Ein Band unter 80 % voll korrekt wird nicht übernommen: in `HOLD` (`scripts/04_antiqua.py`) eintragen und melden.
+  Ausnahmen entscheidet nur Tobias (bisher 1900 mit 78 %).
 - `data/csv/04_*_<Jahr>.csv` nur über `scripts/04_antiqua.py` ändern. Der Wortschatz kommt aus allen Bänden, darum ändern
   sich mit einem neuen Band auch in älteren einzelne Strassen und Berufe; das ist gewollt.
 
