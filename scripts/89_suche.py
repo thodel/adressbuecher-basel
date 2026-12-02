@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import csv
 import importlib
+import itertools
 import json
 import re
 import sys
@@ -34,17 +35,18 @@ K = importlib.import_module("90_erstblick")
 
 CSV = K.CSV_DIR
 CITY = {
-    "key": "basel", "name": "Basel", "span": "1841–1862", "lang": "de",
-    "title": "Adressbücher der Stadt Basel 1841, 1850, 1862",
-    "lead": "Einwohner, Häuser, Bewohner und Berufe aus den Adressbüchern der Stadt Basel 1841, 1850 und 1862, "
-            "maschinell gelesen und in Felder zerlegt, die Häuser über das Historische Grundbuch verortet. "
+    "key": "basel", "name": "Basel", "span": K.span(), "lang": "de",
+    "title": f"Adressbücher der Stadt Basel {K.span()}",
+    "lead": f"Einwohner, Firmen und Berufe aus den Adressbüchern der Stadt Basel {K.span()}, maschinell gelesen und in "
+            "Felder zerlegt; 1841, 1850 und 1862 dazu Häuser und Bewohner, über das Historische Grundbuch verortet. "
             "Gesucht wird über alle Bände.",
     "tagline": "Adressbücher · Einwohner · Häuser · Berufe",
     "repo": K.REPO_URL, "center": [47.5585, 7.5885],
     "korr": "korrektur/?tab={part}&vol={vol}&q={id}",
     "nav": [["karte.html", "Karte: Gebäude und Strassen"]],
-    "note": "Quellen: Adressbücher der Stadt Basel 1841, 1850, 1862 (Staatsarchiv Basel-Stadt, STA H 43 17 / 20 / 22, "
-            "gemeinfrei). Gelesen mit gemini-3.8-flash, Felder vom Parser; Verortung über das Historische Grundbuch "
+    "note": f"Quellen: Adressbücher der Stadt Basel {K.span()} (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei). Gelesen "
+            "mit gemini-3.8-flash (1841–1862), gemini-3.5-flash (1865–1874) und qwen3.8-27b (ab 1877), ungeprüft bis auf "
+            "20 Einträge je Band; 1841–1862: Verortung über das Historische Grundbuch "
             "Basel (HGB); Normdaten, Telefonbuch 1881 ff. und andere Bände automatisch verknüpft, ungeprüft.",
     "page_note": "Seitenbilder im Digitalen Lesesaal des Staatsarchivs Basel-Stadt; der Link öffnet den Band, "
                  "«PDF-S.» ist die Seite darin.",
@@ -167,7 +169,7 @@ def main() -> None:
         if key in SKIP_TABS:
             continue
         cols = list(cols)
-        for row in K.load(files, cols):
+        for row in itertools.chain(K.load(files, cols), *(K.load([f], cols, more=False) for f in K.later_files().get(key, []))):
             r = dict(zip(cols, row))
             vol = r.get("volume", "")
             if not vol[:4].isdigit():

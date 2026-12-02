@@ -1,7 +1,7 @@
 # adressbuecher-basel
 
-Auswertung der Adressbücher der Stadt Basel 1841, 1850 und 1862 (Staatsarchiv
-Basel-Stadt, STA H 43 17 / 20 / 22, gemeinfrei).
+Auswertung der Adressbücher der Stadt Basel 1841–1907 (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei;
+1908–1914 werden gelesen).
 
 Nebengeleis zu [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau) mit
 derselben Methode und demselben CSV-Schema (`docs/schema.md`), damit beide Korpora
@@ -19,6 +19,59 @@ Karte (Gebäude und Strassen): https://thodel.github.io/adressbuecher-basel/kart
 Schwesterprojekt Aarau: Kontrollseite https://thodel.github.io/adressbuecher-aarau/ ·
 Karte https://thodel.github.io/adressbuecher-aarau/karte.html ·
 Repo https://github.com/thodel/adressbuecher-aarau
+
+## Bände ab 1865
+
+Die Startseite zeigt seit 02.12.2026 alle übernommenen Bände. 1841, 1850 und 1862 haben dazu Häuser und Bewohner; ab 1865
+gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsregister.
+
+- **1865, 1868, 1870, 1874** (Fraktur, gemini-3.5-flash): `scripts/04_fraktur.py`, `data/csv/04_*_fraktur.csv`.
+- **Ab 1877** (Antiqua, qwen3.8-27b, gelesen auf tei, Issue #4): `data/qwen/<Jahr>/entries.csv.gz` ist die Lesung,
+  `data/qwen/sections.csv` die Bildbereiche je Teil. `scripts/04_antiqua.py` schreibt `data/csv/04_entries_<Jahr>.csv` und
+  `04_berufe_<Jahr>.csv`. Es berichtigt nur, was aus der gelesenen Zeile, dem Satz oder dem Wortschatz aller Bände folgt
+  (Telefonzeichen, zerrissene Wörter, verlesene Strassen, vererbte Familien- und Allianznamen, Firmen, mehrere Adressen,
+  Rubriken über den Seitenwechsel; Liste im Kopf des Skripts). Die gelesene Zeile bleibt in `text`.
+- **Stichproben am Seitenbild** (`data/review/antiqua.csv`; voll korrekt heisst alle Felder Buchstabe für Buchstabe, dazu das
+  Telefonzeichen; beurteilt von Claude an Bildausschnitten, Einträge ausserhalb des Ausschnitts nicht gezählt). Ziehung 1: je
+  20 Einträge vor den letzten Regeln. Ziehung 2: je 40 frische Einträge der Bände, die in Ziehung 1 unter 80 % lagen, nach den
+  letzten Regeln. Schwelle zur Übernahme: 80 %.
+- **1900 ist gelesen, aber nicht übernommen** (Ziehung 2: 31 von 40); `HOLD` in `scripts/04_antiqua.py`.
+- **Bekannte Lücke:** Rund 3 % der Einträge tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
+  also nicht vollständig. Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
+  Bände» (`81_baende.py`) gibt es nur für 1841–1862.
+
+| Band | Einwohner und Firmen | Berufsregister | Ziehung 1 | Ziehung 2 |
+|---|---|---|---|---|
+| 1877 | 14228 | 3621 | 15/18 |  |
+| 1880 | 16764 | 4329 | 16/18 |  |
+| 1883 | 18399 | 4793 | 16/19 |  |
+| 1884 | 19270 | 5075 | 16/20 |  |
+| 1885 | 20118 | 5231 | 15/20 | 37/39 |
+| 1886 | 22104 | 5313 | 18/19 |  |
+| 1887 | 22977 | 5265 | 19/20 |  |
+| 1888 | 22699 | 4964 | 16/19 |  |
+| 1889 | 23341 | 5046 | 18/19 |  |
+| 1890 | 24089 | 5508 | 16/20 |  |
+| 1891 | 25047 | 5293 | 17/20 |  |
+| 1892 | 26091 | 5329 | 16/19 |  |
+| 1893 | 27205 | 5655 | 15/20 | 32/39 |
+| 1894 | 27999 | 5992 | 19/20 |  |
+| 1895 | 28784 | 6175 | 15/20 | 36/39 |
+| 1896 | 29851 | 6286 | 14/18 | 36/38 |
+| 1897 | 31286 | 6128 | 17/19 |  |
+| 1898 | 32841 | 6421 | 17/20 |  |
+| 1899 | 34398 | 6452 | 13/19 | 35/38 |
+| 1900 | – | – | 11/18 | 31/40 |
+| 1901 | 36858 | 7134 | 20/20 |  |
+| 1902 | 38293 | 7221 | 18/20 |  |
+| 1903 | 39362 | 6804 | 18/19 |  |
+| 1904 | 41032 | 7218 | 18/20 |  |
+| 1905 | 40471 | 7299 | 15/18 |  |
+| 1906 | 42025 | 7272 | 17/19 |  |
+| 1907 | 42916 | 7574 | 18/20 |  |
+
+Neuen Band übernehmen: Lesung nach `data/qwen/<Jahr>/`, Bereiche in `sections.csv`, `python3 scripts/04_antiqua.py`, Stichprobe,
+Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die übrigen Bände (`korrektur/data/*.json.gz`) beim Wählen.
 
 ## Betrieb
 

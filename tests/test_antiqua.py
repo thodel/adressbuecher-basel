@@ -1,0 +1,157 @@
+"""Antiqua-Bände ab 1877 (scripts/04_antiqua.py): Fälle aus der Durchsicht am Seitenbild, Dezember 2026.
+
+    python3 -m unittest discover -s tests
+"""
+import importlib.util
+import unittest
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location("antiqua", ROOT / "scripts" / "04_antiqua.py")
+A = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(A)
+BASE = dict.fromkeys(("surname", "alliance_name", "forename", "title", "civil_status", "occupation", "origin", "street",
+                      "building_no", "district", "phone", "heading", "qa_flags"), "")
+
+
+def row(text, page=20, seq=1, dash="0", **kw):
+    return {**BASE, "page": str(page), "seq": str(seq), "text": text, "dash_prefix": dash, **kw}
+
+
+def filler():
+    """Wortschatz: häufige Strassen, Vornamen, Familiennamen."""
+    out = []
+    for st, n in (("Allschwylerstr.", 320), ("Leonhardsstr.", 320), ("Albanvorst.", 320), ("Gerberg.", 30), ("Riehenthorstr.", 40)):
+        out += [row(f"Huber Jacob, Schreinerges., 5 {st}", page=12, surname="Huber", forename="Jacob", occupation="Schreinerges.",
+                    street=st, building_no="5") for _ in range(n)]
+    out += [row("Gürtler Emil, Commis, 5 Gerberg.", page=12, surname="Gürtler", forename="Emil", occupation="Commis",
+                street="Gerberg.", building_no="5") for _ in range(30)]
+    return out
+
+
+class Antiqua(unittest.TestCase):
+    def conv(self, *rows, vol="1896"):
+        rows = list(rows)
+        lex = A.Lexicon({vol: filler() + rows})
+        chain = {"alle": defaultdict(set)}
+        return [x for r in rows for x in A.convert(vol, r, lex, chain)]
+
+    def test_telefonzeichen(self):
+        r = dict(surname="Suter", forename="Emil", street="Gerberg.", building_no="3")
+        for mark, want in (("☎", "1"), ("‡", "1"), ("†", "1"), ("§ ", "1"), ("*", ""), ("", "")):
+            self.assertEqual(self.conv(row(f"{mark}Suter Emil, 3 Gerberg.", **r))[0]["phone_flag"], want, mark)
+        self.assertEqual(self.conv(row("‡Suter Emil, 3 Gerberg.", **r), vol="1883")[0]["phone_flag"], "")
+
+    def test_zerrissene_woerter(self):
+        x = self.conv(row("Suter Emil, Schreiner ges., 3 Alban vorst.", surname="Suter", forename="Emil",
+                          occupation="Schreiner ges.", street="Alban vorst.", building_no="3"))[0]
+        self.assertEqual((x["occupation_raw"], x["street_raw"]), ("Schreinerges.", "Albanvorst."))
+        self.assertIn("Schreiner ges.", x["text"])     # die gelesene Zeile bleibt
+
+    def test_verlesene_strasse(self):
+        x = self.conv(row("Suter Emil, 3 Allschwylestr.", surname="Suter", forename="Emil", street="Allschwylestr.", building_no="3"))[0]
+        self.assertEqual(x["street_raw"], "Allschwylerstr.")
+        self.assertIn("Allschwylestr.", x["residual"])
+
+    def test_feld_gegen_die_zeile(self):
+        x = self.conv(row("Suter Emil, 3 Leonhardsstr.", surname="Suter", forename="Emil", street="Leonehardsstr.", building_no="3"))[0]
+        self.assertEqual(x["street_raw"], "Leonhardsstr.")
+
+    def test_gerbergasse_behaelt_den_punkt(self):
+        st = [self.conv(row(f"Suter Emil, 3 {s}", surname="Suter", forename="Emil", street=s, building_no="3"))[0]["street_raw"]
+              for s in ("Gerberg.", "Spalenberg.")]
+        self.assertEqual(st, ["Gerberg.", "Spalenberg"])
+
+    def test_allianzname_ohne_bindestrich(self):
+        x = self.conv(row("Herr Jacob, 3 Gerberg.", surname="Herr", forename="Jacob", street="Gerberg.", building_no="3"),
+                      row("— Gürtler Jacob, Commis, 5 Gerberg.", seq=2, dash="1", surname="Herr", forename="Gürtler Jacob",
+                          occupation="Commis", street="Gerberg.", building_no="5"))[1]
+        self.assertEqual((x["surname"], x["alliance_name"], x["forename"]), ("Herr", "Gürtler", "Jacob"))
+
+    def test_verlorener_gedankenstrich(self):
+        x = self.conv(row("Herr Emil, 3 Gerberg.", surname="Herr", forename="Emil", street="Gerberg.", building_no="3"),
+                      row("-Jacob, Commis, 5 Gerberg.", seq=2, dash="1", surname="Herr", alliance_name="Jacob",
+                          occupation="Commis", street="Gerberg.", building_no="5"))[1]
+        self.assertEqual((x["alliance_name"], x["forename"]), ("", "Jacob"))
+
+    def test_vererbter_name_nicht_von_der_firma(self):
+        person = row("Wicky Emil, 3 Gerberg.", surname="Wicky", forename="Emil", street="Gerberg.", building_no="3")
+        firm = row("Wicky & Cie., Gerberg. 4, Bank. E. Emil Wicky.", seq=2, surname="Wicky", forename="& Cie.", occupation="Bank",
+                   street="Gerberg.", building_no="4")
+        dash = row("— -Huber Jacob, 5 Gerberg.", seq=3, dash="1", surname="Wicky & Cie.", alliance_name="Huber", forename="Jacob",
+                   street="Gerberg.", building_no="5")
+        x = self.conv(person, firm, dash)
+        self.assertEqual((x[1]["surname"], x[1]["entry_type"]), ("Wicky & Cie.", "firma"))
+        self.assertEqual((x[2]["surname"], x[2]["alliance_name"]), ("Wicky", "Huber"))
+
+    def test_firma_mit_vornamen(self):
+        x = self.conv(row("Aug. Engisch & Cie., Gerberg. 1, Seide.", surname="Engisch", forename="Aug.", occupation="Seide",
+                          street="Gerberg.", building_no="1"))[0]
+        self.assertEqual((x["surname"], x["forename"], x["entry_type"]), ("Engisch & Cie.", "Aug.", "firma"))
+
+    def test_eigenthuemer_oder_initiale(self):
+        w = self.conv(row("Suter Wwe. E. Karol., Part., 3 Gerberg.", surname="Suter", forename="E. Karol.", civil_status="Wwe.",
+                          street="Gerberg.", building_no="3"))[0]
+        f = self.conv(row("Adolf Abt, Gerberg. 11, Eisenhandlg. E. Adolf Abt.", surname="Abt", forename="Adolf",
+                          occupation="Eisenhandlg.", street="Gerberg.", building_no="11"))[0]
+        self.assertEqual((w["entry_type"], f["entry_type"]), ("person", "firma"))
+
+    def test_allianzname_nicht_von_der_zeile_darueber(self):
+        x = self.conv(row("Stofer-Gürtler Emil, 3 Gerberg.", surname="Stofer", alliance_name="Gürtler", forename="Emil",
+                          street="Gerberg.", building_no="3"),
+                      row("— Jacob, Commis, 5 Gerberg.", seq=2, dash="1", surname="Stofer", alliance_name="Gürtler",
+                          forename="Jacob", occupation="Commis", street="Gerberg.", building_no="5"))[1]
+        self.assertEqual((x["surname"], x["alliance_name"], x["forename"]), ("Stofer", "", "Jacob"))
+
+    def test_allianzname_mit_partikel_oder_wie_ein_vorname(self):
+        first = row("Herr Emil, 3 Gerberg.", surname="Herr", forename="Emil", street="Gerberg.", building_no="3")
+        for t, al, fo in (("— -von Arx Jacob, Commis, 5 Gerberg.", "von Arx", "Jacob"), ("— -Emil Jacob, Commis, 5 Gerberg.", "Emil", "Jacob")):
+            x = self.conv(first, row(t, seq=2, dash="1", surname="Herr", alliance_name=al, forename=fo, occupation="Commis",
+                                     street="Gerberg.", building_no="5"))[1]
+            self.assertEqual((x["alliance_name"], x["forename"]), (al, fo))
+
+    def test_wortschatz_zeile_und_endung(self):
+        st = lambda field, line: self.conv(row(f"Suter Emil, 3 {line}", surname="Suter", forename="Emil", street=field,  # noqa: E731
+                                               building_no="3"))[0]["street_raw"]
+        self.assertEqual(st("Albanvorsl.", "Albanvorsl."), "Albanvorst.")        # selten neben häufig
+        self.assertEqual(st("Riehenthorstr.", "Albanvorst."), "Albanvorst.")     # Feld steht nicht in der Zeile
+        x = self.conv(row("Suter Emil, Zinkograph geh., 3 Gerberg.", surname="Suter", forename="Emil",
+                          occupation="Zinkograph geh.", street="Gerberg.", building_no="3"))[0]
+        self.assertEqual(x["occupation_raw"], "Zinkographgeh.")                  # Endung, auch wenn das Wort sonst fehlt
+
+    def test_zweiter_vorname_stand_im_zivilstand(self):
+        x = self.conv(row("Suter Emil Jacob, Part., 3 Gerberg.", surname="Suter", forename="Emil", civil_status="Jacob",
+                          occupation="Part.", street="Gerberg.", building_no="3"))[0]
+        self.assertEqual((x["forename"], x["civil_status"], x["occupation_raw"]), ("Emil Jacob", "", "Part."))
+
+    def test_systematische_verlesung(self):
+        for bad, good in (("Mittlereistr.", "Mittlerestr."), ("Grenzachstr.", "Grenzacherstr."), ("Ochseug.", "Ochseng."),
+                          ("Hardtstr.", "Hardtstr."), ("Freiestr.", "Freiestr."), ("Allschwylerstr.", "Allschwylerstr."),
+                          ("Claramattweg.", "Claramattweg"), ("Sperrstr.", "Sperrstr.")):
+            x = self.conv(row(f"Suter Emil, 3 {bad}", surname="Suter", forename="Emil", street=bad, building_no="3"))[0]
+            self.assertEqual(x["street_raw"], good)
+
+    def test_zusatz_vor_der_strasse(self):
+        x = self.conv(row("Suter Emil, 8 unt. Rheing.", surname="Suter", forename="Emil", street="Rheing.", building_no="8"))[0]
+        self.assertEqual((x["street_raw"], x["building_no"]), ("unt. Rheing.", "8"))
+
+    def test_meister(self):
+        x = self.conv(row("Suter Emil, Schuhmacherstr., 3 Gerberg.", surname="Suter", forename="Emil", occupation="Schuhmacherstr.",
+                          street="Gerberg.", building_no="3"))[0]
+        self.assertEqual(x["occupation_raw"], "Schuhmachermstr.")
+
+    def test_mehrere_adressen(self):
+        x = self.conv(row("Riggenbach Emil, 5 Gerberg., 30 Albanvorst.", surname="Riggenbach", forename="Emil",
+                          street="Gerberg., 30 Albanvorst.", building_no="5"))
+        self.assertEqual([(y["address_seq"], y["street_raw"], y["building_no"]) for y in x],
+                         [("1", "Gerberg.", "5"), ("2", "Albanvorst.", "30")])
+
+    def test_rubrik_ist_kein_beruf(self):
+        x = self.conv(row("Suter Emil, 3 Gerberg.", page=450, surname="Suter", forename="Emil", occupation="Metzger",
+                          street="Gerberg.", building_no="3", heading="Metzger."))[0]
+        self.assertEqual((x["occupation_raw"], x["heading"], x["section"]), ("", "Metzger", "berufe"))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import json
 from datetime import date
 from pathlib import Path
@@ -34,11 +35,24 @@ REVIEW = Path("data/review/flags.csv")
 REPO_URL = "https://github.com/thodel/adressbuecher-basel"
 DLS = {"1841": "https://dls.staatsarchiv.bs.ch/records/1225921", "1850": "https://dls.staatsarchiv.bs.ch/records/1225925",
        "1862": "https://dls.staatsarchiv.bs.ch/records/1225927"}
+# 1841, 1850 und 1862 sind in die Seite eingebettet; die Bände ab 1865 (Fraktur: 04_fraktur.py, Antiqua: 04_antiqua.py)
+# schreibt main() je Band und Reiter nach data/<Band>-<Reiter>.json.gz, die Seite lädt sie beim Wählen des Bandes.
+with Path("data/qwen/queue.csv").open(encoding="utf-8") as _fh:
+    DLS.update({_r["volume"]: _r["dls"] for _r in csv.DictReader(_fh)})
+
+
+def later_files() -> dict[str, list[str]]:
+    """Reiter → CSV der nachgeladenen Bände."""
+    out = {}
+    for key, name in (("einwohner", "entries"), ("berufe", "berufe")):
+        fs = [p.name for p in CSV_DIR.glob(f"04_{name}_[0-9][0-9][0-9][0-9].csv")]
+        out[key] = [f"04_{name}_fraktur.csv"] * (CSV_DIR / f"04_{name}_fraktur.csv").exists() + sorted(fs)
+    return out
 
 TABS = [
     ("einwohner", "Einwohner", ["04_entries.csv"], "entry_id",
      ["entry_id", "volume", "page", "owner_flag", "surname", "alliance_name", "maiden_name", "forename",
-      "civil_status", "relation", "occupation_raw", "origin_raw", "street_raw", "building_no",
+      "civil_status", "relation", "occupation_raw", "origin_raw", "street_raw", "building_no", "phone_flag",
       "building_no_system", "city_part", "address_role", "heading", "entry_type", "parse_confidence", "residual", "other_volume", "zeitreise", "text"]),
     ("gebaeude", "Gebäude", ["05_buildings.csv"], "building_id",
      ["building_id", "volume", "page", "building_nos", "marker", "house_no_old", "quarter", "house_name",
@@ -48,7 +62,7 @@ TABS = [
       "civil_status", "relation", "occupation_raw", "origin_raw", "parse_confidence", "residual", "text"]),
     ("berufe", "Berufe", ["04_berufe.csv"], "entry_id",
      ["entry_id", "volume", "page", "heading", "surname", "alliance_name", "forename", "occupation_raw",
-      "street_raw", "building_no", "entry_type", "parse_confidence", "residual", "other_volume", "zeitreise", "text"]),
+      "street_raw", "building_no", "phone_flag", "entry_type", "parse_confidence", "residual", "other_volume", "zeitreise", "text"]),
     ("telefon", "Telefonbuch", ["20_phonebook_links.csv"], "pb_id",
      ["pb_id", "year", "batch", "surname", "alliance_name", "forename", "occupation_raw", "street_raw",
       "building_no", "entry_type", "match_level", "n_refs", "match_refs", "parse_confidence"]),
@@ -140,10 +154,11 @@ def zeitreise(r: dict) -> str:
     return f"{g[0]},{g[1]},1" if g else "2611350,1267450,0"  # sonst Marktplatz
 
 
-def load(files: list[str], cols: list[str]) -> list[list[str]]:
+def load(files: list[str], cols: list[str], more: bool = True) -> list[list[str]]:
+    """Zeilen der CSV in der Folge von cols; more: weitere CSV-Spalten an cols anhängen."""
     rows = []
     extra = set()
-    for f in files:  # weitere CSV-Spalten: nur für die Feldsuche, in der Tabelle verborgen
+    for f in files if more else []:  # weitere CSV-Spalten: nur für die Feldsuche, in der Tabelle verborgen
         p = CSV_DIR / f
         if p.exists():
             with p.open(encoding="utf-8") as fh:
@@ -267,6 +282,11 @@ def load_geo() -> dict:
     return geo
 
 
+def span() -> str:
+    years = [int(y) for fs in later_files().values() for f in fs for y in [f[-8:-4]] if y.isdigit()]
+    return f"1841–{max(years, default=1874)}"
+
+
 def load_flags() -> list[dict]:
     if not REVIEW.exists():
         return []
@@ -365,12 +385,12 @@ __NAVCSS__
 __CITYBAR__
 <header>
   __CITYNAV__
-  <h1>Adressbücher Basel 1841–1862: Kontrolle der Datensätze</h1>
-  <p class="sub">Stand __DATE__ · Rohdaten aus der ATR-Lesung (Gemini 3.8 Flash), regelbasiert geparst, ohne Normalisierung; Verortung über das Historische Grundbuch Basel (Lizenz der Standortpunkte offen, siehe Karte). Fehler hier markieren; die Flags gehen per CSV oder Issue ins Repo.</p>
+  <h1>Adressbücher Basel __SPAN__: Kontrolle der Datensätze</h1>
+  <p class="sub">Stand __DATE__ · Rohdaten aus der ATR-Lesung (1841–1862 Gemini 3.8 Flash, 1865–1874 Gemini 3.5 Flash, ab 1877 qwen3.8), ohne Normalisierung; die Bände ab 1865 laden erst, wenn sie oben gewählt sind; Verortung über das Historische Grundbuch Basel (Lizenz der Standortpunkte offen, siehe Karte). Fehler hier markieren; die Flags gehen per CSV oder Issue ins Repo.</p>
 </header>
 <div class="toolbar">
   <div class="tabs" role="tablist" id="tabs"></div>
-  <select id="vol" aria-label="Band"><option value="">alle Bände</option></select>
+  <select id="vol" aria-label="Band"><option value="">alle geladenen Bände</option></select>
   <select id="conf" aria-label="Konfidenz"><option value="">alle Konfidenzen</option><option value="high">high</option><option value="medium">medium</option><option value="review">review</option></select>
   <label><input type="checkbox" id="onlyflag"> nur markierte</label>
   <span id="colfilter" class="chip" hidden></span>
@@ -413,6 +433,20 @@ const $ = id => document.getElementById(id);
 const tabsEl = $('tabs'), q = $('q'), vol = $('vol'), conf = $('conf'), onlyflag = $('onlyflag');
 const thead = document.querySelector('#t thead'), tbody = document.querySelector('#t tbody'), more = $('more'), count = $('count');
 const vols = new Set(); for (const k in DATA) if (k !== 'telefon') for (const r of DATA[k].rows) vols.add(r[1]);
+const LATER = __LATER__, loaded = {};
+for (const v in LATER) vols.add(v);
+async function ensure(v) {   // Band nachladen: hängt seine Zeilen an die Reiter
+  if (!LATER[v] || loaded[v]) return;
+  loaded[v] = 1; count.textContent = `Band ${v} wird geladen …`;
+  try {
+    for (const k of LATER[v]) {
+      const res = await fetch(`data/${v}-${k}.json.gz`); if (!res.ok) throw new Error(res.status);
+      const rows = await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).json();
+      DATA[k].rows = DATA[k].rows.concat(rows);
+      for (const b of tabsEl.children) if (b.dataset.k === k) b.textContent = `${DATA[k].label} (${DATA[k].rows.length.toLocaleString('de-CH')})`;
+    }
+  } catch (e) { loaded[v] = 0; toast(`Band ${v} konnte nicht geladen werden`); }
+}
 [...vols].sort().forEach(v => { const o = document.createElement('option'); o.value = v; o.textContent = v; vol.appendChild(o); });
 for (const k in DATA) { const b = document.createElement('button'); b.setAttribute('role', 'tab'); b.textContent = `${DATA[k].label} (${DATA[k].rows.length.toLocaleString('de-CH')})`; b.dataset.k = k; b.onclick = () => { tab = k; shown = PAGE; render(); }; tabsEl.appendChild(b); }
 for (const [k, label] of [['analysen', 'Analysen']]) { const b = document.createElement('button'); b.setAttribute('role', 'tab'); b.textContent = label; b.dataset.k = k; b.onclick = () => { tab = k; render(); }; tabsEl.appendChild(b); }
@@ -522,7 +556,7 @@ $('copy').onclick = () => {
 function fallbackCopy(text) { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); toast('CSV kopiert'); } catch (e) { toast('Kopieren nicht möglich: Text ist markiert'); } ta.remove(); }
 $('clear').onclick = () => { if (!Object.keys(flags).length) return; flags = {}; save(); render(); toast('Flags gelöscht'); };
 more.onclick = () => { shown += PAGE; render(); };
-for (const el of [q, vol, conf, onlyflag]) el.addEventListener(el === q ? 'input' : 'change', () => { shown = PAGE; render(); });
+for (const el of [q, vol, conf, onlyflag]) el.addEventListener(el === q ? 'input' : 'change', async () => { shown = PAGE; if (el === vol) await ensure(vol.value); render(); });
 // ---- Analysen: alles aus ANA (beim Bau aus den CSV berechnet)
 function bars(title, pairs, total) {
   const max = Math.max(1, ...pairs.map(p => p[1]));
@@ -566,7 +600,7 @@ if (P.get('vol')) vol.value = P.get('vol');
 if (P.get('conf')) conf.value = P.get('conf');
 if (P.get('q')) q.value = P.get('q');
 FS.init({ cols: () => DATA[tab].cols, skip: ['telefon', 'other_volume', 'zeitreise', 'authority'], labels: LABELS, tx: FSTX, first: 'surname', onChange: () => { shown = PAGE; render(); fsUrl(); } });
-render();
+ensure(vol.value).then(render);
 </script>
 """
 
@@ -582,9 +616,22 @@ def main() -> None:
         if rows:
             data[key] = {"label": label, "cols": cols, "rows": rows, "hide": [c for c in cols if c not in SHOWN[key]]}
             print(f"{label}: {len(rows)} Zeilen")
-    reported = load_flags()
     ana = analyses(data)
-    html = (TEMPLATE.replace("__CITYBAR__", site_nav.city_bar('basel')).replace("__CITYNAV__", site_nav.city_nav('Basel 1841–1862', REPO_URL, "entries", map_label='Karte: Gebäude und Strassen'))
+    later: dict[str, list[str]] = {}
+    ddir = args.out.parent / "data"
+    ddir.mkdir(parents=True, exist_ok=True)
+    for key, files in later_files().items():
+        for f in files:
+            by: dict[str, list] = {}
+            for r in load([f], data[key]["cols"], more=False):
+                by.setdefault(r[1], []).append(r)
+            for v, rows in by.items():
+                later.setdefault(v, []).append(key)
+                (ddir / f"{v}-{key}.json.gz").write_bytes(gzip.compress(
+                    json.dumps(rows, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))
+    print(f"{len(later)} nachgeladene Bände, {sum(p.stat().st_size for p in ddir.glob('*.gz')) / 1e6:.0f} MB")
+    reported = load_flags()
+    html = (TEMPLATE.replace("__CITYBAR__", site_nav.city_bar('basel')).replace("__CITYNAV__", site_nav.city_nav(f'Basel {span()}', REPO_URL, "entries", map_label='Karte: Gebäude und Strassen'))
             .replace("__NAVCSS__", site_nav.CSS).replace("__FSPANEL__", site_nav.search_panel())
             .replace("__FSJS__", site_nav.FIELD_SEARCH_JS).replace("__FSTX__", json.dumps(site_nav.fs_texts(), ensure_ascii=False))
             .replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")))
@@ -593,6 +640,7 @@ def main() -> None:
             .replace("__LABELS__", json.dumps(LABELS, ensure_ascii=False))
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
             .replace("__REPORTED__", json.dumps(reported, ensure_ascii=False))
+            .replace("__LATER__", json.dumps(later)).replace("__SPAN__", span())
             .replace("__REPO__", REPO_URL)
             .replace("__DLS__", json.dumps(DLS))
             .replace("__DATE__", date.today().strftime("%d.%m.%Y")))

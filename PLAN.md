@@ -1,4 +1,4 @@
-# Adressbücher Basel 1841–1862 — Projektplan
+# Adressbücher Basel 1841–1914 — Projektplan
 
 Stand 06.11.2026. Drei Bände des «Adreßbuchs der Stadt Basel» (1841, 1850, 1862;
 Staatsarchiv Basel-Stadt STA H 43 17, 20, 22, gemeinfrei) werden mit derselben Methode wie
