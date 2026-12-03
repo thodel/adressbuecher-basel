@@ -59,7 +59,8 @@ with (SRC / "sections.csv").open(encoding="utf-8") as _fh:
 
 # Gelesen, aber nicht übernommen: Stichprobe unter 80 % voll korrekt (data/review/antiqua.csv). Die Lesung zählt im Wortschatz mit.
 # 1900 (31/40 = 78 %) ist auf Entscheid von Tobias vom 02.12.2026 trotzdem übernommen.
-HOLD: set[str] = set()
+# 1911: Ziehung 1 29/37, Ziehung 2 nach den Strassenregeln 29/40 (73 %); 9 der 19 Fehler sind allein fehlende Telefonzeichen.
+HOLD: set[str] = {"1911"}
 PHONE_FROM = 1885   # 1877–1884 steht kein Zeichen vor den Namen
 PHONE_MARK = re.compile(r"^\s*[*()]*\s*[☎‡†§‽]")
 LEAD = re.compile(r"^[\s*☎‡†§‽•}()]+")
@@ -141,7 +142,13 @@ MISREAD = [(re.compile(a), b) for a, b in (
     (r"^Frei?i?str", "Freiestr"), (r"^Klingenbergstr", "Klingelbergstr"), (r"^Alemaneng", "Alemanneng"),
     (r"^Riechenteich", "Riehenteich"), (r"^Landes?kronstr", "Landskronstr"), (r"^Reinachstr", "Reinacherstr"),
     (r"^Kanonenfeldstr", "Kannenfeldstr"), (r"^Eng[oa]lg", "Engelg"), (r"^Driehenstr", "Riehenstr"),
-    (r"^(Steinen|Aeschen)y\b", r"\1v"))]
+    (r"^(Steinen|Aeschen)y\b", r"\1v"),
+    # 03.12.2026, aus dem Jahresvergleich (70_jahresvergleich.py: gleiche Person, gleiches Haus, andere Bände), am Seitenbild belegt bis auf
+    # Hating-, Bining-, Steiningr. («-vorstr.» für «-vorst.»: VORSTR, unten)
+    (r"^Ochseg\b", "Ochseng"), (r"^Johanning(?=[wr])", "Johannring"), (r"^Birmanngsg|^Birmanng", "Birmannsg"), (r"^Herreng\s?G(?=raben)|^Herrengg(?=raben)", "Herreng"),
+    (r"^Hagenheimer", "Hägenheimer"), (r"^Ha(?:t|l)ing(?:er|en)str", "Haltingerstr"), (r"^Grelingerstr", "Grellingerstr"),
+    (r"^M(?:ühl|üll)hauserstr", "Mülhauserstr"), (r"^Thanerstr", "Thannerstr"), (r"^Biningerstr", "Binningerstr"), (r"^Steiningr", "Steinengr"))]
+VORSTR = re.compile(r"(?<=vorst)r(?=\b)", re.I)
 
 
 class Lexicon:
@@ -193,10 +200,14 @@ class Lexicon:
     def street_of(self, raw: str) -> tuple[str, str]:
         """(Strasse, Hinweis)."""
         s = raw.strip(" ,")
+        s = re.sub(r"(?<=[a-zäöüß])[-\u00ad](?=[a-zäöüß]{2})", "", s)        # Trennstrich vom Zeilenende: «Alban-vorst.»
+        fixed = VORSTR.sub("", s)
         for rx, good in MISREAD:
-            new = rx.sub(good, s, count=1)
-            if new != s:
+            new = rx.sub(good, fixed, count=1)
+            if new != fixed:
                 return (new[:-1] if FULL.search(new) else new), f"Strasse gelesen «{s}»"
+        if fixed != s:
+            return self.street_of(fixed)[0], f"Strasse gelesen «{s}»"
         if FULL.search(s):
             s = s[:-1]
         k = skey(s)
@@ -216,7 +227,7 @@ class Lexicon:
 
     def occupation_of(self, raw: str) -> str:
         raw = re.sub(r"(?<=[a-z]er)(?:e|m?r)?m?str(?=s?\b)", "mstr", raw)   # «Schuhmacherstr.», «Glaseremstr.» → -mstr.
-        raw = re.sub(r"(?<=[a-z]er)(?:gs|oges|sges|gcs)(?=\.|$|,)", "ges", raw)
+        raw = re.sub(r"(?<=[a-z]er)(?:gs|oges|sges|gcs|emges)(?=\.|$|,)", "ges", raw)
         o = TORN.sub("", re.sub(r"(?<=[a-zäöüß])-\s+(?=[a-zäöüß]{3})(?!und\b|oder\b|bis\b)", "", raw.strip()))
 
         def join(m: re.Match) -> str:
@@ -302,7 +313,7 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
     alliance = join_name(alliance.strip(" -–()"))
     relation = relation if relation.rstrip(".") in ("Sohn", "Vater") else ""
     civil = "" if relation else civil
-    head = re.split(r",", LEAD.sub("", text), maxsplit=1)[0].strip()
+    head = re.split(r",|\sjetzt\s", LEAD.sub("", text), maxsplit=1)[0].strip()
     dash = r["dash_prefix"] == "1"
     firm = bool(OWNER.search(text))
     if FIRM_HEAD.search(head):

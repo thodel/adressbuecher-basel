@@ -49,17 +49,25 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   berichtigt (`residual` nennt «nachtrag»). Wer umgezogen ist, steht darum 1910 zweimal, mit alter und neuer Adresse. Meldungen ohne
   Adresse («ist erloschen», Prokura) und der Bankrat der Kantonalbank auf Bild 23 fehlen.
 
+- **1911 ist gelesen, aber nicht übernommen** (`HOLD` in `04_antiqua.py`): Ziehung 1 ergab 29 von 37 voll korrekt (78 %), Ziehung 2 nach
+  den neuen Strassenregeln 29 von 40 (73 %). 9 der 19 Fehler sind allein ein fehlendes Telefonzeichen, meist im Berufsregister. Die Nachträge
+  (Bild 22/23) und die letzte Seite des Berufsregisters (Bild 597) liegen am Bild geprüft in `data/qwen/1911/nachtrag.csv` bereit. Bild 492–501
+  ist ein eigenes Verzeichnis der Gemeinde Riehen und gehört nicht zur Stadt; es ist nicht umgewandelt.
+- **Letzte Seite des Berufsregisters:** 1895 (Bild 505) und 1909 (Bild 811) fehlte sie, zusammen 5 Einträge; am Bild gelesen in
+  `data/qwen/<Jahr>/nachtrag.csv`.
 - **Prüfung auf Lesefehler** (`scripts/70_jahresvergleich.py`, rund 1 Minute): Die Einträge ändern sich von Jahr zu Jahr kaum. Das Skript
   verkettet dieselbe Person über die Bände und meldet, was nicht dazu passt; die Regeln stehen im Kopf. Ergebnis (03.12.2026, Bände
   1877–1910): `data/review/jahresvergleich.csv.gz` (je Verdacht eine Zeile mit der Form der Nachbarbände) und
   `jahresvergleich_baende.csv` (Zahlen je Band). Es wird nichts berichtigt.
-  - 969 126 von 1 101 988 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 44 800 (4 %) sind stark verdächtig.
+  - 969 163 von 1 101 993 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 35 273 (3 %) sind stark verdächtig. Vorher waren es
+    44 800: Die häufigsten so gefundenen Strassen («Steinenvorstr.» → «Steinenvorst.», «Ochseg.» → «Ochseng.», «Johanningweg» →
+    «Johannringweg») berichtigt `04_antiqua.py` jetzt (`MISREAD`, `VORSTR`), dazu Trennstriche im Strassennamen («Alban-vorst.»).
   - **Trefferquote am Seitenbild** (`jahresvergleich_stichprobe.csv`, 106 Fälle, beurteilt von Claude; ohne die nicht sichtbaren):
     Stufe stark: einzelne Form 10 von 11, verlesenes Wort 11 von 11, Telefonzeichen 10 von 10. Stufe mittel: Telefonzeichen 5 von 7,
     Familienname 5 von 7. Stufe schwach: Mehrheit 4 von 8, weggelassene Buchstaben 5 von 10, Nummer 4 von 8. Der Fehler stimmt dann, die
     Form der Nachbarn nicht immer («Scharner» → «Scharer», Druck «Scharrer»).
   - **Wie viel sie findet:** von den am Bild beurteilten Einträgen (`antiqua.csv`, daran sind die Regeln eingestellt) 35 von 79
-    Lesefehlern und 17 von 27 fehlenden Telefonzeichen; 12 von 749 voll korrekten schlagen falsch an. Unentdeckt bleibt, was alle Bände
+    Lesefehlern und 17 von 27 fehlenden Telefonzeichen (vor diesen Berichtigungen); 12 von 749 voll korrekten schlagen falsch an. Unentdeckt bleibt, was alle Bände
     gleich verlesen haben.
   - **Fehlende Seiten:** 96 Seiten, nach denen mindestens 10 Einträge fehlen. 92 davon liegen bei den 99 Seiten, die beim Lesen ausgefallen
     sind und mit der Nachlese kommen. Zwei Lücken sind neu und am Bild bestätigt: Im Band 1904 fehlen im Scan die gedruckten Seiten 76/77
@@ -83,7 +91,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 | 1892 | 25825 | 5595 | 16/19 |  |
 | 1893 | 27094 | 5766 | 15/20 | 32/39 |
 | 1894 | 27999 | 5992 | 19/20 |  |
-| 1895 | 28784 | 6175 | 15/20 | 36/39 |
+| 1895 | 28784 | 6176 | 15/20 | 36/39 |
 | 1896 | 29851 | 6286 | 14/18 | 36/38 |
 | 1897 | 30968 | 6445 | 17/19 |  |
 | 1898 | 32537 | 6723 | 17/20 |  |
@@ -97,7 +105,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 | 1906 | 41603 | 7694 | 17/19 |  |
 | 1907 | 42502 | 7988 | 18/20 |  |
 | 1908 | 44129 | 8130 | 33/40 |  |
-| 1909 | 45118 | 8422 | 32/39 |  |
+| 1909 | 45118 | 8427 | 32/39 |  |
 | 1910 | 45941 | 8436 | 34/40 |  |
 
 Neuen Band übernehmen: Lesung nach `data/qwen/<Jahr>/`, Bereiche in `sections.csv`, `python3 scripts/04_antiqua.py`, Stichprobe,

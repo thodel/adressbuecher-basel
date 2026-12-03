@@ -215,6 +215,19 @@ class Namensreste(unittest.TestCase):
         self.assertEqual(self.names(r)[0], "VonArx")
 
 
+class VerleseneStrassen(unittest.TestCase):
+    """Gefunden im Jahresvergleich, am Seitenbild belegt (03.12.2026)."""
+
+    def test_strassen(self):
+        lex = A.Lexicon({})
+        for read, printed in (("Steinvorstr.", "Steinenvorst."), ("Albanvorstr.", "Albanvorst."), ("Ochseg.", "Ochseng."), ("Johanningweg", "Johannringweg"),
+                              ("Birmanng.", "Birmannsg."), ("Grelingerstr.", "Grellingerstr."), ("Müllhauserstr.", "Mülhauserstr."),
+                              ("Herreng Grabenweg", "Herrengrabenweg"), ("Halingenstr.", "Haltingerstr."), ("Birmanngsg.", "Birmannsg."), ("Alban-vorstr.", "Albanvorst.")):
+            self.assertEqual(lex.street_of(read)[0], printed)
+        for ok in ("Steinenvorst.", "Vorstadtgasse", "Müllheimerstr.", "Johannsring", "Birmannsg.", "Ochseng."):
+            self.assertEqual(lex.street_of(ok), (ok, ""))
+
+
 class VornameOderAllianz(unittest.TestCase):
     """«— Walter Emil» ist ein Vorname, obwohl Walter fünfmal häufiger Familienname ist (230 zu 1156 in den Bänden bis 1910)."""
 

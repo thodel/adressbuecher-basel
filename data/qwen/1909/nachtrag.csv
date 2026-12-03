@@ -1,0 +1,5 @@
+entry_id,volume,page,seq,heading,text,dash_prefix,surname,alliance_name,forename,title,civil_status,occupation,origin,street,building_no,district,phone,old_no,new_no,qa_flags
+basel1909-811-001,basel1909,811,1,Zoologische Objekte.,"Schneider Gustav, 67 Grenzacherstr.",0,Schneider,,Gustav,,,,,Grenzacherstr.,67,,,,,am_bild_gelesen
+basel1909-811-002,basel1909,811,2,Zuckerwarenfabrikation.,"☎Goldinger L., 2 Ryffstr.",0,Goldinger,,L.,,,,,Ryffstr.,2,,1,,,am_bild_gelesen
+basel1909-811-003,basel1909,811,3,Zuckerwarenfabrikation.,"Surber-Angele Jak., 28 Spalenbg. (Dom.)",0,Surber,Angele,Jak.,,,,,Spalenbg.,28,,,,,am_bild_gelesen
+basel1909-811-004,basel1909,811,4,Zwieback- u. Bretzel-Fabrik.,"☎Schweiz. Bretzel- u. Zwieback-Fabrik Ch. Singer, 13 Clarastr. und 12 Fischmarkt.",0,Schweiz. Bretzel- u. Zwieback-Fabrik Ch. Singer,,,,,,,Clarastr.,13,,1,,,am_bild_gelesen
