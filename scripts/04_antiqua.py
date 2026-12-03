@@ -10,6 +10,8 @@ Was gegenüber der Lesung geändert wird (die gelesene Zeile bleibt unverändert
 
 - Telefon: «Die Telephonabonnenten sind mit ⌇ bezeichnet» (Fusszeile der ersten Seite). qwen liest das Zeichen als ☎, ‡,
   †, § oder ‽ und setzt nur bei ☎ das Feld. Ab PHONE_FROM zählt jedes dieser Zeichen am Zeilenanfang.
+  Was qwen gar nicht las, in den Bänden davor und danach aber steht, kommt aus data/qwen/telefon_ergaenzt.csv dazu
+  (`residual`: «Telefonzeichen ergänzt»; am Bild 42 von 43 richtig).
 - Zerrissene Wörter in Beruf und Strasse («Schreiner ges.», «Alban vorst.»): zusammen, wenn die Endung nie allein steht oder
   die zusammengeschriebene Form in den Bänden belegt ist (WORDS, STREETS über alle Bände).
 - Strassen: eine in allen Bänden höchstens dreimal belegte Form wird zur einzigen Nachbarform (ein Buchstabe
@@ -119,6 +121,10 @@ ADDR = re.compile(r"(?<![\w/])(\d{1,3}(?:\s?[a-c](?![\wäöü]))?(?:[/-]\d{1,3})
                   r"(?=\s*(?:,|;|\(|\bu\.|\bund\b|[☎‡†§‽]|$|\.\s*$|\.\s+[A-Z(]))")
 DASH = re.compile(r"^[^\w(]*[—–-]\s*")
 DASH_ALLIANCE = re.compile(r"^[^\w(]*[—–]?\s*\(?\s*[-–]\s*((?:(?:[Vv]on der|[Vv]on|v\.|de|[Vv]an|La|Le|Im|[Zz]ur|[Zz]um|Di|à)\s)?[A-ZÄÖÜa-z][\w'’äöüéèß]*(?:[- ](?:de|von|v\.)\s?[A-ZÄÖÜ][\w'’äöüéèß]*)?)")
+PHONES: dict[str, str] = {}                              # entry_id → gelesene Zeile; Telefonzeichen aus den Nachbarbänden (70_jahresvergleich.py)
+if (SRC / "telefon_ergaenzt.csv").exists():
+    with (SRC / "telefon_ergaenzt.csv").open(encoding="utf-8") as _fh:
+        PHONES = {_r["entry_id"]: _r["text"] for _r in csv.DictReader(_fh)}
 GLUED = re.compile(r"([A-ZÄÖÜ][a-zäöüéèß]{2,})([A-ZÄÖÜ][a-zäöüéèß]+\.?)")
 PREFIX = re.compile(r"(?i)von|van|zum|zur|del|della|de|di|la|le|im|am")
 TITLES = re.compile(r"^(?:(?:Dr|Prof|Pfr|Lic|Med|Phil|Jur|Theol|Frl|Frau|Ing|med|phil|jur|theol|Lie|J\. ?U\. ?D)\b[.,]?\s*)+$")
@@ -441,6 +447,9 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
     if note:
         notes.append(note)
     phone = int(vol) >= PHONE_FROM and bool(r["phone"].strip() or PHONE_MARK.match(text) or "☎" in text[:4])
+    if not phone and PHONES.get(f"{vol}-{sec}-{int(r['page']):03d}-E{int(r['seq']):03d}") == text:
+        phone = True
+        notes.append("Telefonzeichen ergänzt")
     flags = [f for f in re.split(r"[ ;]+", r["qa_flags"]) if f]
     doubt = bool({"unreadable", "triple", "hyphen"} & set(flags)) or ("street_rare" in flags and not note)
     rec = {

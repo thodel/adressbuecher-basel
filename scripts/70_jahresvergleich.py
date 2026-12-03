@@ -15,7 +15,8 @@ oder den Beruf wechselt, bleibt beim neuen Stand (A A B B). Ein Lesefehler steht
    - `wort`: ein Wort in Strasse oder Beruf, das sich über alle Ketten als verlesen erweist. qwen liest dasselbe Wort oft Jahr für Jahr
      gleich falsch («Ochseg.» für «Ochseng.»), darum zählt nicht nur die Mehrheit: Bei mehreren Personen steht im selben Haus ein
      anderes, in denselben Bänden viel häufigeres Wort;
-   - `telefon`: Telefonzeichen fehlt, steht aber davor und danach (stark), im anderen Verzeichnis oder davor an der gleichen Adresse (mittel);
+   - `telefon`: Telefonzeichen fehlt, steht aber davor und danach und mindestens in einem der beiden Nachbarbände (ergänzt, siehe unten);
+     sonst davor und danach, im anderen Verzeichnis oder davor an der gleichen Adresse (mittel);
    - `familienname`: gleiche Person an gleicher Adresse, aber ein anderer Familienname (falsch vererbt bei «— …» oder stark verlesen);
    - `fehlt`: Einträge, die davor und danach an derselben Adresse stehen, hier aber nicht. Ab 10 nach derselben Stelle fehlt eine Seite;
    - `nummer`: Hausnummer davor und danach gleich, hier anders;
@@ -25,7 +26,11 @@ oder den Beruf wechselt, bleibt beim neuen Stand (A A B B). Ein Lesefehler steht
 3. **Stufe** nach der Trefferquote in einer Stichprobe am Seitenbild (data/review/jahresvergleich_stichprobe.csv, README):
    `stark` rund 9 von 10, `mittel` rund 7 von 10, `schwach` etwa jeder zweite.
 
-Das Ergebnis ist eine Verdachtsliste mit der Form der Nachbarn. Es wird nichts berichtigt: Auch die Nachbarn können verlesen sein, und der
+4. **Telefonzeichen ergänzen** (Entscheid von Tobias, 03.12.2026): Die Fälle der Stufe `ergänzt` stehen in data/qwen/telefon_ergaenzt.csv.
+   04_antiqua.py setzt dort `phone_flag` und vermerkt «Telefonzeichen ergänzt» in `residual`. Als Beleg zählen hier nur gelesene Zeichen,
+   nie ergänzte. Nach neuen oder nachgelesenen Bänden: 04_antiqua.py, 70_jahresvergleich.py, 04_antiqua.py. Am Bild 42 von 43 richtig.
+
+Sonst ist das Ergebnis eine Verdachtsliste mit der Form der Nachbarn. Es wird nichts weiter berichtigt: Auch die Nachbarn können verlesen sein, und der
 Druck hat eigene Fehler. Was in allen Bänden gleich verlesen ist, oder wer nur in einem Band steht, bleibt unentdeckt.
 """
 from __future__ import annotations
@@ -45,6 +50,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 CSV_DIR = ROOT / "data" / "csv"
 REVIEW = ROOT / "data" / "review"
+PHONES = ROOT / "data" / "qwen" / "telefon_ergaenzt.csv"      # für 04_antiqua.py
+ADDED = "Telefonzeichen ergänzt"
 MAX_GAP = 4            # Jahre zwischen Band und Nachbarband
 REACH = 2              # Nachbarbände je Seite, direkt zugeordnet
 CHAIN = 5              # Bände je Seite in der Kette
@@ -139,7 +146,8 @@ def load() -> dict[tuple[str, str], list[dict]]:
                     out[r["volume"], sec].append({
                         "id": r["entry_id"], "page": r["page"], "surname": r["surname"], "alliance_name": r["alliance_name"],
                         "forename": r["forename"], "occupation": r["heading"] if sec == "berufe" else r["occupation_raw"],
-                        "street": r["street_raw"], "building_no": r["building_no"], "phone": r["phone_flag"],
+                        "street": r["street_raw"], "building_no": r["building_no"],
+                        "phone": "" if ADDED in r["residual"] else r["phone_flag"],      # nur gelesene Zeichen zählen als Beleg
                         "firm": r["entry_type"] == "firma", "sec": sec, "text": r["text"]})
     return out
 
@@ -292,7 +300,8 @@ def compare(e: dict, ch: list[dict], freq: dict, learned: dict) -> list[dict]:
         near_b, near_a = any(n["phone"] for n in side["davor"][-3:]), any(n["phone"] for n in side["danach"][:3])
         home = [n for n in ch if same("street", n["street"], e["street"]) and key(n["building_no"]) == key(e["building_no"])]
         if near_b and near_a:
-            hit("phone", "telefon", "stark", "", "☎ davor und danach")
+            next_to = side["davor"][-1]["phone"] or side["danach"][0]["phone"]
+            hit("phone", "telefon", "ergänzt" if next_to else "mittel", "", "☎ davor und danach" if next_to else "☎ davor und danach, nicht in den Nachbarbänden")
         elif any(n["phone"] for n in side["gleich"] if n in home):
             hit("phone", "telefon", "mittel", "", "☎ im anderen Verzeichnis")
         elif near_b and any(n["phone"] for n in side["davor"] if n in home):
@@ -482,9 +491,13 @@ def main() -> None:
         w = csv.DictWriter(fh, cols, lineterminator="\n")
         w.writeheader()
         w.writerows(hits)
+    with PHONES.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["entry_id", "text"])
+        w.writerows([h["entry_id"], h["text"]] for h in hits if h["stufe"] == "ergänzt")
     with (REVIEW / "jahresvergleich_baende.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh, lineterminator="\n")
-        kinds = list(dict.fromkeys((h["art"], h["stufe"]) for h in sorted(hits, key=lambda h: (("stark", "mittel", "schwach").index(h["stufe"]), h["art"]))))
+        kinds = list(dict.fromkeys((h["art"], h["stufe"]) for h in sorted(hits, key=lambda h: (("ergänzt", "stark", "mittel", "schwach").index(h["stufe"]), h["art"]))))
         w.writerow(["volume", "einträge", "vergleichbar", "verdächtig_stark", *(f"{f}_{k}" for f, k in kinds)])
         c = Counter((h["volume"], h["art"], h["stufe"]) for h in hits)
         st = Counter(i[:4] for i in {h["entry_id"] for h in hits if h["stufe"] == "stark" and h["art"] != "fehlt"})

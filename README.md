@@ -38,7 +38,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 - **1900 liegt unter der Schwelle** (Ziehung 2: 31 von 40, 78 %) und ist auf Entscheid von Tobias vom 02.12.2026 trotzdem
   übernommen: Etwa jeder fünfte Eintrag hat einen Fehler in mindestens einem Feld.
 - **Bekannte Lücke:** Rund 3 % der Einträge (1908–1910 in der Stichprobe 6 von 119) tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
-  also nicht vollständig. Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
+  also nicht vollständig (12 407 Zeichen sind aus den Nachbarbänden ergänzt, unten). Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
   Bände» (`81_baende.py`) gibt es nur für 1841–1862.
 - **Grenze zum Berufsregister:** In 15 Bänden (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907) zählten bis 03.12.2026 die
   ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4500 Einträge ohne Rubrik. Berichtigt;
@@ -59,11 +59,16 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   verkettet dieselbe Person über die Bände und meldet, was nicht dazu passt; die Regeln stehen im Kopf. Ergebnis (03.12.2026, Bände
   1877–1910): `data/review/jahresvergleich.csv.gz` (je Verdacht eine Zeile mit der Form der Nachbarbände) und
   `jahresvergleich_baende.csv` (Zahlen je Band). Es wird nichts berichtigt.
-  - 969 163 von 1 101 993 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 35 273 (3 %) sind stark verdächtig. Vorher waren es
-    44 800: Die häufigsten so gefundenen Strassen («Steinenvorstr.» → «Steinenvorst.», «Ochseg.» → «Ochseng.», «Johanningweg» →
+  - 969 163 von 1 101 993 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 21 449 (2 %) sind stark verdächtig. Vorher waren es
+    44 800, darunter 14 000 fehlende Telefonzeichen (nächster Punkt): Die häufigsten so gefundenen Strassen («Steinenvorstr.» → «Steinenvorst.», «Ochseg.» → «Ochseng.», «Johanningweg» →
     «Johannringweg») berichtigt `04_antiqua.py` jetzt (`MISREAD`, `VORSTR`), dazu Trennstriche im Strassennamen («Alban-vorst.»).
-  - **Trefferquote am Seitenbild** (`jahresvergleich_stichprobe.csv`, 106 Fälle, beurteilt von Claude; ohne die nicht sichtbaren):
-    Stufe stark: einzelne Form 10 von 11, verlesenes Wort 11 von 11, Telefonzeichen 10 von 10. Stufe mittel: Telefonzeichen 5 von 7,
+  - **Telefonzeichen ergänzt** (Entscheid von Tobias, 03.12.2026): 12 407 Einträge haben im Band davor und danach ein Telefonzeichen und in
+    mindestens einem der beiden Nachbarbände, hier aber las qwen keines. `phone_flag` ist dort gesetzt, `residual` nennt «Telefonzeichen
+    ergänzt»; die Liste steht in `data/qwen/telefon_ergaenzt.csv`. Am Seitenbild 42 von 43 richtig. Als Beleg zählen nur gelesene Zeichen. Für
+    1910 fehlt noch der Band danach (1911 ist zurückgestellt). Nach neuen oder nachgelesenen Bänden: `04_antiqua.py`,
+    `70_jahresvergleich.py`, `04_antiqua.py`.
+  - **Trefferquote am Seitenbild** (`jahresvergleich_stichprobe.csv`, 146 Fälle, beurteilt von Claude; ohne die nicht sichtbaren):
+    Stufe stark: einzelne Form 10 von 11, verlesenes Wort 11 von 11. Stufe mittel: Telefonzeichen 5 von 7,
     Familienname 5 von 7. Stufe schwach: Mehrheit 4 von 8, weggelassene Buchstaben 5 von 10, Nummer 4 von 8. Der Fehler stimmt dann, die
     Form der Nachbarn nicht immer («Scharner» → «Scharer», Druck «Scharrer»).
   - **Wie viel sie findet:** von den am Bild beurteilten Einträgen (`antiqua.csv`, daran sind die Regeln eingestellt) 35 von 79

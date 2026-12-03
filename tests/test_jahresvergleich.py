@@ -2,6 +2,7 @@
 
     python3 -m unittest discover -s tests
 """
+import csv
 import importlib.util
 import random
 import sys
@@ -58,13 +59,34 @@ class Vergleich(unittest.TestCase):
         self.assertEqual(arts(ch[0], x, *ch[1:]), set())
 
     def test_telefon(self):
-        self.assertEqual(arts(e(1900), e(1899, phone="1"), e(1901, phone="1")), {("phone", "telefon", "stark")})
+        self.assertEqual(arts(e(1900), e(1899, phone="1"), e(1901, phone="1")), {("phone", "telefon", "ergänzt")})
+        far = [e(1897, phone="1"), e(1899), e(1901), e(1903, phone="1")]             # beide Nachbarbände ohne Zeichen: nicht ergänzen
+        self.assertEqual(arts(e(1900), *far), {("phone", "telefon", "mittel")})
         self.assertEqual(arts(e(1900), e(1900, phone="1", sec="berufe")), {("phone", "telefon", "mittel")})
         self.assertEqual(arts(e(1900), e(1899), e(1901, phone="1")), set())          # neu angeschlossen
 
     def test_nummer(self):
         self.assertEqual(arts(e(1900, no="72"), e(1899), e(1901)), {("building_no", "nummer", "schwach")})
         self.assertEqual(arts(e(1900, no="72"), e(1899), e(1901, no="72")), set())
+
+
+class Telefonzeichen(unittest.TestCase):
+    """04_antiqua.py übernimmt data/qwen/telefon_ergaenzt.csv; ergänzte Zeichen sind gekennzeichnet und kein Beleg für weitere."""
+
+    def test_ergaenzt_und_gekennzeichnet(self):
+        with J.PHONES.open(encoding="utf-8") as fh:
+            want = {r["entry_id"] for r in csv.DictReader(fh)}
+        self.assertGreater(len(want), 10000)
+        got, read = set(), set()
+        for f in J.CSV_DIR.glob("04_*_1[89][0-9][0-9].csv"):
+            with f.open(encoding="utf-8") as fh:
+                for r in csv.DictReader(fh):
+                    if J.ADDED in r["residual"]:
+                        got.add(r["entry_id"])
+                        self.assertEqual(r["phone_flag"], "1")
+        self.assertEqual(got, want)
+        data = J.load()
+        self.assertFalse([x["id"] for rows in data.values() for x in rows if x["id"] in want and x["phone"]])
 
 
 class Lernen(unittest.TestCase):
