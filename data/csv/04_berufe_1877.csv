@@ -2109,7 +2109,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1877-berufe-272-E050,1877,272,berufe,,,person,,,Bühler,,Riedtmann,,Christ.,,,,,,,1,,Davids g.,1,neu,,,Schlosser,qwen3.8-27b,high,,"Bühler-Riedtmann Christ., 1 Davids g."
 1877-berufe-272-E051,1877,272,berufe,,,person,,,Burri,,Dättwyler,,Joh. Gg.,,,,,,,1,,Karthausg.,9,neu,,,Schlosser,qwen3.8-27b,high,,"Burri-Dättwyler Joh. Gg., 9 Karthausg."
 1877-berufe-272-E052,1877,272,berufe,,,person,,,Deggeler,,Stegmann,,Bernh.,,,,,,,1,,Petersg.,20,neu,,,Schlosser,qwen3.8-27b,high,,"Deggeler-Stegmann Bernh., 20 Petersg."
-1877-berufe-272-E053,1877,272,berufe,,,person,,,Dietrich,,Huttenlocher,,Benj.,,,,,,,1,,Leonhardsb,8,neu,,,Schlosser,qwen3.8-27b,medium,street_rare,"Dietrich-Huttenlocher Benj., 8 Leonhardsb."
+1877-berufe-272-E053,1877,272,berufe,,,person,,,Dietrich,,Huttenlocher,,Benj.,,,,,,,1,,Leonhardsb.,8,neu,,,Schlosser,qwen3.8-27b,medium,street_rare,"Dietrich-Huttenlocher Benj., 8 Leonhardsb."
 1877-berufe-272-E054,1877,272,berufe,,,person,,,Fehr,,Litzler,,Johannes,,,,,,,1,,Kroneng.,10,neu,,,Schlosser,qwen3.8-27b,high,,"Fehr-Litzler Johannes, 10 Kroneng. (Siehe Geschäftsanzeige Seite 27.)"
 1877-berufe-272-E055,1877,272,berufe,,,person,,,Fischer,,,,Joh.,,,,,,,1,,Münsterberg,16,neu,,,Schlosser,qwen3.8-27b,high,,"Fischer Joh., 16 Münsterberg."
 1877-berufe-272-E056,1877,272,berufe,,,person,,,Gehmann,,Faesch,,Wilh.,,,,,,,1,,Johannringw.,26,neu,,,Schlosser,qwen3.8-27b,high,,"Gehmann-Faesch Wilh., 26 Johannringw."

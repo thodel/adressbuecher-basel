@@ -4862,7 +4862,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1884-berufe-378-E026,1884,378,berufe,,,firma,,1,Müller,1,,,,,,,,,,1,,Schifflände,3,neu,,,Wirtbe,qwen3.8-27b,high,,"— & Weidmann, 3 Schifflände."
 1884-berufe-378-E027,1884,378,berufe,,,person,,,Nabholz,,Stouki,,Lud.,,,,,,,1,,Clarastr.,14,neu,,,Wirtbe,qwen3.8-27b,high,,"Nabholz-Stouki Lud., 14 Clarastr."
 1884-berufe-378-E028,1884,378,berufe,,,person,,,Nägeli,,Brüngger,,Benj.,,,,,,,1,,Sperrstr.,97,neu,,,Wirtbe,qwen3.8-27b,high,,"Nägeli-Brüngger Benj., 97 Sperrstr."
-1884-berufe-378-E029,1884,378,berufe,,,person,,,Näher,,Dörflinger,,M. Cath.,,,,,,,1,,Drahtzugstrasse,32,neu,,,Wirtbe,qwen3.8-27b,medium,street_rare hyphen,"Näher-Dörflinger M. Cath., 32 Drahtzug-strasse."
+1884-berufe-378-E029,1884,378,berufe,,,person,,,Näher,,Dörflinger,,M. Cath.,,,,,,,1,,Drahtzugstrasse.,32,neu,,,Wirtbe,qwen3.8-27b,medium,street_rare hyphen,"Näher-Dörflinger M. Cath., 32 Drahtzug-strasse."
 1884-berufe-378-E030,1884,378,berufe,,,person,,,Nater,,Meyer,,Jac.,,,,,,,1,,Heumattstr.,25,neu,,,Wirtbe,qwen3.8-27b,high,,"Nater-Meyer Jac., 25 Heumattstr."
 1884-berufe-378-E031,1884,378,berufe,,,person,,,Neukomm,,Weiss,,J. Gg.,,,,,,,1,,Hammerstr.,59,neu,,,Wirtbe,qwen3.8-27b,high,,"Neukomm-Weiss J. Gg., 59 Hammerstr."
 1884-berufe-378-E032,1884,378,berufe,,,person,,,Nitschelm,,Götz,,Jac.,,,,,,,1,,Centralbahnplatz,10,neu,,,Wirtbe,qwen3.8-27b,high,,"Nitschelm-Götz Jac., 10 Centralbahnplatz."

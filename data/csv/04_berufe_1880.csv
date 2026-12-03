@@ -1543,7 +1543,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1880-berufe-305-E006,1880,305,berufe,,,person,,,Studer,,Schwager,,Zach.,,,,,,,1,,Sternengässl.,4,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,high,,"Studer-Schwager Zach., 4 Sternengässl."
 1880-berufe-305-E007,1880,305,berufe,,,person,,,Stumm,,Kaus,,Jan,,,,,,,1,,Güterstr.,205,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,high,,"Stumm-Kaus Jan, 205 Güterstr."
 1880-berufe-305-E008,1880,305,berufe,,,person,,,Tröndle,,Blickisdorf,,Bened.,,,,,,,1,,Riehen-thorstr.,15,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,medium,hyphen,"Tröndle-Blickisdorf Bened., 15 Riehen-thorstr."
-1880-berufe-305-E009,1880,305,berufe,,,person,,,Tschudin,,Lautenschläger,,Rob.,,,,,,,1,,Schwei-zer gasse,13,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,medium,street_rare hyphen,"Tschudin-Lautenschläger Rob., 13 Schwei-zer gasse."
+1880-berufe-305-E009,1880,305,berufe,,,person,,,Tschudin,,Lautenschläger,,Rob.,,,,,,,1,,Schweizergasse.,13,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,medium,street_rare hyphen,"Tschudin-Lautenschläger Rob., 13 Schwei-zer gasse."
 1880-berufe-305-E010,1880,305,berufe,,,person,,,vonArx,,vonArx,,Joh.,,,,,,,1,,Bahnhofstr.,51,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,medium,hyphen,"vonArx-vonArx Joh., 51 Bahnhofstr."
 1880-berufe-305-E011,1880,305,berufe,,,person,,,Waller,,Haselwander,,Ant.,,,,,,,1,,Hardtstr.,58,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,high,,"Waller-Haselwander Ant., 58 Hardtstr."
 1880-berufe-305-E012,1880,305,berufe,,,person,,,Weissenberger,,,,Leonh.,,,,,,,1,,Sperrstr.,73,neu,,,Holz- u. Kohlenhändler,qwen3.8-27b,high,,"Weissenberger Leonh., 73 Sperrstr."

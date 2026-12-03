@@ -2282,7 +2282,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1890-berufe-391-E027,1890,391,berufe,,,person,,,Rüdisühly,,Hartmann,,J. L.,,,,,,,1,,Eulerstr.,38,neu,,,Kunstmaler,qwen3.8-27b,high,,"Rüdisühly-Hartmann J. L., 38 Eulerstr."
 1890-berufe-391-E028,1890,391,berufe,,,person,,,Rust,,,,Rud.,,,,,,,1,,Birmanng.,21,neu,,,Kunstmaler,qwen3.8-27b,high,,"Rust Rud., 21 Birmanng."
 1890-berufe-391-E029,1890,391,berufe,,,person,,,Sandreuter,,,,Joh.,,,,,,,1,,Albananl.,6,neu,,,Kunstmaler,qwen3.8-27b,high,,"Sandreuter Joh., 6 Albananl."
-1890-berufe-391-E030,1890,391,berufe,,,person,,,Schlatter,,Schaub,,J. J.,,,,,,,1,,hint. Spitalstr.,9,neu,,,Kunstmaler,qwen3.8-27b,high,Strasse gelesen «Hint Spitalstr.»; street_rare,"Schlatter-Schaub J. J., 9 Hint Spitalstr."
+1890-berufe-391-E030,1890,391,berufe,,,person,,,Schlatter,,Schaub,,J. J.,,,,,,,1,,Hint. Spitalstr.,9,neu,,,Kunstmaler,qwen3.8-27b,high,Strasse gelesen «Hint Spitalstr.»; street_rare,"Schlatter-Schaub J. J., 9 Hint Spitalstr."
 1890-berufe-391-E031,1890,391,berufe,,,person,,,Stückelberg,,Brüstlin,,Ernst,Dr.,,,,,,1,,Petersgr.,1,neu,,,Kunstmaler,qwen3.8-27b,high,,"Stückelberg-Brüstlin Dr. Ernst, 1 Petersgr."
 1890-berufe-391-E032,1890,391,berufe,,,person,,,Wagen,,Vollmer,,Albert,,,,,,,1,,Grellingerstr.,40,neu,,,Kunstmaler,qwen3.8-27b,high,,"Wagen-Vollmer Albert, 40 Grellingerstr."
 1890-berufe-391-E033,1890,391,berufe,,,person,,,Weitnauer,,,,Ach.,,,,,,,1,,Leueng.,10,neu,,,Kunstmaler,qwen3.8-27b,high,,"Weitnauer Ach., 10 Leueng."

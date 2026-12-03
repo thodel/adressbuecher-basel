@@ -3704,7 +3704,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1888-berufe-380-E090,1888,380,berufe,,,person,,,Huber,,,,J. J.,,,,,,,1,,Spalenvorst.,43,neu,,,Spezierer,qwen3.8-27b,high,,"Huber J. J., 43 Spalenvorst."
 1888-berufe-380-E091,1888,380,berufe,,,person,,,Hügin,,Hohl,,Karol.,,,,,,,1,,Johannvorst.,34,neu,,,Spezierer,qwen3.8-27b,high,,"Hügin-Hohl Karol., 34 Johannvorst."
 1888-berufe-380-E092,1888,380,berufe,,,person,,,Jeltsch,,Heizmann,,A.,,,,,,,1,,Barfüsserplatz,25,neu,,,Spezierer,qwen3.8-27b,high,,"Jeltsch-Heizmann A., 25 Barfüsserplatz."
-1888-berufe-380-E093,1888,380,berufe,,,person,,,Jenny,,,,Joh. Jak.,,,Sohn,,,,1,,Ochseng.,3,neu,,,Spezierer,qwen3.8-27b,high,Strasse gelesen «Ochsenbg.»; street_rare,"Jenny Joh. Jak., Sohn, 3 Ochsenbg."
+1888-berufe-380-E093,1888,380,berufe,,,person,,,Jenny,,,,Joh. Jak.,,,Sohn,,,,1,,Ochsenbg.,3,neu,,,Spezierer,qwen3.8-27b,medium,street_rare,"Jenny Joh. Jak., Sohn, 3 Ochsenbg."
 1888-berufe-380-E094,1888,380,berufe,,,person,,,In-Albon,,Lorentz,,,,,,,,,1,,Klarastr.,55,neu,,,Spezierer,qwen3.8-27b,high,,"In-Albon-Lorentz, 55 Klarastr."
 1888-berufe-380-E095,1888,380,berufe,,,person,,,Jung,,Lehnert,,Georg,,,,,,,1,,Elsässerstr.,47,neu,,,Spezierer,qwen3.8-27b,high,,"Jung-Lehnert Georg, 47 Elsässerstr."
 1888-berufe-380-E096,1888,380,berufe,,,person,,,Karch,,Baumann,,Joh.,,,,,,,1,,Burgfelderstr.,7,neu,,,Spezierer,qwen3.8-27b,high,,"Karch-Baumann Joh., 7 Burgfelderstr."

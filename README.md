@@ -1,7 +1,7 @@
 # adressbuecher-basel
 
-Auswertung der Adressbücher der Stadt Basel 1841–1907 (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei;
-1908–1914 werden gelesen).
+Auswertung der Adressbücher der Stadt Basel 1841–1910 (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei;
+1911–1914 werden gelesen).
 
 Nebengeleis zu [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau) mit
 derselben Methode und demselben CSV-Schema (`docs/schema.md`), damit beide Korpora
@@ -34,12 +34,17 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 - **Stichproben am Seitenbild** (`data/review/antiqua.csv`; voll korrekt heisst alle Felder Buchstabe für Buchstabe, dazu das
   Telefonzeichen; beurteilt von Claude an Bildausschnitten, Einträge ausserhalb des Ausschnitts nicht gezählt). Ziehung 1: je
   20 Einträge vor den letzten Regeln. Ziehung 2: je 40 frische Einträge der Bände, die in Ziehung 1 unter 80 % lagen, nach den
-  letzten Regeln. Schwelle zur Übernahme: 80 %.
+  letzten Regeln. Ab 1908 gleich 40 je Band in Ziehung 1, nach den letzten Regeln. Schwelle zur Übernahme: 80 %.
 - **1900 liegt unter der Schwelle** (Ziehung 2: 31 von 40, 78 %) und ist auf Entscheid von Tobias vom 02.12.2026 trotzdem
   übernommen: Etwa jeder fünfte Eintrag hat einen Fehler in mindestens einem Feld.
-- **Bekannte Lücke:** Rund 3 % der Einträge tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
+- **Bekannte Lücke:** Rund 3 % der Einträge (1908–1910 in der Stichprobe 6 von 119) tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
   also nicht vollständig. Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
   Bände» (`81_baende.py`) gibt es nur für 1841–1862.
+- **Falsche Grenze in 15 Bänden** (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907; gefunden 03.12.2026): Die ersten
+  1–7 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zählen dort zu den Einwohnern, zusammen rund 4700 Einträge ohne
+  Rubrik. Ab 1908 sind die Grenzen am Bild gesetzt.
+- **Nachträge und fehlende Seiten 1908–1910:** Einzelne Seiten blieben ohne vollständige Lesung und kommen mit der Nachlese, ebenso
+  die Nachträge 1909 (Bild 702/703). Die Nachträge 1910 (Bild 22/23, vor dem Verzeichnis) sind nicht übernommen.
 
 | Band | Einwohner und Firmen | Berufsregister | Ziehung 1 | Ziehung 2 |
 |---|---|---|---|---|
@@ -70,6 +75,9 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 | 1905 | 40471 | 7299 | 15/18 |  |
 | 1906 | 42025 | 7272 | 17/19 |  |
 | 1907 | 42916 | 7574 | 18/20 |  |
+| 1908 | 44129 | 8130 | 33/40 |  |
+| 1909 | 45118 | 8422 | 32/39 |  |
+| 1910 | 45838 | 8436 | 34/40 |  |
 
 Neuen Band übernehmen: Lesung nach `data/qwen/<Jahr>/`, Bereiche in `sections.csv`, `python3 scripts/04_antiqua.py`, Stichprobe,
 Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die übrigen Bände (`korrektur/data/*.json.gz`) beim Wählen.

@@ -1595,7 +1595,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1898-berufe-506-E010,1898,506,berufe,,,person,,,Götz,,Dettwyler,,Fr.,,,,,,,1,,Lehenmattstr.,204,neu,,,Gärtnermeister,qwen3.8-27b,high,,"Götz-Dettwyler Fr., 204 Lehenmattstr."
 1898-berufe-506-E011,1898,506,berufe,,,person,,,Gräfin,,Ballmer,,Emil,,,,,,,1,,Hagenthalerstr.,24,neu,,,Gärtnermeister,qwen3.8-27b,high,,"Gräfin-Ballmer Emil, 24 Hagenthalerstr."
 1898-berufe-506-E012,1898,506,berufe,,,person,,,Grieb,,Fueg,,Emil,,,,,,,1,,Spalenberg,50,neu,,,Gärtnermeister,qwen3.8-27b,high,,"Grieb-Fueg Emil, 50 Spalenberg."
-1898-berufe-506-E013,1898,506,berufe,,,person,,,Griner,,WäldeJak.,,,,,,,,,1,,Wiesendamm,22,neu,,,Gärtnermeister,qwen3.8-27b,high,,"Griner-WäldeJak., 22 Wiesendamm(K.-H.)"
+1898-berufe-506-E013,1898,506,berufe,,,person,,,Griner,,WäldeJak.,,,,,,,,,1,,Wiesendamm.,22,neu,,,Gärtnermeister,qwen3.8-27b,high,,"Griner-WäldeJak., 22 Wiesendamm(K.-H.)"
 1898-berufe-506-E014,1898,506,berufe,,,person,,,Hasler,,Bühler,,Aug.,,,,,,,1,,Münchensteinerstr.,3,neu,,,Gärtnermeister,qwen3.8-27b,high,,"Hasler-Bühler Aug., 3 Münchensteinerstr."
 1898-berufe-506-E015,1898,506,berufe,,,person,,1,Hasler,1,Schmidt,,Wilh.,,,,,,,1,,Müllheimerstr.,200,neu,,,Gärtnermeister,qwen3.8-27b,high,,"— Schmidt Wilh., Gottesacker auf s., 200 Müllheimerstr."
 1898-berufe-506-E016,1898,506,berufe,,,person,,,Häusermann,,BucherGottl.,,,,,,,,,1,,Fasanenweg,40,neu,,,Gärtnermeister,qwen3.8-27b,high,,"Häusermann-BucherGottl., 40 Fasanenweg."

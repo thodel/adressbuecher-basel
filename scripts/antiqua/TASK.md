@@ -20,9 +20,12 @@ Anleitung für den geplanten Claude-Auftrag (1908–1914). Auf tei liest `bs_wee
 2. **Holen:** `~/adressbuch_qwen/full/basel<Jahr>/{entries.csv,pages.csv}` nach `data/qwen/<Jahr>/`, `entries.csv` mit
    `gzip -9n` packen. Bereiche (`sections` aus `state.json`) als zwei Zeilen in `sections.csv`. Die Ränder am Bild prüfen:
    erste und letzte Seite von Einwohnern und Berufen (Titel, letzter Name mit Z).
+   `state.json` setzt den Anfang der Berufe oft einige Bilder zu spät: Er ist dort, wo «Verzeichnis der Einwohner nach ihren
+   Geschäften und Gewerben» gedruckt steht (Acetylengas-Apparate, Advokaten), nicht erst bei den Agenturen. Nachträge, Behörden und
+   Anzeigen vor «Alphabetisches Verzeichnis» gehören nicht zu den Einwohnern.
 3. `python3 scripts/04_antiqua.py`; `python3 -m unittest discover -s tests`. Einwohner, Berufe, Telefon und Firmen müssen zum
    Vorjahr passen (README-Tabelle); sonst zuerst die Ursache suchen.
-4. **Stichprobe:** `scripts/antiqua/ziehen.py` (20 je Band), `ziehung.json` nach tei, dort `bogen.py`, Bögen holen, jeden Eintrag
+4. **Stichprobe:** `scripts/antiqua/ziehen.py` (`--n 40`), `ziehung.json` nach tei, dort `bogen.py`, Bögen holen, jeden Eintrag
    Buchstabe für Buchstabe am Bild beurteilen. Voll korrekt: Familienname, Allianzname, Vorname, Titel/Stand, Beruf, Strasse,
    Nummer und Telefonzeichen (⌇ vor dem Namen) wie gedruckt. Kein Fehler: Schlusspunkt, Leerzeichen, aufgelöste Trennung,
    Ligatur æ/ä, leerer Beruf bei gefüllter Rubrik. Nicht im Ausschnitt: «nicht sichtbar», zählt nicht. Ergebnisse an

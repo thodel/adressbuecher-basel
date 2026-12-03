@@ -1142,7 +1142,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1894-berufe-440-E015,1894,440,berufe,,,person,,,Thommen,,Wirz,,Joh. Jak.,,,,,,,1,,Schneiderg.,17,neu,,,Buchbinder,qwen3.8-27b,high,surname_split,"Thommen-Wirz Joh. Jak., 17 Schneiderg."
 1894-berufe-440-E016,1894,440,berufe,,,person,,,Vogt,,Völlmy,,Friedr.,,,,,,,1,,Freiestr.,50,neu,,,Buchbinder,qwen3.8-27b,high,surname_split,"Vogt-Völlmy Friedr., 50 Freiestr."
 1894-berufe-440-E017,1894,440,berufe,,,person,,,Walliser,,,,Fritz,,,,,,,1,,Klybeckstr.,59,neu,,,Buchbinder,qwen3.8-27b,high,,"Walliser Fritz, 59 Klybeckstr."
-1894-berufe-440-E018,1894,440,berufe,,,person,,,Wendnagel,,Kaufmann,,W.,,,,,,,1,,Aleman-nengasse,10,neu,,,Buchbinder,qwen3.8-27b,medium,street_rare hyphen,"Wendnagel(-Kaufmann) W., 10 Aleman-nengasse."
+1894-berufe-440-E018,1894,440,berufe,,,person,,,Wendnagel,,Kaufmann,,W.,,,,,,,1,,Alemannengasse.,10,neu,,,Buchbinder,qwen3.8-27b,medium,street_rare hyphen,"Wendnagel(-Kaufmann) W., 10 Aleman-nengasse."
 1894-berufe-440-E019,1894,440,berufe,,,person,,,Wirz,,,,Fr.,,,,,,,1,,Klosterberg,23,neu,,,Buchbinder,qwen3.8-27b,high,,"Wirz Fr., 23 Klosterberg."
 1894-berufe-440-E020,1894,440,berufe,,,person,,,Zumbühl,,,,Friedr.,,,,,,,1,,Kohlenberg,6,neu,,,Buchbinder,qwen3.8-27b,high,,"Zumbühl Friedr., 6 Kohlenberg."
 1894-berufe-440-E021,1894,440,berufe,,,person,,,Zumkehr,,Kohlbrenner,,Joh.,,,,,,,1,,Gerberg.,60,neu,,,Buchbinder,qwen3.8-27b,high,surname_split,"Zumkehr-Kohlbrenner Joh., 60 Gerberg."
