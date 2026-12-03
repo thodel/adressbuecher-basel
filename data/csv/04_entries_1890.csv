@@ -23040,7 +23040,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1890-einwohner-347-E015,1890,347,einwohner,,,person,,1,Wieland,1,,,Elisabeth,,,,Fbkarb.,,,1,,Johannvorst.,13,neu,,,,qwen3.8-27b,high,,"— Elisabeth, Fbkarb., 13 Johannvorst."
 1890-einwohner-347-E016,1890,347,einwohner,,,person,,1,Wieland,1,,,Emilie,,,,Part.,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,,"— Emilie, Part., 13 Kanoneng."
 1890-einwohner-347-E017,1890,347,einwohner,,,person,,1,Wieland,1,Gemuseus,,Anna M.,,Wwe.,,Rentière,,,1,,Gellertstr.,6,neu,,,,qwen3.8-27b,high,,"— -Gemuseus Wwe. Anna M., Rentière, 6 Gellertstr."
-1890-einwohner-347-E018,1890,347,einwohner,,,person,,1,Wieland,1,Oberst,,Heinr.,Oberst,,,eidg. Kreisinstruktor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Oberst Heinr., eidg. Kreisinstruktor, 13 Kanoneng."
+1890-einwohner-347-E018,1890,347,einwohner,,,person,,1,Wieland,1,,,Heinr.,Oberst,,,eidg. Kreisinstruktor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,,"— Oberst Heinr., eidg. Kreisinstruktor, 13 Kanoneng."
 1890-einwohner-347-E019,1890,347,einwohner,,,person,,1,Wieland,1,,,Julie,,,,Part.,,,1,,Mühlenberg,20/22,neu,,,,qwen3.8-27b,high,,"— Julie, Part., 20/22 Mühlenberg."
 1890-einwohner-347-E020,1890,347,einwohner,,,person,,1,Wieland,1,,,Karl,,,,Küferges.,,,1,,Engelg.,93,neu,,,,qwen3.8-27b,high,,"— Karl, Küferges., 93 Engelg."
 1890-einwohner-347-E021,1890,347,einwohner,,,person,,1,Wieland,1,Schweizer,,Willibald,,,,Schreinermstr.,,,1,,Johannvorst.,13,neu,,,,qwen3.8-27b,high,,"— -Schweizer Willibald, Schreinerstr., 13 Johannvorst."

@@ -1,0 +1,104 @@
+entry_id,volume,page,seq,heading,text,dash_prefix,surname,alliance_name,forename,title,civil_status,occupation,origin,street,building_no,district,phone,old_no,new_no,qa_flags
+basel1910-022-001,basel1910,22,1,,☎Aktiengesellschaft Floretspinnerei Ringwald. Domizil vom 1. April an 50 Aeschenvorstadt.,0,Aktiengesellschaft Floretspinnerei Ringwald,,,,,,,Aeschenvorstadt,50,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-002,basel1910,22,2,,"Amadio-Zaghis Ernesto, Maurerges., 35 Kleinhüningerstr.",0,Amadio,Zaghis,Ernesto,,,Maurerges.,,Kleinhüningerstr.,35,,,,,nachtrag
+basel1910-022-003,basel1910,22,3,,"Anner-Grunauer Elisab., Part., 4 Petersplatz.",0,Anner,Grunauer,Elisab.,,,Part.,,Petersplatz,4,,,,,nachtrag
+basel1910-022-004,basel1910,22,4,,"Artusi-Mengozzi Remo, Handlgr., 31 Petersberg.",0,Artusi,Mengozzi,Remo,,,Handlgr.,,Petersberg,31,,,,,nachtrag
+basel1910-022-005,basel1910,22,5,,"Bäcker-Schnur Frz., Steinschleifer, 40 Maulbeerstr.",0,Bäcker,Schnur,Frz.,,,Steinschleifer,,Maulbeerstr.,40,,,,,nachtrag
+basel1910-022-006,basel1910,22,6,,"Basler Atelierhaus-Gesellschaft, Freiestr. 31, Errichtung und Verwaltung eines Atelierhauses für Künstler.",0,Basler Atelierhaus-Gesellschaft,,,,,Errichtung und Verwaltung eines Atelierhauses für Künstler,,Freiestr.,31,,,,,nachtrag
+basel1910-022-007,basel1910,22,7,,"Basler Kleiderfärberei und chemische Waschanstalt Bayer & Röthlisberger vorm. C. A. Geipel, jetzt Basler Kleiderfärberei und chemische Waschanstalt U. Röthlisberger, vorm. C. A. Geipel, Bachlettenstr. 37/39. Kleiderfärberei und chemische Waschanstalt. E. Ulrich Röthlisberger-Hunziger.",0,"Basler Kleiderfärberei und chemische Waschanstalt U. Röthlisberger, vorm. C. A. Geipel",,,,,Kleiderfärberei und chemische Waschanstalt,,Bachlettenstr.,37/39,,,,,nachtrag am_bild_berichtigt
+basel1910-022-008,basel1910,22,8,,"☎Basler Senf-Fabrik Rudolf Rensch, Mühlenberg. 21. Senffabrikation. E. Rudolf Rensch.",0,Basler Senf-Fabrik Rudolf Rensch,,,,,Senffabrikation,,Mühlenberg,21,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-009,basel1910,22,9,,"Baumann-Ackermann Friedr., jetzt Verwaltungs-Adjunkt.",0,Baumann,Ackermann,Friedr.,,,Verwaltungs-Adjunkt,,,,,,,,nachtrag
+basel1910-022-010,basel1910,22,10,,"Benz-Völter Adolf, Reisender, 1 Birmannsgasse.",0,Benz,Völter,Adolf,,,Reisender,,Birmannsgasse,1,,,,,nachtrag am_bild_berichtigt
+basel1910-022-012,basel1910,22,12,,"Bernauer-Bernauer Theod., Farbarbeiter, 37 Hochbergerstr.",0,Bernauer,Bernauer,Theod.,,,Farbarbeiter,,Hochbergerstr.,37,,,,,nachtrag
+basel1910-022-013,basel1910,22,13,,"Biazzi-Orecchia Abramo, Handlgr., 30 Riehentorstr.",0,Biazzi,Orecchia,Abramo,,,Handlgr.,,Riehentorstr.,30,,,,,nachtrag am_bild_berichtigt
+basel1910-022-014,basel1910,22,14,,"Bloch-Gintzburger Lina, Part., 7 Schützenmattstr.",0,Bloch,Gintzburger,Lina,,,Part.,,Schützenmattstr.,7,,,,,nachtrag
+basel1910-022-015,basel1910,22,15,,"Böhler-Kern Daniel, Maurerges., 5 Klingentalgr.",0,Böhler,Kern,Daniel,,,Maurerges.,,Klingentalgr.,5,,,,,nachtrag
+basel1910-022-016,basel1910,22,16,,"— Maria, Ladentochter, 5 Klingentalgr.",1,Böhler-Kern,Kern,Maria,,,Ladentochter,,Klingentalgr.,5,,,,,nachtrag
+basel1910-022-017,basel1910,22,17,,"Boltz (-Bürgin) Eug., Apotheker, 6 Palmenstr.",0,Boltz,Bürgin,Eug.,,,Apotheker,,Palmenstr.,6,,,,,nachtrag
+basel1910-022-018,basel1910,22,18,,"Braun-Grähling Georg, Weber, 65 Colmarerstr.",0,Braun,Grähling,Georg,,,Weber,,Colmarerstr.,65,,,,,nachtrag
+basel1910-022-019,basel1910,22,19,,"Bruderer-Nagel Edw., Sek.-Lehrer, jetzt 155 Hammerstrasse.",0,Bruderer,Nagel,Edw.,,,Sek.-Lehrer,,Hammerstrasse,155,,,,,nachtrag
+basel1910-022-020,basel1910,22,20,,"Brügger-Buess Karl, Kaufmann, 45 Pfeffingerstr.",0,Brügger,Buess,Karl,,,Kaufmann,,Pfeffingerstr.,45,,,,,nachtrag
+basel1910-022-021,basel1910,22,21,,"Brunner Karl, Bäckermeister, 18 Clarastr.",0,Brunner,,Karl,,,Bäckermeister,,Clarastr.,18,,,,,nachtrag
+basel1910-022-022,basel1910,22,22,,"Bürkle-Meier Wilh., Drechslermeister, 22 Schlettstadterstr. (Werkst.: 60 Türkheimerstr.)",0,Bürkle,Meier,Wilh.,,,Drechslermeister,,Schlettstadterstr.,22,,,,,nachtrag am_bild_berichtigt
+basel1910-022-023,basel1910,22,23,,"Bulacher-Hess Friedr., Photograph, jetzt 78 Laufenstr.",0,Bulacher,Hess,Friedr.,,,Photograph,,Laufenstr.,78,,,,,nachtrag
+basel1910-022-024,basel1910,22,24,,Burckhardt Dr. Hans Rudolf und Burckhardt Dr. Samuel verlegen ihr Advokatur- und Notariatsbureau nach Freiestr. 72.,0,Burckhardt,,Hans Rudolf,Dr.,,Advokatur- und Notariatsbureau,,Freiestr.,72,,,,,nachtrag am_bild_berichtigt
+basel1910-022-074,basel1910,22,74,,Burckhardt Dr. Hans Rudolf und Burckhardt Dr. Samuel verlegen ihr Advokatur- und Notariatsbureau nach Freiestr. 72.,0,Burckhardt,,Samuel,Dr.,,Advokatur- und Notariatsbureau,,Freiestr.,72,,,,,nachtrag am_bild_berichtigt
+basel1910-022-025,basel1910,22,25,,"Burckhardt Dr. jur. Samuel, Wohnung jetzt 7 Albanvorst.",0,Burckhardt,,Samuel,Dr. jur.,,,,Albanvorst.,7,,,,,nachtrag
+basel1910-022-027,basel1910,22,27,,"Canil-Rossi Giov., Hdlgr., 161 Kleinhüningerstr.",0,Canil,Rossi,Giov.,,,Hdlgr.,,Kleinhüningerstr.,161,,,,,nachtrag
+basel1910-022-028,basel1910,22,28,,"Chapellerie Fritz, Clarastr. 12, Hut- und Modewarengeschäft. E. Joh. Fritz-Muser.",0,Chapellerie Fritz,,,,,Hut- und Modewarengeschäft,,Clarastr.,12,,,,,nachtrag
+basel1910-022-030,basel1910,22,30,,Cooperativa Italiana di Consumo Basilea. Italienischer Kunsumverein Basel. Rheing. 17.,0,Cooperativa Italiana di Consumo Basilea,,,,,Italienischer Kunsumverein Basel,,Rheing.,17,,,,,nachtrag am_bild_berichtigt
+basel1910-022-032,basel1910,22,32,,"Crowe & Co., Aeschengr.. 32 Spedition, Vertretung der Great Eastern Railway Company via Harwick und Antwerpen. E. Falkoner Evans Crowe.",0,Crowe & Co.,,,,,"Spedition, Vertretung der Great Eastern Railway Company via Harwick und Antwerpen",,Aeschengr.,32,,,,,nachtrag
+basel1910-022-033,basel1910,22,33,,"Degenhardt-Würtz Karl, Part., 63 Drahtzugstr.",0,Degenhardt,Würtz,Karl,,,Part.,,Drahtzugstr.,63,,,,,nachtrag am_bild_berichtigt
+basel1910-022-034,basel1910,22,34,,"Dürr Dr. phil. Emil, 22 Birsigstr.",0,Dürr,,Emil,Dr. phil.,,,,Birsigstr.,22,,,,,nachtrag
+basel1910-022-035,basel1910,22,35,,"Egenhofer-Reik Rud., Kommis, 5 Clarastr. (Frau: Damenschneiderin).",0,Egenhofer,Reik,Rud.,,,Kommis,,Clarastr.,5,,,,,nachtrag
+basel1910-022-036,basel1910,22,36,,"Eichenberger-Berner Emil, Part., 19 Kembserweg.",0,Eichenberger,Berner,Emil,,,Part.,,Kembserweg,19,,,,,nachtrag
+basel1910-022-037,basel1910,22,37,,"Emter-Madliger Maxim., Gipserges., 24 Rheing.",0,Emter,Madliger,Maxim.,,,Gipserges.,,Rheing.,24,,,,,nachtrag
+basel1910-022-038,basel1910,22,38,,"Ferber-Wagner Emil, Koch, 5 Reichensteinerstr.",0,Ferber,Wagner,Emil,,,Koch,,Reichensteinerstr.,5,,,,,nachtrag
+basel1910-022-039,basel1910,22,39,,"Charles Ferralli, Greifengasse 18, Handel in Quincailleriewaren. E. Charles Ferralli.",0,Charles Ferralli,,,,,Handel in Quincailleriewaren,,Greifengasse,18,,,,,nachtrag
+basel1910-022-040,basel1910,22,40,,"Fleig-Läufer Alb., Buchhalter, 16 Wiesenstr.",0,Fleig,Läufer,Alb.,,,Buchhalter,,Wiesenstr.,16,,,,,nachtrag am_bild_berichtigt
+basel1910-022-043,basel1910,22,43,,"Galletti-Artaria Luigi, Schneidermeister, 29 Marktplatz.",0,Galletti,Artaria,Luigi,,,Schneidermeister,,Marktplatz,29,,,,,nachtrag
+basel1910-022-044,basel1910,22,44,,"Gatti Pasquale, Verwalter, 91 Maulbeerstr.",0,Gatti,,Pasquale,,,Verwalter,,Maulbeerstr.,91,,,,,nachtrag
+basel1910-022-045,basel1910,22,45,,"☎Gigon Dr. Alfred, Arzt, jetzt 3 Spalenvorst.",0,Gigon,,Alfred,Dr.,,Arzt,,Spalenvorst.,3,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-046,basel1910,22,46,,"Gisin Albert, Kommis, 70 Johannsvorst.",0,Gisin,,Albert,,,Kommis,,Johannsvorst.,70,,,,,nachtrag
+basel1910-022-047,basel1910,22,47,,"☎Gebr. Goodbehere, Dornacherstr. 39, Maschinenagentur. E. Eric Goodbehere: Alwyn Goodbehere.",0,Gebr. Goodbehere,,,,,Maschinenagentur,,Dornacherstr.,39,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-048,basel1910,22,48,,"Gräf Heinr., Küchenchef, 48 Rheingasse.",0,Gräf,,Heinr.,,,Küchenchef,,Rheingasse,48,,,,,nachtrag
+basel1910-022-049,basel1910,22,49,,"Grässlin-Gehrig Paulina, Inhaberin einer Divan- und Polstermöbelhdlg., 65 Rheingasse.",0,Grässlin,Gehrig,Paulina,,,Inhaberin einer Divan- und Polstermöbelhdlg.,,Rheingasse,65,,,,,nachtrag am_bild_berichtigt
+basel1910-022-051,basel1910,22,51,,"Dr. Richard Grothe, Spalenring 18, Zeitschriften-Verlag und Annoncen-Expedition. E. Ludwig Lazar Schön. (Hauptgeschäft in Berlin.)",0,Grothe,,Richard,Dr.,,Zeitschriften-Verlag und Annoncen-Expedition,,Spalenring,18,,,,,nachtrag am_bild_berichtigt
+basel1910-022-052,basel1910,22,52,,"Hächler-Wernli Joh., Chauffeur, 5 Stöberstr.",0,Hächler,Wernli,Joh.,,,Chauffeur,,Stöberstr.,5,,,,,nachtrag
+basel1910-022-053,basel1910,22,53,,"☎Hägi-Böhme Emil, Fahrplanverlag, jetzt 73 Aeschenvorst.",0,Hägi,Böhme,Emil,,,Fahrplanverlag,,Aeschenvorst.,73,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-054,basel1910,22,54,,"☎Hartmann H., Fabrik 42 Spalenring.",0,Hartmann,,H.,,,Fabrik,,Spalenring,42,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-055,basel1910,22,55,,"☎Haubensak Ernst, Drogist, 3 Sattelgasse.",0,Haubensak,,Ernst,,,Drogist,,Sattelgasse,3,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-056,basel1910,22,56,,"— Friedr., Kommis, jetzt 2 Sattelgasse.",1,Haubensak,,Friedr.,,,Kommis,,Sattelgasse,2,,,,,nachtrag
+basel1910-022-057,basel1910,22,57,,"☎Friedr. Haubensak, Samenhdlg., jetzt Sattelgasse 2.",0,Haubensak,,Friedr.,,,Samenhdlg.,,Sattelgasse,2,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-058,basel1910,22,58,,"Hausfeldt-Eggert Wilh., Maurerges., 18 Pfeffingerstrasse.",0,Hausfeldt,Eggert,Wilh.,,,Maurerges.,,Pfeffingerstrasse,18,,,,,nachtrag
+basel1910-022-059,basel1910,22,59,,"☎Hedinger Prof. Dr. med. Ernst, Vorsteher der patholog. Anstalt, jetzt 124 Austr.",0,Hedinger,,Ernst,Prof. Dr. med.,,Vorsteher der patholog. Anstalt,,Austr.,124,,1,,,nachtrag am_bild_berichtigt
+basel1910-022-060,basel1910,22,60,,"Hessler-Frank Wwe. Maria, 12 Spalenberg.",0,Hessler,Frank,Maria,,Wwe.,,,Spalenberg,12,,,,,nachtrag
+basel1910-022-061,basel1910,22,61,,"— Julius, Taglöhner, 12 Spalenberg.",1,Hessler-Frank,Frank,Julius,,,Taglöhner,,Spalenberg,12,,,,,nachtrag
+basel1910-022-062,basel1910,22,62,,"Heydrich-Schulze Wolfgang, Rentier, 30 Allschwilerstr.",0,Heydrich,Schulze,Wolfgang,,,Rentier,,Allschwilerstr.,30,,,,,nachtrag
+basel1910-022-064,basel1910,22,64,,"Hofstetter-Gisiger Xaver, 5 Ochsengasse.",0,Hofstetter,Gisiger,Xaver,,,,,Ochsengasse,5,,,,,nachtrag am_bild_berichtigt
+basel1910-022-065,basel1910,22,65,,"H. Huber, jetzt Gerbergasse 66.",0,Huber,,H.,,,,,Gerbergasse,66,,,,,nachtrag am_bild_berichtigt
+basel1910-022-066,basel1910,22,66,,"Hübner-Romin Heinr., Metzgerknecht, 190 Oetlingerstr.",0,Hübner,Romin,Heinr.,,,Metzgerknecht,,Oetlingerstr.,190,,,,,nachtrag
+basel1910-022-067,basel1910,22,67,,"Ihlefeldt Max, Kaufmann, 43 Bruderholzstr.",0,Ihlefeldt,,Max,,,Kaufmann,,Bruderholzstr.,43,,,,,nachtrag
+basel1910-022-069,basel1910,22,69,,"E. Imhoff-Settelen & Sohn, Bruderholzstr. 12, Versicherungsagenturen. Generalagentur der Schweizerischen Unfallversicherungs-Aktiengesellschaft in Winterthur. E. Emil Imhoff-Settelen; Walter Imhoff.",0,E. Imhoff-Settelen & Sohn,,,,,Versicherungsagenturen. Generalagentur der Schweizerischen Unfallversicherungs-Aktiengesellschaft in Winterthur,,Bruderholzstr.,12,,,,,nachtrag
+basel1910-022-072,basel1910,22,72,,Internationale Erfinder-Genossenschaft Domizil jetzt Stadthausgasse 13.,0,Internationale Erfinder-Genossenschaft,,,,,,,Stadthausgasse,13,,,,,nachtrag
+basel1910-022-073,basel1910,22,73,,"☎St. Joseph's Droguerie Emil Freudenreich, jetzt Offenburgerstr. 59.",0,St. Joseph's Droguerie Emil Freudenreich,,,,,,,Offenburgerstr.,59,,1,,,nachtrag am_bild_berichtigt
+basel1910-023-001,basel1910,23,1,,"Juhl-Sulzer Jeppe, Direktor, 60 Steinenring.",0,Juhl,Sulzer,Jeppe,,,Direktor,,Steinenring,60,,,,,nachtrag
+basel1910-023-002,basel1910,23,2,,"Jura-Garage-Automobil-Gesellschaft Basel, Ramjoué & Cie., Delsbergerallee 50, Handel, Garage und Reparaturwerkstätte für Automobile. E. Richard Ramjoué: Emil Grether-Spalinger. P. August Baur-Gfeller.",0,"Jura-Garage-Automobil-Gesellschaft Basel, Ramjoué & Cie.",,,,,"Handel, Garage und Reparaturwerkstätte für Automobile",,Delsbergerallee,50,,,,,nachtrag am_bild_berichtigt
+basel1910-023-004,basel1910,23,4,,"Kaufmann-Hofstetter Emil, Portier, 5 Ochsengasse.",0,Kaufmann,Hofstetter,Emil,,,Portier,,Ochsengasse,5,,,,,nachtrag
+basel1910-023-006,basel1910,23,6,,"Krattiger-Schärges Rud., Coiffeur, jetzt 6 Marktgasse.",0,Krattiger,Schärges,Rud.,,,Coiffeur,,Marktgasse,6,,,,,nachtrag
+basel1910-023-007,basel1910,23,7,,"Künzle Albert, Tagl., 25 Schauenburgerstr.",0,Künzle,,Albert,,,Tagl.,,Schauenburgerstr.,25,,,,,nachtrag
+basel1910-023-008,basel1910,23,8,,"— -Sommerhalder Viktor, Handlgr., 25 Schauenburgerstr.",1,Künzle,Sommerhalder,Viktor,,,Handlgr.,,Schauenburgerstr.,25,,,,,nachtrag am_bild_berichtigt
+basel1910-023-010,basel1910,23,10,,Laubi Eduard jetzt Adjunkt II der Spitaldirektion.,0,Laubi,,Eduard,,,Adjunkt II der Spitaldirektion,,,,,,,,nachtrag
+basel1910-023-011,basel1910,23,11,,"Lenggenhager-Schlup Emil, Farbarbeiter, 17 Rebg.",0,Lenggenhager,Schlup,Emil,,,Farbarbeiter,,Rebg.,17,,,,,nachtrag
+basel1910-023-012,basel1910,23,12,,Levy-Kummer Oskar jetzt Direktor.,0,Levy,Kummer,Oskar,,,Direktor,,,,,,,,nachtrag
+basel1910-023-013,basel1910,23,13,,"H. Lüdin & Co., Nachfolger von Fleiner Sohn, Kohlenberg 29, Handel in Rohseide. E. Heinrich Lüdin. K. P. Fritz Huber; Jak. Matter.",0,H. Lüdin & Co.,,,,,Handel in Rohseide,,Kohlenberg,29,,,,,nachtrag
+basel1910-023-015,basel1910,23,15,,"Mahler-Brunner Gottfr., Vergoldermeister, jetzt 3 Blumenrain.",0,Mahler,Brunner,Gottfr.,,,Vergoldermeister,,Blumenrain,3,,,,,nachtrag
+basel1910-023-016,basel1910,23,16,,"Marzohl-Schumann Xaver, Kaufmann, 12 Rheinländerstr.",0,Marzohl,Schumann,Xaver,,,Kaufmann,,Rheinländerstr.,12,,,,,nachtrag am_bild_berichtigt
+basel1910-023-017,basel1910,23,17,,"☎F. X. Marzohl, Rheinländerstr. 12, Vertretung der Firma Bücher-Fabrik Zürich Paul Carpentier & Söhne in Zürich für Geschäftsbücher aller Art. E. Franz Xaver Marzohl.",0,Marzohl,,F. X.,,,Vertretung der Firma Bücher-Fabrik Zürich Paul Carpentier & Söhne in Zürich für Geschäftsbücher aller Art,,Rheinländerstr.,12,,1,,,nachtrag am_bild_berichtigt
+basel1910-023-018,basel1910,23,18,,"Meichler Dilger Wwe. Maria, Inhaberin einer Maschinenstrickerei, 163 Claragraben.",0,Meichler,Dilger,Maria,,Wwe.,Inhaberin einer Maschinenstrickerei,,Claragraben,163,,,,,nachtrag am_bild_berichtigt
+basel1910-023-019,basel1910,23,19,,"☎Mezger Karl, 31 Bahnhofstr., jetzt Konditor.",0,Mezger,,Karl,,,Konditor,,Bahnhofstr.,31,,1,,,nachtrag
+basel1910-023-020,basel1910,23,20,,"Müller-Kanne, Gasstr. 33, Bau- u. Möbelschreinerei, Glaserei. E. Heinrich Müller-Kanne.",0,Müller,Kanne,,,,"Bau- u. Möbelschreinerei, Glaserei",,Gasstr.,33,,,,,nachtrag am_bild_berichtigt
+basel1910-023-021,basel1910,23,21,,"Nebiker-Thalmann Fritz, Wirt, 38 Sternengässl.",0,Nebiker,Thalmann,Fritz,,,Wirt,,Sternengässl.,38,,,,,nachtrag
+basel1910-023-022,basel1910,23,22,,J. E. Parisot Domizil jetzt Güterstr. 108.,0,Parisot,,J. E.,,,,,Güterstr.,108,,,,,nachtrag
+basel1910-023-023,basel1910,23,23,,"☎Patria, Schweizerische Lebensversicherungs-Gesellschaft auf Gegenseitigkeit, vorm. Schweizerische Sterbe- und Alterskasse. Kaufhausgasse 5.",0,"Patria, Schweizerische Lebensversicherungs-Gesellschaft auf Gegenseitigkeit",,,,,,,Kaufhausgasse,5,,1,,,nachtrag
+basel1910-023-024,basel1910,23,24,,"Peters Rud., bad. Maschinening., 30 Mörsbergerstr.",0,Peters,,Rud.,,,bad. Maschinening.,,Mörsbergerstr.,30,,,,,nachtrag
+basel1910-023-025,basel1910,23,25,,"☎Th. Renz & Cie., jetzt Steinenvorst. 47.",0,Th. Renz & Cie.,,,,,,,Steinenvorst.,47,,1,,,nachtrag
+basel1910-023-026,basel1910,23,26,,"Richartz Alb., Kaufm., 101 Vogesenstr. (Dom.).",0,Richartz,,Alb.,,,Kaufm.,,Vogesenstr.,101,,,,,nachtrag
+basel1910-023-027,basel1910,23,27,,"Riggenbach Dr. Lucas, Advokat, Bureau jetzt 107 Freiestr.",0,Riggenbach,,Lucas,Dr.,,Advokat,,Freiestr.,107,,,,,nachtrag
+basel1910-023-028,basel1910,23,28,,"Scheurer-Zahler Rob., Zollbeamter, 19 Liesbergerstrasse.",0,Scheurer,Zahler,Rob.,,,Zollbeamter,,Liesbergerstrasse,19,,,,,nachtrag
+basel1910-023-029,basel1910,23,29,,"Schreiber-Veraguth Ernst, jetzt 12 Jungstr.",0,Schreiber,Veraguth,Ernst,,,,,Jungstr.,12,,,,,nachtrag
+basel1910-023-030,basel1910,23,30,,"Schweizer-Strübin Rud., Ingenieur, 87 Freiestr.",0,Schweizer,Strübin,Rud.,,,Ingenieur,,Freiestr.,87,,,,,nachtrag
+basel1910-023-031,basel1910,23,31,,"R. L. Schweizer, Freiestr. 87, Ingenieur, technisches Bureau und Vertretungen. E. Rudolf Ludwig Schweizer.",0,Schweizer,,R. L.,,,"Ingenieur, technisches Bureau und Vertretungen",,Freiestr.,87,,,,,nachtrag
+basel1910-023-034,basel1910,23,34,,"Socin Dr. Aug., Advokat, Bureau jetzt 107 Freiestr.",0,Socin,,Aug.,Dr.,,Advokat,,Freiestr.,107,,,,,nachtrag
+basel1910-023-035,basel1910,23,35,,L. Sommer jetzt Rotbergerstr. 29.,0,Sommer,,L.,,,,,Rotbergerstr.,29,,,,,nachtrag
+basel1910-023-037,basel1910,23,37,,"Stöcklin-Edelmeyer Karl, jetzt Postdienstchef.",0,Stöcklin,Edelmeyer,Karl,,,Postdienstchef,,,,,,,,nachtrag
+basel1910-023-038,basel1910,23,38,,"Stückelberg Dr. Alfred, Advokat, Bureau jetzt 107 Freiestr.",0,Stückelberg,,Alfred,Dr.,,Advokat,,Freiestr.,107,,,,,nachtrag
+basel1910-023-039,basel1910,23,39,,"Thoma-Kirner Ad., Bürstenmachermeister, Werkstatt und Laden 12 Leonhardsstr.",0,Thoma,Kirner,Ad.,,,Bürstenmachermeister,,Leonhardsstr.,12,,,,,nachtrag am_bild_berichtigt
+basel1910-023-040,basel1910,23,40,,"Trautwein Wilh., Bäckermeister, 123 Feldbergstr.",0,Trautwein,,Wilh.,,,Bäckermeister,,Feldbergstr.,123,,,,,nachtrag
+basel1910-023-041,basel1910,23,41,,"Verein vom blauen Kreuz Sektion II in Basel. Hammerstrasse 56, Bekämpfung der Trunksucht und der modernen Trinksitten.",0,Verein vom blauen Kreuz Sektion II in Basel,,,,,Bekämpfung der Trunksucht und der modernen Trinksitten,,Hammerstrasse,56,,,,,nachtrag am_bild_berichtigt
+basel1910-023-042,basel1910,23,42,,"Weigl-Böhler Ludw., Damenschneider, jetzt 20 Theaterstr.",0,Weigl,Böhler,Ludw.,,,Damenschneider,,Theaterstr.,20,,,,,nachtrag
+basel1910-023-043,basel1910,23,43,Telephon (☎) haben ferner:,"☎Bäumle-Hummel Alfr., Agent, 14 Leonhardsberg.",0,Bäumle,Hummel,Alfr.,,,Agent,,Leonhardsberg,14,,1,,,nachtrag am_bild_berichtigt
+basel1910-023-044,basel1910,23,44,Telephon (☎) haben ferner:,"☎Basler Volksbuchhandlung Aug. Kostomay, Spalenberg 18.",0,Basler Volksbuchhandlung Aug. Kostomay,,,,,,,Spalenberg,18,,1,,,nachtrag
+basel1910-023-045,basel1910,23,45,Telephon (☎) haben ferner:,"☎Fabbrica Italiana di Calzature Piatti, Freiestr. 17.",0,Fabbrica Italiana di Calzature Piatti,,,,,,,Freiestr.,17,,1,,,nachtrag
+basel1910-023-046,basel1910,23,46,Telephon (☎) haben ferner:,"☎Graphische Anstalt Basel W. Ulrich, Steinengr. 29.",0,Graphische Anstalt Basel W. Ulrich,,,,,,,Steinengr.,29,,1,,,nachtrag
+basel1910-023-047,basel1910,23,47,Telephon (☎) haben ferner:,"☎Knoll & Stöcklin, Gundeldingerstr. 207.",0,Knoll & Stöcklin,,,,,,,Gundeldingerstr.,207,,1,,,nachtrag

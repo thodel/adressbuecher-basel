@@ -21490,7 +21490,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1888-einwohner-319-E064,1888,319,einwohner,,,person,,1,Wieland,1,Gemuseus,,Emil,,,,Kfm.,,,1,,Gellertstr.,6,neu,,,,qwen3.8-27b,high,,"— -Gemuseus Emil, Kfm., 6 Gellertstr."
 1888-einwohner-319-E065,1888,319,einwohner,,,person,,1,Wieland,1,,,Julie,,,,Part.,,,1,,Mühlenberg,20/22,neu,,,,qwen3.8-27b,high,,"— Julie, Part., 20/22 Mühlenberg."
 1888-einwohner-319-E066,1888,319,einwohner,,,person,,1,Wieland,1,,,Karl,,,,stud. jur.,,,1,,Gellertstr.,6,neu,,,,qwen3.8-27b,high,,"— Karl, stud. jur., 6 Gellertstr."
-1888-einwohner-319-E067,1888,319,einwohner,,,person,,1,Wieland,1,Oberst,,Heinr.,Oberst,,,eidg. Kreisinstruktor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Oberst Heinr., eidg. Kreisinstruktor, 13 Kanoneng."
+1888-einwohner-319-E067,1888,319,einwohner,,,person,,1,Wieland,1,,,Heinr.,Oberst,,,eidg. Kreisinstruktor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,,"— Oberst Heinr., eidg. Kreisinstruktor, 13 Kanoneng."
 1888-einwohner-319-E068,1888,319,einwohner,,,person,,1,Wieland,1,Schweizer,,Willibald,,,,Schreinermstr.,,,1,,Johannvorst.,13,neu,,,,qwen3.8-27b,high,,"— -Schweizer Willibald, Schreiner mstr., 13 Johannvorst."
 1888-einwohner-320-E001,1888,320,einwohner,,,person,,,Wiendl,,Lädermann,,Jos.,,,,Schuhmacherges.,,,1,,Mittlerestr.,59,neu,,,,qwen3.8-27b,high,,"Wiendl-Lädermann Jos., Schuhmacherges., 59 Mittlere str."
 1888-einwohner-320-E002,1888,320,einwohner,,,person,,,Wiesemann,,Tscheulin,,Wilh.,,,,Schneiderges.,,,1,,Gerbergässl.,14,neu,,,,qwen3.8-27b,high,,"Wiesemann-Tscheulin Wilh., Schneiderges., 14 Gerbergässl."

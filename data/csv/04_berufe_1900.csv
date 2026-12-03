@@ -1957,7 +1957,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1900-berufe-564-E022,1900,564,berufe,,,person,,1,Glocker,1,,,Mathäus,,,,,,,1,,Hiltalingerstr. KH.,83,neu,,,Fuhrhalter,qwen3.8-27b,high,,"— Mathäus, 83 Hiltalingerstr. KH."
 1900-berufe-564-E023,1900,564,berufe,,,person,,,Grässlin,,Keller,,J.,,,,,,,1,,Hammerstr.,164,neu,,,Fuhrhalter,qwen3.8-27b,high,,Grässlin-Keller J. 164 Hammerstr.
 1900-berufe-564-E024,1900,564,berufe,,,person,,,Greiner,,Fruttiger,,Reinh.,,,,,,,1,,Isteinerstr.,204,neu,,,Fuhrhalter,qwen3.8-27b,high,,"Greiner-Fruttiger Reinh., 204 Isteinerstr."
-1900-berufe-564-E025,1900,564,berufe,,,person,,1,Greiner,1,Jost,,Georg,,,,,,,1,,Riehenstr.,159,neu,,,Fuhrhalter,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Jost Georg, 159 Riehenstr."
+1900-berufe-564-E025,1900,564,berufe,,,person,,1,Greiner,1,Fruttiger,,Jost Georg,,,,,,,1,,Riehenstr.,159,neu,,,Fuhrhalter,qwen3.8-27b,high,,"— Jost Georg, 159 Riehenstr."
 1900-berufe-564-E026,1900,564,berufe,,,person,,,Grüninger,,Buser,,Fr. Rud.,,,,,,,1,,Hammerstr.,158,neu,,,Fuhrhalter,qwen3.8-27b,high,,"Grüninger-Buser Fr. Rud., 158 Hammerstr."
 1900-berufe-564-E027,1900,564,berufe,,,person,,,Haller,,Willig,,Joh.,,,,,,,1,,Güterstr.,97,neu,,,Fuhrhalter,qwen3.8-27b,high,,"Haller-Willig Joh., 97 Güterstr."
 1900-berufe-564-E028,1900,564,berufe,,,person,,,Hefele,,Clatt,,Jak.,,,,,,,1,,Hegenheimerstr.,135,neu,,,Fuhrhalter,qwen3.8-27b,high,,"Hefele-Clatt Jak., 135 Hegenheimerstr."

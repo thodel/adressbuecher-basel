@@ -10570,7 +10570,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1883-einwohner-179-E024,1883,179,einwohner,,,person,,1,Meyer,1,,,Jean Charles,,,,Photographiegeh.,,,1,,Grenzacherstr.,4,neu,,,,qwen3.8-27b,high,,"— Jean Charles, Photographiegeh., 4 Grenzach erstr."
 1883-einwohner-179-E025,1883,179,einwohner,,,person,,1,Meyer,1,Jenny,,Wilh.,,,,Schachtelmacher,Jenny,,1,,Vogesenstr.,34,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Jenny Wilh., Schachtelmacher, 34 Vogesenstr."
 1883-einwohner-179-E026,1883,179,einwohner,,,person,,1,Meyer,1,,,Jos.,,,,Bauzeichner,,,1,,Amerbachstr.,73,neu,,,,qwen3.8-27b,high,,"— Jos., Bauzeichner, 73 Amerbachstr."
-1883-einwohner-179-E027,1883,179,einwohner,,,person,,1,Meyer,1,Jost,,Andr.,,,,Zimmerges.,Jost,,1,,Mattweg,42,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Jost Andr., Zimmerges., 42 Mattweg."
+1883-einwohner-179-E027,1883,179,einwohner,,,person,,1,Meyer,1,,,Andr.,,,,Zimmerges.,Jost,,1,,Mattweg,42,neu,,,,qwen3.8-27b,high,,"— Jost Andr., Zimmerges., 42 Mattweg."
 1883-einwohner-179-E028,1883,179,einwohner,,,person,,1,Meyer,1,Ischer,,Frz. Frdr.,,,,Zimmerges.,Ischer,,1,,Isteinerstr.,202/204,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Ischer Frz. Frdr., Zimmerges., 202/204 Isteinerstr."
 1883-einwohner-179-E029,1883,179,einwohner,,,person,,1,Meyer,1,Kaiser,,A. M.,,,,Speziererin,Kaiser,,1,,Lindenberg.,7,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Kaiser A. M., Speziererin, 7 Linden berg."
 1883-einwohner-179-E030,1883,179,einwohner,,,person,,1,Meyer,1,Kappeler,,A. M.,,Wwe.,,Taglöhnerin,Kappeler,,1,,Hammerstr.,24,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Kappeler Wwe. A. M., Taglöhnerin, 24 Hammerstr."

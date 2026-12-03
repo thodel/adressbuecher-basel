@@ -19277,7 +19277,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1885-einwohner-303-E021,1885,303,einwohner,,,person,,1,Wieland,1,,,Emilie,,,,Part.,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,,"— Emilie, Part., 13 Kanoneng."
 1885-einwohner-303-E022,1885,303,einwohner,,,person,,1,Wieland,1,Gemuseus,,Emil Heinrich,,,,Kfm.,,,1,,Gellertstr.,6,neu,,,,qwen3.8-27b,high,,"— -Gemuseus Emil Heinrich, Kfm., 6 Gellertstr."
 1885-einwohner-303-E023,1885,303,einwohner,,,person,,1,Wieland,1,,,Julie,,,,Part.,,,1,,Mühlenbg.,20/22,neu,,,,qwen3.8-27b,high,,"— Julie, Part., 20/22 Mühlenbg."
-1885-einwohner-303-E024,1885,303,einwohner,,,person,,1,Wieland,1,Oberst,,Heinr.,Oberst,,,eidg. Kreisinstructor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Oberst Heinr., eidg. Kreisinstructor, 13 Kanoneng."
+1885-einwohner-303-E024,1885,303,einwohner,,,person,,1,Wieland,1,,,Heinr.,Oberst,,,eidg. Kreisinstructor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,,"— Oberst Heinr., eidg. Kreisinstructor, 13 Kanoneng."
 1885-einwohner-303-E025,1885,303,einwohner,,,person,,1,Wieland,1,Pauly,,Anna,,Wwe.,,Rentiere,,,1,,Leimenstr.,46,neu,,,,qwen3.8-27b,high,,"— -Pauly Wwe. Anna, Rentiere, 46 Leimenstr."
 1885-einwohner-303-E026,1885,303,einwohner,,,person,,1,Wieland,1,Schweizer,,Willibald,,,,Schreinermstr.,,,1,,Johannvorst.,59,neu,,,,qwen3.8-27b,high,,"— -Schweizer Willibald, Schreiner mstr., 59 Johannvorst."
 1885-einwohner-303-E027,1885,303,einwohner,,,person,,,Wiendl,,Lädermann,,Jos.,,,,Schuhmacherges.,,,1,,Mittlerestr.,37,neu,,,,qwen3.8-27b,high,,"Wiendl-Lädermann Jos., Schuhmacher ges., 37 Mittlere str."

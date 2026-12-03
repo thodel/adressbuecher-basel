@@ -10598,7 +10598,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1903-einwohner-169-E005,1903,169,einwohner,,,person,,1,Gisin,1,,,Ida,,,,Schneiderin,,,1,,Dornacherstr.,139,neu,,,,qwen3.8-27b,high,,"— Ida, Schneiderin, 139 Dornacherstr."
 1903-einwohner-169-E006,1903,169,einwohner,,,person,,1,Gisin,1,,,Joh.,,,,Fbkarb.,,,1,,Müllheimerstr.,58,neu,,,,qwen3.8-27b,high,,"— Joh., Fbkarb., 58 Müllheimerstr."
 1903-einwohner-169-E007,1903,169,einwohner,,,person,,1,Gisin,1,,,Joh. Jak.,,,,Dessinateur,,,1,,Homburgerstr.,11,neu,,,,qwen3.8-27b,high,,"— Joh. Jak., Dessinateur, 11 Homburgerstr."
-1903-einwohner-169-E008,1903,169,einwohner,,,person,,1,Gisin,1,Jost,,G. K.,,,,Schreinerges.,,,1,,Sperrstr.,6,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Jost G. K., Schreiner ges., 6 Sperrstr."
+1903-einwohner-169-E008,1903,169,einwohner,,,person,,1,Gisin,1,,,Jost G. K.,,,,Schreinerges.,,,1,,Sperrstr.,6,neu,,,,qwen3.8-27b,high,,"— Jost G. K., Schreiner ges., 6 Sperrstr."
 1903-einwohner-169-E009,1903,169,einwohner,,,person,,1,Gisin,1,Kaiser,,Joh. Gottl.,,,,Farbarb.,,,1,,Amerbachstr.,45,neu,,,,qwen3.8-27b,high,,"— -Kaiser Joh. Gottl., Farbarb., 45 Amerbachstr."
 1903-einwohner-169-E010,1903,169,einwohner,,,person,,1,Gisin,1,,,Karl,,,,Ausl.,,,1,,Oetlingerstr.,19,neu,,,,qwen3.8-27b,high,,"— Karl, Ausl., 19 Oetlingerstr."
 1903-einwohner-169-E011,1903,169,einwohner,,,person,,1,Gisin,1,Leuenberger,,Joh.,,,,Nachtw.,,,1,,Spalenv.,29,neu,,,,qwen3.8-27b,high,,"— -Leuenberger Joh., Nachtw., 29 Spalenv."

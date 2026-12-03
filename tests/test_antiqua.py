@@ -174,5 +174,30 @@ class Bereiche(unittest.TestCase):
                 self.assertFalse([p for p in range(last - 12, last + 1) if any(start.search(h) for h in heads[p])])
 
 
+class Nachtraege(unittest.TestCase):
+    """Nachträge 1910 (Bild 22/23), am Seitenbild geprüft: nachtrag.csv ersetzt die Lesung dieser Seiten."""
+
+    def test_nachtrag_ersetzt_die_lesung(self):
+        rows = [r for r in A.read("1910") if r["page"] in ("22", "23")]
+        self.assertEqual(len(rows), 103)
+        self.assertTrue(all("nachtrag" in r["qa_flags"] for r in rows))
+        texts = " ".join(r["text"] for r in rows)
+        self.assertIn("Fleig-Läufer Alb.", texts)
+        self.assertNotIn("erloschen", texts)
+        self.assertNotIn("Bolliger", texts)                      # Bankrat der Kantonalbank, gleiche Seite
+        self.assertEqual({A.section_of("1910", p) for p in (22, 23, 26)}, {"einwohner"})
+        self.assertEqual({A.section_of("1910", p) for p in (24, 25)}, {""})
+
+
+class VornameOderAllianz(unittest.TestCase):
+    """«— Walter Emil» ist ein Vorname, obwohl Walter fünfmal häufiger Familienname ist (230 zu 1156 in den Bänden bis 1910)."""
+
+    def test_grenze(self):
+        lex = A.Lexicon({})
+        lex.first.update({"Walter": 230, "Emil": 900, "Jacob": 900, "Gürtler": 3})
+        lex.last.update({"Walter": 1156, "Gürtler": 943})
+        self.assertFalse(lex.is_alliance("Walter", "Emil"))
+        self.assertTrue(lex.is_alliance("Gürtler", "Jacob"))
+
 if __name__ == "__main__":
     unittest.main()

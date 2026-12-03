@@ -21138,7 +21138,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1886-einwohner-317-E053,1886,317,einwohner,,,person,,1,Wieland,1,,,Emilie,,,,Part.,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,,"— Emilie, Part., 13 Kanoneng."
 1886-einwohner-317-E054,1886,317,einwohner,,,person,,1,Wieland,1,Gemuseus,,E. H.,,,,Kfm.,,,1,,Gellertstr.,6,neu,,,,qwen3.8-27b,high,,"— -Gemuseus E. H., Kfm., 6 Gellertstr."
 1886-einwohner-317-E055,1886,317,einwohner,,,person,,1,Wieland,1,,,Julie,,,,Part.,,,1,,Mühlenberg,20/22,neu,,,,qwen3.8-27b,high,,"— Julie, Part., 20/22 Mühlenberg."
-1886-einwohner-317-E056,1886,317,einwohner,,,person,,1,Wieland,1,Oberst,,Heinr.,Oberst,,,eidg. Kreis instructor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,Allianzname ohne Bindestrich,"— Oberst Heinr., eidg. Kreis instructor, 13 Kanoneng."
+1886-einwohner-317-E056,1886,317,einwohner,,,person,,1,Wieland,1,,,Heinr.,Oberst,,,eidg. Kreis instructor,,,1,,Kanoneng.,13,neu,,,,qwen3.8-27b,high,,"— Oberst Heinr., eidg. Kreis instructor, 13 Kanoneng."
 1886-einwohner-317-E057,1886,317,einwohner,,,person,,1,Wieland,1,Pauly,,A.,,Wwe.,,Rent.,,,1,,Leimenstr.,46,neu,,,,qwen3.8-27b,high,,"— -Pauly Wwe. A., Rent., 46 Leimenstr."
 1886-einwohner-317-E058,1886,317,einwohner,,,person,,1,Wieland,1,Schweizer,,W.,,,,Schreinermstr.,,,1,,Johannvorst.,13,neu,,,,qwen3.8-27b,high,,"— -Schweizer W., Schreiner mstr., 13 Johannvorst."
 1886-einwohner-317-E059,1886,317,einwohner,,,person,,,Wiendl,,Lädermann,,Jos.,,,,Schuhmacherges.,,,1,,Mittlerestr.,59,neu,,,,qwen3.8-27b,high,,"Wiendl-Lädermann Jos., Schuhmacher ges., 59 Mittlere str."

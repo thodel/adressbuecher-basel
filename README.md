@@ -44,7 +44,10 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4500 Einträge ohne Rubrik. Berichtigt;
   die Titelseite ist in allen Bänden am Bild geprüft (`tests/test_antiqua.py`). Die `entry_id` dieser Einträge heisst jetzt `…-berufe-…`.
 - **Nachträge und fehlende Seiten 1908–1910:** Einzelne Seiten blieben ohne vollständige Lesung und kommen mit der Nachlese, ebenso
-  die Nachträge 1909 (Bild 702/703). Die Nachträge 1910 (Bild 22/23, vor dem Verzeichnis) sind nicht übernommen.
+  die Nachträge 1909 (Bild 702/703). Die Nachträge 1910 (Bild 22/23, «Nachträge und Aenderungen während
+  des Druckes») stehen seit 03.12.2026 in `data/qwen/1910/nachtrag.csv`: 103 Einträge, jede Zeile am Seitenbild geprüft und wo nötig
+  berichtigt (`residual` nennt «nachtrag»). Wer umgezogen ist, steht darum 1910 zweimal, mit alter und neuer Adresse. Meldungen ohne
+  Adresse («ist erloschen», Prokura) und der Bankrat der Kantonalbank auf Bild 23 fehlen.
 
 | Band | Einwohner und Firmen | Berufsregister | Ziehung 1 | Ziehung 2 |
 |---|---|---|---|---|
@@ -77,7 +80,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 | 1907 | 42502 | 7988 | 18/20 |  |
 | 1908 | 44129 | 8130 | 33/40 |  |
 | 1909 | 45118 | 8422 | 32/39 |  |
-| 1910 | 45838 | 8436 | 34/40 |  |
+| 1910 | 45941 | 8436 | 34/40 |  |
 
 Neuen Band übernehmen: Lesung nach `data/qwen/<Jahr>/`, Bereiche in `sections.csv`, `python3 scripts/04_antiqua.py`, Stichprobe,
 Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die übrigen Bände (`korrektur/data/*.json.gz`) beim Wählen.

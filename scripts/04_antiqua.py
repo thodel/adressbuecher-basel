@@ -24,6 +24,8 @@ Was gegenüber der Lesung geändert wird (die gelesene Zeile bleibt unverändert
 - Im Berufsregister steht die Rubrik nur in `heading`; die Lesung kopierte sie teils in den Beruf.
 - Firmen («Aug. Engisch & Cie.»): ganzer Firmenname als Familienname, Vorname davor; «E. …» (Eigenthümer) macht den Eintrag
   zur Firma. «Sohn», «Vater», «Wwe.» im Vornamen kommen in relation bzw. civil_status.
+- Nachträge («Nachträge und Aenderungen während des Druckes», 1910 Bild 22/23): data/qwen/<Jahr>/nachtrag.csv, jede Zeile am
+  Seitenbild geprüft und wo nötig berichtigt; `residual` nennt «nachtrag». Meldungen ohne Adresse (Firma erloschen, Prokura) fehlen.
 - Querverweise («siehe …») und Zeilen ohne Namen fallen weg.
 """
 from __future__ import annotations
@@ -227,7 +229,7 @@ class Lexicon:
 
     def is_alliance(self, word: str, nxt: str) -> bool:
         """«Gürtler» in «— Gürtler Jacob»: in den Bänden Familienname, nicht Vorname, und vor einem Vornamen."""
-        return ("." not in word and self.last[word] >= 5 and self.last[word] > 5 * self.first[word]
+        return ("." not in word and self.last[word] >= 5 and self.last[word] > 8 * self.first[word]
                 and (self.first[nxt] > 20 or nxt in ("Wwe.", "Frau", "Frl.", "Dr.")))
 
 
@@ -429,6 +431,12 @@ def read(vol: str) -> list[dict]:
     """Zeilen eines Bandes; im Berufsregister gilt die letzte Rubrik einer Seite weiter, bis die nächste Seite eine nennt."""
     with gzip.open(SRC / vol / "entries.csv.gz", "rt", encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
+    extra = SRC / vol / "nachtrag.csv"           # am Bild geprüfte Nachträge; ersetzen die Lesung dieser Seiten
+    if extra.exists():
+        with extra.open(encoding="utf-8") as fh:
+            new = list(csv.DictReader(fh))
+        pages = {r["page"] for r in new}
+        rows = sorted(new + [r for r in rows if r["page"] not in pages], key=lambda r: int(r["page"]))
     last = ""
     for r in rows:
         if section_of(vol, int(r["page"])) == "berufe":
