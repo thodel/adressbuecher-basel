@@ -41,7 +41,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   also nicht vollständig. Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
   Bände» (`81_baende.py`) gibt es nur für 1841–1862.
 - **Grenze zum Berufsregister:** In 15 Bänden (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907) zählten bis 03.12.2026 die
-  ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4700 Einträge ohne Rubrik. Berichtigt;
+  ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4500 Einträge ohne Rubrik. Berichtigt;
   die Titelseite ist in allen Bänden am Bild geprüft (`tests/test_antiqua.py`). Die `entry_id` dieser Einträge heisst jetzt `…-berufe-…`.
 - **Nachträge und fehlende Seiten 1908–1910:** Einzelne Seiten blieben ohne vollständige Lesung und kommen mit der Nachlese, ebenso
   die Nachträge 1909 (Bild 702/703). Die Nachträge 1910 (Bild 22/23, vor dem Verzeichnis) sind nicht übernommen.
