@@ -357,7 +357,7 @@ nr,ziehung,seed,volume,entry_id,bild,text,voll_korrekt,fehler,bemerkung
 356,1 (vor der letzten Korrektur der Feldregeln),basel-1898-2,1898,1898-einwohner-205-E016,205,"— -Krespach Leon, Seidenfärberges., 17 Wasserstr.",ja,,
 357,1 (vor der letzten Korrektur der Feldregeln),basel-1898-2,1898,1898-einwohner-358-E066,358,"— -Feremutsch Jos., Kfm., 8 Winkelriedpl.",ja,,
 358,1 (vor der letzten Korrektur der Feldregeln),basel-1898-2,1898,1898-einwohner-115-E022,115,"Fischbacher-Kuhn Friedr., Bahnangestellter, 10 Kannenfeldstr.",ja,,
-359,1 (vor der letzten Korrektur der Feldregeln),basel-1898-2,1898,1898-einwohner-486-E052,486,"Lindenmeyer Rud., 33 Feldbergstr.",ja,,"Rubrik leer, Rubriküberschrift im Ausschnitt nicht sichtbar; gedruckte Zeile richtig"
+359,1 (vor der letzten Korrektur der Feldregeln),basel-1898-2,1898,1898-berufe-486-E052,486,"Lindenmeyer Rud., 33 Feldbergstr.",ja,,"Rubrik leer, Rubriküberschrift im Ausschnitt nicht sichtbar; gedruckte Zeile richtig"
 360,1 (vor der letzten Korrektur der Feldregeln),basel-1898-2,1898,1898-berufe-488-E028,488,"Bernheim M., 29 Holbeinstr.",ja,,
 361,1 (vor der letzten Korrektur der Feldregeln),basel-1899-2,1899,1899-einwohner-291-E059,291,"— -Thommen Wwe. Maria, 63 Rheing.",ja,,
 362,1 (vor der letzten Korrektur der Feldregeln),basel-1899-2,1899,1899-einwohner-343-E030,343,"— Gottfr., Polizeim., 3 Leonhardskirchpl.",ja,,
@@ -462,7 +462,7 @@ nr,ziehung,seed,volume,entry_id,bild,text,voll_korrekt,fehler,bemerkung
 461,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-einwohner-395-E021,395,"Porret-Berset Ed., Schreiner ges., 26 Hegenheimerstr.",ja,,
 462,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-einwohner-342-E031,342,"‡— -Bischoff Wwe. Emilie, Rent., 9 Gellertstr. (Bureau: 102 Albanvorst.)",ja,,
 463,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-einwohner-281-E069,281,"— -Neeser Wilh., Parquetier, 36 Leueng.",ja,,
-464,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-einwohner-610-E073,610,"— Lämmlin F., 154 Glaragr.",ja,,"«Glaragr.» steht so im Druck (Druckfehler für Claragr.). Rubrik leer, obwohl die Seite zum Branchenverzeichnis gehört; im Ausschnitt ist keine Rubrik sichtbar"
+464,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-berufe-610-E073,610,"— Lämmlin F., 154 Glaragr.",ja,,"«Glaragr.» steht so im Druck (Druckfehler für Claragr.). Rubrik leer, obwohl die Seite zum Branchenverzeichnis gehört; im Ausschnitt ist keine Rubrik sichtbar"
 465,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-einwohner-039-E051,39,"Becker-Ammacher Gottl., Schneiderges., 8 Gerbergässl.",ja,,
 466,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-einwohner-589-E045,589,"Zach-Triebler Paul, Grenzaufs., 42 Colmarerstr.",ja,,
 467,1 (vor der letzten Korrektur der Feldregeln),basel-1904-2,1904,1904-einwohner-511-E068,511,"— -Hägler Joh., Tr.-Wagenw., 10 Breisacherstr.",ja,,
@@ -533,7 +533,7 @@ nr,ziehung,seed,volume,entry_id,bild,text,voll_korrekt,fehler,bemerkung
 532,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-einwohner-267-E028,267,"— -Rieder Ottm., Steinh.-Mstr., 151 Bahnhofstr.",ja,,
 533,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-einwohner-419-E041,419,"— -Wiesenfad Jos., Farbarb., 106 Hammerstr.",ja,,
 534,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-einwohner-088-E035,88,"— -Kleiner Wilh., Kaminfegerges., 26 Nadelberg.",ja,,
-535,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-einwohner-649-E041,649,"Maillat-Biedermann Fr., 11 Solothurnerstr.",ja,,"Rubrik leer, obwohl die Seite zum Branchenverzeichnis gehört; im Ausschnitt ist keine Rubrik sichtbar"
+535,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-berufe-649-E041,649,"Maillat-Biedermann Fr., 11 Solothurnerstr.",ja,,"Rubrik leer, obwohl die Seite zum Branchenverzeichnis gehört; im Ausschnitt ist keine Rubrik sichtbar"
 536,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-einwohner-133-E031,133,"— -Beyeler Joh., Strassenarb., 18 Farnsburgerstr.",ja,,
 537,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-einwohner-403-E008,403,"Chr. Niethammer, Spalenbg. 47, Spizerei-handlg. E. Christian Albrecht Niethammer.",nein,Lesung,"Druck «Spezereihandlg.», gelesen «Spizereihandlg.»"
 538,1 (vor der letzten Korrektur der Feldregeln),basel-1907-2,1907,1907-berufe-672-E029,672,"Lappe E., 33 Schneiderg.",ja,,

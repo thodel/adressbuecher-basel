@@ -2,7 +2,10 @@
 
     python3 -m unittest discover -s tests
 """
+import csv
+import gzip
 import importlib.util
+import re
 import unittest
 from collections import defaultdict
 from pathlib import Path
@@ -151,6 +154,24 @@ class Antiqua(unittest.TestCase):
         x = self.conv(row("Suter Emil, 3 Gerberg.", page=450, surname="Suter", forename="Emil", occupation="Metzger",
                           street="Gerberg.", building_no="3", heading="Metzger."))[0]
         self.assertEqual((x["occupation_raw"], x["heading"], x["section"]), ("", "Metzger", "berufe"))
+
+
+class Bereiche(unittest.TestCase):
+    """Das Berufsregister beginnt mit «Advokaten und Notare», ab 1901 mit «Acetylengas-Apparate» (Titelseite, am Bild geprüft
+    03.12.2026); state.json setzte die Grenze in 16 von 30 Bänden 1–8 Bilder zu spät."""
+
+    def test_berufe_beginnen_auf_der_titelseite(self):
+        for vol, secs in A.SECTIONS.items():
+            with self.subTest(vol):
+                first = {s: a for s, a, _ in secs}["berufe"]
+                last = {s: b for s, _, b in secs}["einwohner"]
+                heads = defaultdict(list)
+                with gzip.open(A.SRC / vol / "entries.csv.gz", "rt", encoding="utf-8") as fh:
+                    for r in csv.DictReader(fh):
+                        heads[int(r["page"])].append(r["heading"])
+                start = re.compile(r"Ad[vw]o[ck]at|cet[yi]len|Adressbureaux")
+                self.assertTrue(any(start.search(h) for h in heads[first]), heads[first][:3])
+                self.assertFalse([p for p in range(last - 12, last + 1) if any(start.search(h) for h in heads[p])])
 
 
 if __name__ == "__main__":

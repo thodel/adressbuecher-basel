@@ -40,41 +40,41 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 - **Bekannte Lücke:** Rund 3 % der Einträge (1908–1910 in der Stichprobe 6 von 119) tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
   also nicht vollständig. Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
   Bände» (`81_baende.py`) gibt es nur für 1841–1862.
-- **Falsche Grenze in 15 Bänden** (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907; gefunden 03.12.2026): Die ersten
-  1–7 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zählen dort zu den Einwohnern, zusammen rund 4700 Einträge ohne
-  Rubrik. Ab 1908 sind die Grenzen am Bild gesetzt.
+- **Grenze zum Berufsregister:** In 15 Bänden (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907) zählten bis 03.12.2026 die
+  ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4700 Einträge ohne Rubrik. Berichtigt;
+  die Titelseite ist in allen Bänden am Bild geprüft (`tests/test_antiqua.py`). Die `entry_id` dieser Einträge heisst jetzt `…-berufe-…`.
 - **Nachträge und fehlende Seiten 1908–1910:** Einzelne Seiten blieben ohne vollständige Lesung und kommen mit der Nachlese, ebenso
   die Nachträge 1909 (Bild 702/703). Die Nachträge 1910 (Bild 22/23, vor dem Verzeichnis) sind nicht übernommen.
 
 | Band | Einwohner und Firmen | Berufsregister | Ziehung 1 | Ziehung 2 |
 |---|---|---|---|---|
 | 1877 | 14228 | 3621 | 15/18 |  |
-| 1880 | 16764 | 4329 | 16/18 |  |
-| 1883 | 18399 | 4793 | 16/19 |  |
+| 1880 | 16542 | 4551 | 16/18 |  |
+| 1883 | 18183 | 5009 | 16/19 |  |
 | 1884 | 19270 | 5075 | 16/20 |  |
 | 1885 | 20118 | 5231 | 15/20 | 37/39 |
 | 1886 | 22104 | 5313 | 18/19 |  |
 | 1887 | 22977 | 5265 | 19/20 |  |
-| 1888 | 22699 | 4964 | 16/19 |  |
-| 1889 | 23341 | 5046 | 18/19 |  |
+| 1888 | 22443 | 5220 | 16/19 |  |
+| 1889 | 23094 | 5293 | 18/19 |  |
 | 1890 | 24089 | 5508 | 16/20 |  |
-| 1891 | 25047 | 5293 | 17/20 |  |
-| 1892 | 26091 | 5329 | 16/19 |  |
-| 1893 | 27205 | 5655 | 15/20 | 32/39 |
+| 1891 | 24774 | 5566 | 17/20 |  |
+| 1892 | 25825 | 5595 | 16/19 |  |
+| 1893 | 27094 | 5766 | 15/20 | 32/39 |
 | 1894 | 27999 | 5992 | 19/20 |  |
 | 1895 | 28784 | 6175 | 15/20 | 36/39 |
 | 1896 | 29851 | 6286 | 14/18 | 36/38 |
-| 1897 | 31286 | 6128 | 17/19 |  |
-| 1898 | 32841 | 6421 | 17/20 |  |
-| 1899 | 34398 | 6452 | 13/19 | 35/38 |
+| 1897 | 30968 | 6445 | 17/19 |  |
+| 1898 | 32537 | 6723 | 17/20 |  |
+| 1899 | 34075 | 6775 | 13/19 | 35/38 |
 | 1900 | 36059 | 6934 | 11/18 | 31/40 |
 | 1901 | 36858 | 7134 | 20/20 |  |
 | 1902 | 38293 | 7221 | 18/20 |  |
-| 1903 | 39362 | 6804 | 18/19 |  |
-| 1904 | 41032 | 7218 | 18/20 |  |
-| 1905 | 40471 | 7299 | 15/18 |  |
-| 1906 | 42025 | 7272 | 17/19 |  |
-| 1907 | 42916 | 7574 | 18/20 |  |
+| 1903 | 38991 | 7170 | 18/19 |  |
+| 1904 | 40674 | 7576 | 18/20 |  |
+| 1905 | 40043 | 7727 | 15/18 |  |
+| 1906 | 41603 | 7694 | 17/19 |  |
+| 1907 | 42502 | 7988 | 18/20 |  |
 | 1908 | 44129 | 8130 | 33/40 |  |
 | 1909 | 45118 | 8422 | 32/39 |  |
 | 1910 | 45838 | 8436 | 34/40 |  |
