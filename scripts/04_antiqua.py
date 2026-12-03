@@ -26,6 +26,8 @@ Was gegenüber der Lesung geändert wird (die gelesene Zeile bleibt unverändert
   zur Firma. «Sohn», «Vater», «Wwe.» im Vornamen kommen in relation bzw. civil_status.
 - Nachträge («Nachträge und Aenderungen während des Druckes», 1910 Bild 22/23): data/qwen/<Jahr>/nachtrag.csv, jede Zeile am
   Seitenbild geprüft und wo nötig berichtigt; `residual` nennt «nachtrag». Meldungen ohne Adresse (Firma erloschen, Prokura) fehlen.
+- Reste der Lesung in den Namensfeldern (gefunden mit 70_jahresvergleich.py): «-Hug» im Vornamen neben dem Allianznamen Hug,
+  «Guhl(-Bienz)» im Familiennamen, zusammengeklebte Namen («JeckClemens»).
 - Querverweise («siehe …») und Zeilen ohne Namen fallen weg.
 """
 from __future__ import annotations
@@ -116,6 +118,8 @@ ADDR = re.compile(r"(?<![\w/])(\d{1,3}(?:\s?[a-c](?![\wäöü]))?(?:[/-]\d{1,3})
                   r"(?=\s*(?:,|;|\(|\bu\.|\bund\b|[☎‡†§‽]|$|\.\s*$|\.\s+[A-Z(]))")
 DASH = re.compile(r"^[^\w(]*[—–-]\s*")
 DASH_ALLIANCE = re.compile(r"^[^\w(]*[—–]?\s*\(?\s*[-–]\s*((?:(?:[Vv]on der|[Vv]on|v\.|de|[Vv]an|La|Le|Im|[Zz]ur|[Zz]um|Di|à)\s)?[A-ZÄÖÜa-z][\w'’äöüéèß]*(?:[- ](?:de|von|v\.)\s?[A-ZÄÖÜ][\w'’äöüéèß]*)?)")
+GLUED = re.compile(r"([A-ZÄÖÜ][a-zäöüéèß]{2,})([A-ZÄÖÜ][a-zäöüéèß]+\.?)")
+PREFIX = re.compile(r"(?i)von|van|zum|zur|del|della|de|di|la|le|im|am")
 TITLES = re.compile(r"^(?:(?:Dr|Prof|Pfr|Lic|Med|Phil|Jur|Theol|Frl|Frau|Ing|med|phil|jur|theol|Lie|J\. ?U\. ?D)\b[.,]?\s*)+$")
 
 
@@ -324,6 +328,15 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
         m = re.fullmatch(r"([A-ZÄÖÜ][a-zäöüéß]{2,})\s?-\s?([A-ZÄÖÜ][\wäöüéèß ]+)", surname)
         if m and (forename or civil):
             surname, alliance = m.group(1), re.sub(r" (?=[a-zäöü])", "", m.group(2))   # «Frey-See ger» ohne Trennung
+    if not firm:
+        m = re.fullmatch(r"([A-ZÄÖÜ][a-zäöüéèß]+)\(\s*-\s*([^()]+)\)", surname)
+        if m:
+            surname, alliance = m.group(1), alliance or m.group(2).strip()               # «Guhl(-Bienz)»
+        m = GLUED.fullmatch(surname)
+        if m and not PREFIX.match(surname) and lex.last[m.group(1)] and lex.is_forename(m.group(2)) and not forename.startswith(m.group(2)):
+            surname = m.group(1)                                                          # «JeckClemens» ohne Wortabstand
+            if not dash:
+                forename = f"{m.group(2)} {forename}".strip()
     if not dash:
         chain["alle"][r["page"]].add(surname)
         # Im Einwohnerverzeichnis sind Firmen eingerückt und unterbrechen die Reihe nicht, im Berufsregister stehen sie in ihr
@@ -387,6 +400,14 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
                 forename = m.group(1).strip()
                 if surname == head:
                     surname = head[m.end():]
+    if dash and alliance and forename.startswith("-"):
+        rest = forename[1:].strip()
+        rest = rest[len(alliance):].strip(" ,") if rest.startswith(alliance) else rest     # «-Hug Karl» neben Allianzname Hug
+        if not rest:
+            rest = DASH_ALLIANCE.sub("", text).split(",")[0].strip()
+            rest = re.sub(r"^(?:(?:Dr|Prof|Pfr|Frau|Frl|jur|med|phil|theol)\.?\s+)+", "", WIDOW.sub("", rest).strip())
+            rest = "" if re.search(r"\d", rest) else rest
+        forename = rest
     m = re.match(r"((?:Dr|Prof|Pfr)\.\s+)+", forename)
     if m:
         title, forename = title or m.group(0).strip(), forename[m.end():]

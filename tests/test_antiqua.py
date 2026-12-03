@@ -189,6 +189,32 @@ class Nachtraege(unittest.TestCase):
         self.assertEqual({A.section_of("1910", p) for p in (24, 25)}, {""})
 
 
+class Namensreste(unittest.TestCase):
+    """Reste der Lesung in den Namensfeldern, gefunden mit scripts/70_jahresvergleich.py."""
+
+    def names(self, r):
+        lex = A.Lexicon({"1900": filler() + [r]})
+        lex.first.update({"Clemens": 50, "Karl": 900})
+        lex.last.update({"Jeck": 20, "Hug": 500, "Furrer": 90})
+        x = A.convert("1900", r, lex, {"alle": defaultdict(set)})[0]
+        return x["surname"], x["alliance_name"], x["forename"]
+
+    def test_allianzname_im_vornamen(self):
+        kw = dict(street="Austr.", building_no="2", surname="Furrer", alliance_name="Hug", dash="1")
+        self.assertEqual(self.names(row("— -Hug Karl, Postkommis, 2 Austr.", forename="-Hug Karl", **kw))[1:], ("Hug", "Karl"))
+        self.assertEqual(self.names(row("— -Hug Wwe. Karl, 2 Austr.", forename="-Hug", **kw))[1:], ("Hug", "Karl"))
+
+    def test_klammer_im_familiennamen(self):
+        r = row("Furrer(-Hug) Karl, 2 Austr.", surname="Furrer(-Hug)", forename="Karl", street="Austr.", building_no="2")
+        self.assertEqual(self.names(r), ("Furrer", "Hug", "Karl"))
+
+    def test_zusammengeklebt(self):
+        r = row("JeckClemens, Kommis, 2 Austr.", surname="JeckClemens", street="Austr.", building_no="2")
+        self.assertEqual(self.names(r), ("Jeck", "", "Clemens"))
+        r = row("VonArx Karl, 2 Austr.", surname="VonArx", forename="Karl", street="Austr.", building_no="2")
+        self.assertEqual(self.names(r)[0], "VonArx")
+
+
 class VornameOderAllianz(unittest.TestCase):
     """«— Walter Emil» ist ein Vorname, obwohl Walter fünfmal häufiger Familienname ist (230 zu 1156 in den Bänden bis 1910)."""
 

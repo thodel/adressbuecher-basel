@@ -1,0 +1,107 @@
+nr,gruppe,entry_id,bild,feld,gelesen,nachbarn,urteil,bemerkung,text
+1,stark_buchstaben,1886-einwohner-313-E007,313,alliance_name,Rucher,Rueher,richtig gelesen,Druck «Rucher»,"— Rucher Jos., Vorarb. SCB, 22 Burgfelderstr."
+2,stark_buchstaben,1906-einwohner-354-E073,354,street,Johannsvorstr.,Johannsvorst.,Fehler,,"☎ — -Hartmann Dr. phil. Frz., Chemiker, 44 Johannsvorstr."
+3,stark_buchstaben,1891-berufe-407-E038,407,surname,Stutt,Studt,Fehler,,"Stutt-Weber, 17 Petersberg."
+4,stark_buchstaben,1907-einwohner-388-E007,388,street,Steinenvorstr.,Steinenvorst.,Fehler,,"— -Gassler Siegm., Packer, 1 Steinvorstr."
+5,stark_buchstaben,1906-einwohner-296-E047,296,surname,Koechlin,Köchlin,nicht sichtbar,,"— -Stohler Joh., Maurerges., 29 Riehentorstr."
+6,stark_buchstaben,1899-einwohner-370-E019,370,surname,Scharner,Scharer,Fehler,Druck «Scharrer»; auch der Vorschlag «Scharer» ist falsch,"Scharner-Förster Leonh., Schriftsetzer, 41 Steinen vorst."
+7,stark_buchstaben,1889-einwohner-057-E030,57,street,Rheingr.,Rheing.,Fehler,,"— -Gräner Karl, Part., 34 Rheingr."
+8,stark_buchstaben,1899-einwohner-317-E064,317,street,Schiffände.,Schifflände,Fehler,,"Wwe. Nordmann-Oppenheimer Gantlokal Kroneng., Schiffände 5, Möbel- u. Bettwarenhandlg. E. Wwe. Friederike Nordmann-Oppenheimer."
+9,stark_buchstaben,1894-einwohner-270-E050,270,street,Albanvorstr.,Albanvorst.,Fehler,,"☎— -Sarasin Dr. Rud., Arzt, 19 Albanvorstr."
+10,stark_buchstaben,1909-einwohner-209-E009,209,surname,Götzingner,Götzinger,Fehler,Druck «Gœtzinger»,"☎E. J. Götzingner, Centralbahnplatz 1, Hôtel Schweizerhof, Hôtelbetrieb. E. Ernst Jakob Götzingner."
+11,stark_buchstaben,1901-einwohner-082-E008,82,alliance_name,Klaussmann,Klausmann,Fehler,,"Burkard-Klaussmann Frz., Schreiner ges., 111 Zürcherstr."
+12,stark_buchstaben,1900-einwohner-188-E060,188,street,Markgräferstr.,Markgräflerstr.,Fehler,,"— -Moosmann Urban, Posam., 40 Mark gräferstr."
+13,familienname,1909-einwohner-022-E056,22,surname,Aichner Sohn,Aichner,richtig gelesen,Firma mit und ohne «Sohn» im Feld,"☎R. Aichner Sohn, Birsigstr. 76, Bauge schäft. E. Rudolf Aichner, Sohn."
+14,familienname,1907-einwohner-268-E008,268,surname,JeckClemens,Jeck,Fehler,Familienname und Vorname zusammengeklebt,"— -Probst Otto, Bierführer, 111 Bläsiring."
+15,familienname,1883-einwohner-092-E052,92,surname,Gnöpf,Gnoepff,nicht sichtbar,,"— -Renich Ach., Cantonsthierarzt und Schmiedmstr., 23 Elisabethenstr."
+16,familienname,1894-einwohner-201-E054,201,surname,Knoepfer,Knöpfler,Fehler,Druck «Knœpfler»,"— -Wicker F. A., Geschirrhändler, 23 Imberg. (Gesch.: 8 Pflugg.)"
+17,familienname,1894-einwohner-333-E038,333,surname,Schumacher,vonSchumacher,Fehler,Feld: «von» fehlt im Familiennamen,"von Schumacher Felix, Ingenieur d. SCB, 11 Eulerstr."
+18,familienname,1900-berufe-557-E057,557,surname,Hetzcl,Hetz,Fehler,Druck «Hetzel»; auch der Vorschlag «Hetz» ist falsch,"Hetzcl-Zürcher Wilh., 6 Grenzacherstr."
+19,familienname,1903-berufe-671-E008,671,surname,Eidgenössische in Zürich,Eidgenössische,richtig gelesen,verschieden zerlegt,"Eidgenössische in Zürich, Transport, W. Christen, 14 Leonhardstr."
+20,familienname,1905-einwohner-098-E001,98,surname,Chabline,Chabline dit Dumas,Fehler,Feld: «dit Dumas» fehlt im Familiennamen,"Chabline dit Dumas-Wunderle Wilh., Schlosserges., 23 Hegenheimerstr."
+21,nummer,1880-einwohner-270-E038,270,building_no,27,8,richtig gelesen,,"— -Ewald J. J., Merceriédét., 27 Steinen thorstr."
+22,nummer,1903-einwohner-224-E069,224,building_no,11,7,richtig gelesen,,"— -Walz Wwe. Maria Anna, Part., 11 Heumattstr."
+23,nummer,1880-einwohner-190-E044,190,building_no,7,17,richtig gelesen,,"Lucas Preiswerk, St. Johannvorst. 7. Seidenbandfabrikation. E. Emil Burckhardt-Köchlin u. Gust. Senn-Simmoth. P. F. Bader."
+24,nummer,1887-berufe-384-E074,384,building_no,63,63 A,Fehler,"Feld: «A» fehlt in der Nummer, Zeile richtig","— -Speiser Jak., 63 A Riehenstr."
+25,nummer,1893-einwohner-038-E031,38,building_no,135,133,Fehler,"beschädigte Type, 133","— -Vogel Karl, Magaz., 135 Güterstr."
+26,nummer,1888-einwohner-133-E065,133,building_no,14/46,44/46,Fehler,"beschädigte Type, 44/46","Höni-Weyermann Jak., Schneidermstr., 14/46 Uteng."
+27,nummer,1905-einwohner-067-E047,67,building_no,158,163,richtig gelesen,,"Bos-Sovilla Paolo, Schreiner ges., 158 Müllheimerstr."
+28,nummer,1898-einwohner-044-E003,44,building_no,135,133,Fehler,"beschädigte Type, 133","— -Vogel Karl, Magaz., 135 Güterstr."
+29,mehrheit,1901-einwohner-239-E030,239,occupation,Somschef SCB.,Souschef SBB,Fehler,,"— -Gisin Jos., Somschef SCB., 9 Thiersteinallee."
+30,mehrheit,1908-einwohner-130-E040,130,surname,Dukas & Cie.,Dukas & Co.,richtig gelesen,,"S. Dukas & Cie., Freiestr. 17, Bankgeschäft. E. Samuel u. Eduard Dukas, Albert Dukas. P. Jos. Kron."
+31,mehrheit,1907-einwohner-080-E056,80,surname,Brobeck,Brodbeck,nicht sichtbar,,"— -Plattner E., Mechan.-Ges., 6 Holderstr."
+32,mehrheit,1883-einwohner-302-E012,302,alliance_name,Krayer,Kraye,nicht sichtbar,,"— -Krayer Dr. Richard, Staatsanwalt, 24 Allschwylstr."
+33,mehrheit,1894-einwohner-414-E035,414,surname,Wylar,Wyler,Fehler,,"Wylar Abraham, Kommis, 44 Gerberg."
+34,mehrheit,1883-berufe-320-E072,320,surname,Gerig,Gehrig,richtig gelesen,,"Gerig-Hausen Fz. Ant., 69 Johannvorst."
+35,mehrheit,1892-berufe-410-E006,410,surname,Wolff,Wolf,richtig gelesen,,"Wolff-Dietisheim Gg., 2/4 Unt. Heuberg."
+36,mehrheit,1903-einwohner-149-E011,149,street,Bläsiringw.,Bläsiring,richtig gelesen,,"-(-Schlegel) Hch., Tagl., 157 Bläsiringw."
+37,mehrheit,1880-einwohner-099-E057,99,surname,Half,Halff,Fehler,,"— -Weill Jos., Kfm., 30 Eulerstr."
+38,mehrheit,1877-einwohner-093-E004,93,surname,Herrmann,Hermann,nicht sichtbar,,"— -Matzinger Theod., Kfm., 24 Petersgr."
+39,mehrheit,1880-berufe-317-E048,317,surname,Lauli,Lauly,nicht sichtbar,,"Lauli-Guéral Ed., 58 Austr."
+40,mehrheit,1903-einwohner-414-E016,414,surname,Ruckhâberle,Ruckhäberle,Fehler,,"‡— -Zillinger Wwe. Christ. Karol., Part., 26 Leonhardstr."
+41,weggelassen,1886-einwohner-271-E044,271,surname,Sonneberg,Sonnenberg,Fehler,,"Sonneberg-Häusler Heinr., Hutmacherstr., 24 Weberg."
+42,weggelassen,1886-einwohner-086-E070,86,surname,Frischerz,Frischherz,Fehler,,"Frischerz-Roggen A., Zollbeamter, 98 Güterstr."
+43,weggelassen,1896-einwohner-131-E049,131,alliance_name,Schwizer,Schweizer,richtig gelesen,,"— -Schwizer Jak., Knecht, 161 Dornacherstr."
+44,weggelassen,1892-einwohner-360-E051,360,surname,VonGunten,VonGuntten,richtig gelesen,,"— -Werth Wilh., Kfm., 49 Solothurnerstr."
+45,weggelassen,1896-einwohner-030-E008,30,alliance_name,Bøger,Böger,Fehler,Druck «Bœger»,"‡Th. Baumann-Bøger, Hammerstr. 113, Agentur u. Kommission. E. Th. Baumann-Bøger."
+46,weggelassen,1907-einwohner-490-E018,490,surname,Schmid,Schmidt,nicht sichtbar,,"— Trescher Theod., Farbarb., 12 Flachsländerstr."
+47,weggelassen,1899-einwohner-347-E024,347,alliance_name,Drisc,Drisch,Fehler,"Feld: «Drisc», Zeile richtig","†Rinkenbach-Drisch Kath., Schneiderin, 68 Aeschenvorst."
+48,weggelassen,1895-einwohner-016-E054,16,alliance_name,Lüdeking,Lüdecking,richtig gelesen,,"Amelung-Lüdeking Arn., Eisenbahnsekret. ELB, 6 Winkelriedpl."
+49,weggelassen,1905-einwohner-450-E024,450,alliance_name,Nibel,Niebel,richtig gelesen,,"— (-Nibel) Eman., 20 Klingental."
+50,weggelassen,1887-einwohner-075-E059,75,surname,Enderli,Enderlin,nicht sichtbar,,"— -Müller H. J., Färberges., 36 Maulbeerweg."
+51,weggelassen,1880-einwohner-108-E032,108,surname,Heusler,Heussler,richtig gelesen,,"Heusler-Lotz Wilhelm, Procuraträger, 3 Nadelberg."
+52,weggelassen,1877-einwohner-191-E042,191,surname,Schnetzer,Schnetzler,Fehler,,"— -Bucher J. Balth., Magazinkn., 1 Barfüsserplatz."
+53,wort,1903-einwohner-507-E044,507,street,Halingenstr.,halingenstr → haltingerstr,Fehler,,"— -Baumgartner Joh., Sattlerges., 9 Halingenstr."
+54,wort,1877-berufe-275-E057,275,street,Gerberggässl.,gerberggässl → gerbergässl,nicht sichtbar,,"Weiss-Hindenach Jb., 24 Gerberggässl."
+55,wort,1884-berufe-320-E048,320,street,Sternergässl.,sternergässl → sternengässl,Fehler,,"Courvoisier-Sachs Dr. L. G., 19 Sternergässl. (Montag, Mittwoch, Donnerstag und Samstag von halb 2 bis halb 3 Uhr Nachm.)."
+56,wort,1902-einwohner-076-E043,76,street,Thanerstr.,thanerstr → thannerstr,Fehler,,"— -Ochsner Bernh., Hausierer, 39 Thanerstr."
+57,wort,1880-einwohner-062-E043,62,street,Steinvorst.,steinvorst → steinenvorst,Fehler,,"Ell-von den Eynden Andr., Schneiderges., 26 Steinvor st."
+58,wort,1880-einwohner-205-E025,205,street,Steinenvorstr.,steinenvorstr → steinenvorst,Fehler,,"— Jac., Dessinateur, 54 Steinvorstr."
+59,wort,1902-einwohner-086-E082,86,street,Bellingerg.,bellingerg → bellingerw,Fehler,,"— -Stocker Rob., Farbarb., 25 Bellingerg."
+60,wort,1902-einwohner-567-E008,567,street,Johanssvorst.,johanssvorst → johannsvorst,Fehler,,"Fechtschule St. Johann, Johanssvorst. 27, Betrieb einer Fechtschule. E Eugen Meier."
+61,wort,1907-einwohner-236-E036,236,street,Herreng Grabenweg,herrenggrabenw → herrengrabenw,Fehler,,"— Maria Fr., Part., 84 Herreng Grabenweg."
+62,wort,1892-einwohner-248-E030,248,street,Johanningweg,johanningw → johannringw,Fehler,,"☎ J. H. Neukomm, 122 Johanningweg, Fabr. moussir. Getränke. E. Joh. Hch. Neukomm."
+63,wort,1893-einwohner-109-E006,109,street,Hagenheimerstr.,hagenheimerstr → hägenheimerstr,Fehler,,"Fröhlin Florian, Droschkenkutscher, 20 Hagenheimerstr."
+64,wort,1905-einwohner-058-E065,58,street,Schneidberg,schneidbg → schneiderg,Fehler,,"— Jäggi Gottfr., Spenglerges., 31 Schneidberg."
+65,telefon_stark,1897-berufe-534-E037,534,phone,,☎ davor und danach,Fehler,,"Gehrig-Bürgin Wwe. Josefine, 15 Kücheg."
+66,telefon_stark,1898-einwohner-277-E042,277,phone,,☎ davor und danach,Fehler,,"— -Zäslin Joh. Rud., Kfm., 24 Missionsstr."
+67,telefon_stark,1904-einwohner-395-E058,395,phone,,☎ davor und danach,Fehler,,"--Steiger Wwe. Anna, Part., 53 Schaffh. Rheinw."
+68,telefon_stark,1899-berufe-567-E084,567,phone,,☎ davor und danach,Fehler,,"Bentz Louis, 111 Freiestr."
+69,telefon_stark,1908-berufe-680-E045,680,phone,,☎ davor und danach,Fehler,,"Stehelin Gustav & Cie., 53 Leonhardsstr."
+70,telefon_stark,1887-berufe-383-E023,383,phone,,☎ davor und danach,Fehler,,"Müry & Meyer, 14 Eiseng."
+71,telefon_stark,1908-berufe-680-E044,680,phone,,☎ davor und danach,Fehler,,"— Preiswerk J., 35 Dornacherstr."
+72,telefon_stark,1899-berufe-550-E052,550,phone,,☎ davor und danach,Fehler,,"Soller Henry, Sohn, 43 Clarastr."
+73,telefon_stark,1888-einwohner-163-E020,163,phone,,☎ davor und danach,Fehler,,"Dr. P. Köchlin, Elisabethenstr. 18, Apotheke. E. Dr. Paul Köchlin."
+74,telefon_stark,1897-berufe-472-E077,472,phone,,☎ davor und danach,Fehler,,"Merian & Brüderlin, 2 Freiestr."
+75,telefon_mittel,1901-berufe-548-E009,548,phone,,☎ im anderen Verzeichnis,Fehler,,"Mellinger Dr. Karl, Prof., Augenarzt, 1 Holbeinstr. (von 1½—3 Uhr nachm. Donnerstag ausgenommen).*"
+76,telefon_mittel,1909-berufe-787-E029,787,phone,,☎ im anderen Verzeichnis,Fehler,,"Steinacher & Rueff, 56 Elisabethenstr."
+77,telefon_mittel,1910-berufe-530-E056,530,phone,,"☎ davor, gleiche Adresse",Fehler,,"— -Rebstock Nikl., 19 Davidsbodenstr."
+78,telefon_mittel,1896-berufe-481-E043,481,phone,,☎ im anderen Verzeichnis,Fehler,,"Thaler-Brunner J. B., 56 Alban vorst."
+79,telefon_mittel,1909-berufe-709-E032,709,phone,,☎ im anderen Verzeichnis,Fehler,,"Schaffner Dr. Gust., 24 Schützengr. (von 1½—3 Uhr nachm.).*"
+80,telefon_mittel,1910-berufe-539-E005,539,phone,,"☎ davor, gleiche Adresse",nicht sichtbar,,"Ruf C. u. Pfützner, 20 Steinentorberg."
+81,telefon_mittel,1902-berufe-584-E026,584,phone,,☎ im anderen Verzeichnis,nicht sichtbar,,"Wohlgemuth-Nägele Aug., 6 Allschwilerstr."
+82,telefon_mittel,1895-einwohner-372-E016,372,phone,,☎ im anderen Verzeichnis,richtig gelesen,,"Suter, Müller & Cie., Freiestr. 7, Tuchhandlung. E. Rud. Suter; Franz Müller. P. Hans Hoffmann."
+83,telefon_mittel,1894-berufe-426-E026,426,phone,,☎ im anderen Verzeichnis,nicht sichtbar,,"Hugelshofer Dr. Alb., 18 Hammerstr. (von 1½—3 Uhr Nachm.).*"
+84,telefon_mittel,1906-berufe-647-E050,647,phone,,☎ im anderen Verzeichnis,richtig gelesen,,"Söll-Petitjean Jos., 23 Burgfelderstr."
+85,fehlt,1900-berufe-551-E020,551,eintrag,,1899-berufe-517-E052 1901-berufe-559-E047,richtig gelesen,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+86,fehlt,1903-einwohner-227-E042,227,eintrag,,1902-einwohner-216-E055 1904-einwohner-229-E032,richtig gelesen,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+87,fehlt,1903-einwohner-549-E044,549,eintrag,,1902-einwohner-527-E059 1904-einwohner-562-E013,nicht sichtbar,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+88,fehlt,1909-berufe-715-E057,715,eintrag,,1908-berufe-672-E025 1910-berufe-511-E068,richtig gelesen,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+89,fehlt,1904-einwohner-020-E023,20,eintrag,,1903-einwohner-023-E024 1905-einwohner-020-E056,richtig gelesen,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+90,fehlt,1903-einwohner-323-E061,323,eintrag,,1902-einwohner-309-E004 1904-einwohner-329-E020,richtig gelesen,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+91,fehlt,1891-berufe-430-E063,430,eintrag,,1890-berufe-416-E041 1892-berufe-451-E085,richtig gelesen,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+92,fehlt,1907-einwohner-535-E001,535,eintrag,,1906-einwohner-522-E002 1908-einwohner-551-E048,nicht sichtbar,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+93,fehlt,1907-einwohner-444-E014,444,eintrag,,1906-einwohner-434-E012 1908-einwohner-458-E052,richtig gelesen,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+94,fehlt,1890-berufe-417-E080,417,eintrag,,1889-berufe-399-E002 1891-berufe-432-E012,nicht sichtbar,Zeile ist gelesen; die Regel suchte sie noch nicht in der Umgebung (danach geändert),(nach diesem Eintrag)
+95,fehlt_2,1906-einwohner-375-E021,375,eintrag,,1905-einwohner-368-E028 1907-einwohner-383-E075,nicht sichtbar,,(nach diesem Eintrag)
+96,fehlt_2,1903-berufe-619-E024,619,eintrag,,1902-berufe-601-E007 1904-berufe-636-E006,nicht sichtbar,,(nach diesem Eintrag)
+97,fehlt_2,1887-einwohner-086-E042,86,eintrag,,1886-einwohner-083-E036 1888-einwohner-086-E017,richtig gelesen,steht in diesem Band nicht,(nach diesem Eintrag)
+98,fehlt_2,1894-einwohner-269-E041,269,eintrag,,1893-einwohner-262-E032 1895-einwohner-274-E023,richtig gelesen,steht in diesem Band nicht,(nach diesem Eintrag)
+99,fehlt_2,1909-einwohner-198-E054,198,eintrag,,1908-einwohner-186-E005 1910-einwohner-148-E073,richtig gelesen,steht in diesem Band nicht,(nach diesem Eintrag)
+100,fehlt_2,1883-einwohner-115-E015,115,eintrag,,1880-einwohner-106-E030 1884-einwohner-122-E009,Fehler,zwei Einträge in eine Zeile gelesen,(nach diesem Eintrag)
+101,fehlt_2,1901-berufe-622-E059,622,eintrag,,1900-berufe-612-E047 1902-berufe-626-E002,nicht sichtbar,,(nach diesem Eintrag)
+102,fehlt_2,1904-einwohner-084-E075,84,eintrag,,1903-einwohner-087-E037 1905-einwohner-089-E002,Fehler,im Scan fehlen die gedruckten Seiten 76 und 77,(nach diesem Eintrag)
+103,fehlt_2,1908-einwohner-270-E065,270,eintrag,,1907-einwohner-262-E001 1909-einwohner-286-E050,richtig gelesen,steht in diesem Band nicht,(nach diesem Eintrag)
+104,fehlt_2,1898-berufe-549-E026,549,eintrag,,1897-berufe-526-E055 1899-berufe-573-E067,richtig gelesen,steht in diesem Band nicht,(nach diesem Eintrag)
+105,fehlt_2,1900-berufe-567-E025,567,eintrag,,1899-berufe-533-E010 1901-berufe-576-E013,nicht sichtbar,,(nach diesem Eintrag)
+106,fehlt_2,1899-einwohner-231-E003,231,eintrag,,1898-einwohner-221-E015 1900-einwohner-246-E009,Fehler,zwei Einträge in eine Zeile gelesen,(nach diesem Eintrag)

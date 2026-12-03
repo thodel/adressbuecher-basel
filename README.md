@@ -49,6 +49,24 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   berichtigt (`residual` nennt «nachtrag»). Wer umgezogen ist, steht darum 1910 zweimal, mit alter und neuer Adresse. Meldungen ohne
   Adresse («ist erloschen», Prokura) und der Bankrat der Kantonalbank auf Bild 23 fehlen.
 
+- **Prüfung auf Lesefehler** (`scripts/70_jahresvergleich.py`, rund 1 Minute): Die Einträge ändern sich von Jahr zu Jahr kaum. Das Skript
+  verkettet dieselbe Person über die Bände und meldet, was nicht dazu passt; die Regeln stehen im Kopf. Ergebnis (03.12.2026, Bände
+  1877–1910): `data/review/jahresvergleich.csv.gz` (je Verdacht eine Zeile mit der Form der Nachbarbände) und
+  `jahresvergleich_baende.csv` (Zahlen je Band). Es wird nichts berichtigt.
+  - 969 126 von 1 101 988 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 44 800 (4 %) sind stark verdächtig.
+  - **Trefferquote am Seitenbild** (`jahresvergleich_stichprobe.csv`, 106 Fälle, beurteilt von Claude; ohne die nicht sichtbaren):
+    Stufe stark: einzelne Form 10 von 11, verlesenes Wort 11 von 11, Telefonzeichen 10 von 10. Stufe mittel: Telefonzeichen 5 von 7,
+    Familienname 5 von 7. Stufe schwach: Mehrheit 4 von 8, weggelassene Buchstaben 5 von 10, Nummer 4 von 8. Der Fehler stimmt dann, die
+    Form der Nachbarn nicht immer («Scharner» → «Scharer», Druck «Scharrer»).
+  - **Wie viel sie findet:** von den am Bild beurteilten Einträgen (`antiqua.csv`, daran sind die Regeln eingestellt) 35 von 79
+    Lesefehlern und 17 von 27 fehlenden Telefonzeichen; 12 von 749 voll korrekten schlagen falsch an. Unentdeckt bleibt, was alle Bände
+    gleich verlesen haben.
+  - **Fehlende Seiten:** 96 Seiten, nach denen mindestens 10 Einträge fehlen. 92 davon liegen bei den 99 Seiten, die beim Lesen ausgefallen
+    sind und mit der Nachlese kommen. Zwei Lücken sind neu und am Bild bestätigt: Im Band 1904 fehlen im Scan die gedruckten Seiten 76/77
+    (Bürgin bis Burckhardt, zwischen Bild 84 und 85); im Band 1901 hat qwen auf Bild 531 die linke Spalte ausgelassen (Wydler bis Wyss), die
+    Seite aber mit Schlusszeile beendet. Zwei sind Fehlalarm («Gesellschaft …», verschieden zerlegt). Einzelne fehlende Einträge (Stufe schwach)
+    sind meist echt weg.
+
 | Band | Einwohner und Firmen | Berufsregister | Ziehung 1 | Ziehung 2 |
 |---|---|---|---|---|
 | 1877 | 14228 | 3621 | 15/18 |  |

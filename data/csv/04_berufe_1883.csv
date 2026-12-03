@@ -4105,7 +4105,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1883-berufe-351-E066,1883,351,berufe,,,person,,,Ruelle,,,,Jac.,,,,,,,1,,Unt. Rebg.,11,neu,,,Thierärzte,qwen3.8-27b,high,,"Ruelle Jac., 11 Unt. Rebg."
 1883-berufe-351-E067,1883,351,berufe,,,person,,,Sänn,,Futterer,,And.,,,,,,,1,,Erlenweg,26,neu,,,Thierärzte,qwen3.8-27b,high,surname_split,"Sänn-Futterer And., 26 Erlenweg."
 1883-berufe-351-E068,1883,351,berufe,,,person,,,Schneider,,Finninger,,E.,,,,,,,1,,Freiestr.,109,neu,,,Thierärzte,qwen3.8-27b,high,surname_split,"Schneider-Finninger E., 109 Freiestr."
-1883-berufe-351-E069,1883,351,berufe,,,person,,,Schulthess(-Tschanne),,Tschanne,,P.,,,,,,,1,,Bäumleing.,7,neu,,,Thierärzte,qwen3.8-27b,high,,"Schulthess(-Tschanne) P., 7 Bäumleing."
+1883-berufe-351-E069,1883,351,berufe,,,person,,,Schulthess,,Tschanne,,P.,,,,,,,1,,Bäumleing.,7,neu,,,Thierärzte,qwen3.8-27b,high,,"Schulthess(-Tschanne) P., 7 Bäumleing."
 1883-berufe-351-E070,1883,351,berufe,,,person,,,Schaltze,,Wassermann,,Carl,,,,,,,1,,Aeschen-vorst.,43,neu,,,Thierärzte,qwen3.8-27b,medium,hyphen surname_split,"Schaltze-Wassermann Carl, 43 Aeschen-vorst."
 1883-berufe-351-E071,1883,351,berufe,,,person,,,Speich,,Schnell,,G. W.,,,,,,,1,,Leonhardsgaben.,26,neu,,,Thierärzte,qwen3.8-27b,high,surname_split,"Speich-Schnell G. W., 26 Leonhardsgaben."
 1883-berufe-351-E072,1883,351,berufe,,,person,,,Sperli,,Grüninger,,C.,,,,,,,1,,Hammerstr.,55,neu,,,Thierärzte,qwen3.8-27b,high,surname_split,"Sperli-Grüninger C., 55 Hammerstr."
