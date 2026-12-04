@@ -63,6 +63,8 @@ def main() -> None:
     ap.add_argument("--alliance-eq", action="store_true",
                     help="Basel: «=» vor dem Allianznamen im Lesetext ergänzen, wenn die Felder eine Allianz zeigen")
     ap.add_argument("--fix-tz", action="store_true", help="Basel: tz-Ligatur korrigieren (basel_tz.py)")
+    ap.add_argument("--fix-allianz", action="store_true",
+                    help="Basel Antiqua: fehlende Allianznamen aus dem Lesetext ergänzen (basel_allianz.py)")
     a = ap.parse_args()
 
     rows, pages = [], []
@@ -83,6 +85,7 @@ def main() -> None:
         for i, e in enumerate(ents, 1):
             rows.append({"entry_id": f"{a.volume}-{page:03d}-{i:03d}", "volume": a.volume, "page": page,
                          "seq": i, "dash_prefix": int(bool(e.get("dash_prefix"))), "_top": i <= top,
+                         **({"qa_flags_pg": meta["page_flag"]} if meta.get("page_flag") else {}),  # z. B. no_end (Nachlese)
                          **{k: (e.get(k) or "") for k in FIELDS if k not in
                             ("entry_id", "volume", "page", "seq", "dash_prefix", "qa_flags")}})
 
@@ -161,13 +164,17 @@ def main() -> None:
             f.append("no_surname")
         f.append(r.pop("qa_flags_pre", ""))
         f.append(r.pop("qa_flags_dh", ""))
-        for k in ("qa_flags_tr", "qa_flags_af", "qa_flags_ss", "qa_flags_hc", "qa_flags_eq"):
+        for k in ("qa_flags_tr", "qa_flags_af", "qa_flags_ss", "qa_flags_hc", "qa_flags_eq", "qa_flags_pg"):
             f.append(r.pop(k, ""))
         r["qa_flags"] = " ".join(x for x in f if x)
 
     if a.fix_tz:  # Basel: tz-Ligatur (basel_tz.py, Quelle und Tests in adressbuecher-basel)
         from basel_tz import fix_tz
         rows = [fix_tz(r) for r in rows]
+
+    if a.fix_allianz:  # Basel Antiqua: «- Dubois Gottl.» statt «— -Dubois Gottl.» gelesen
+        from basel_allianz import fix_alliance
+        rows = fix_alliance(rows)
 
     a.out.parent.mkdir(parents=True, exist_ok=True)
     with a.out.open("w", newline="", encoding="utf-8") as fh:

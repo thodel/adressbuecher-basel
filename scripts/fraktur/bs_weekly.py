@@ -233,7 +233,7 @@ def process(q: dict, st: dict) -> None:
         if todo:
             run([sys.executable, "run_qwen.py", "--workers", "4", "--upscale", "2", "--out", str(out / "results"), *todo],
                 out / "run.log")
-    run([sys.executable, "collect.py", str(out / "results"), "--volume", vol, "--out", str(out / "entries.csv")], d / "run.log")
+    run([sys.executable, "collect.py", str(out / "results"), "--volume", vol, "--out", str(out / "entries.csv"), "--fix-allianz"], d / "run.log")
     n = sum(1 for _ in open(out / "entries.csv", encoding="utf-8")) - 1 if (out / "entries.csv").exists() else 0
     subprocess.run(["rsync", "-rt", "--exclude", "pages/", f"{out}/", str(SHARE / "full" / vol) + "/"], check=False)
     subprocess.run(["rsync", "-rt", f"{d}/", str(SHARE / "weekly_basel" / v) + "/"], check=False)
@@ -284,6 +284,7 @@ def main() -> None:
         free = os.statvfs("/").f_bavail * os.statvfs("/").f_frsize / 1e9
         if free < 3:
             log(f"nur {free:.1f} GB frei auf /, warte"); return
+        queue = [q for q in csv.DictReader(open(HERE / "queue.csv", encoding="utf-8")) if q["src"]]  # je Band neu
         nxt = next((q for q in queue if q["stream"] == STREAM and q["volume"] not in st
                     and (not only or q["volume"] == only) and (SRC / q["src"]).exists()), None)
         if not nxt:

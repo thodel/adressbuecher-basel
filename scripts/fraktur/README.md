@@ -1,6 +1,7 @@
 # Fraktur-Bände 1865, 1868, 1870, 1874: Gemini-Lesung
 
-Kopie der Pipeline, die auf tei (`~/adressbuch_qwen/`) läuft. Stand 28.11.2026. Die Skripte setzen die Pfade dort
+Kopie der Pipeline, die auf tei (`~/adressbuch_qwen/`) läuft. Stand 28.11.2026
+(`bs_weekly.py` und `collect.py`: 4.12.2026; die neuen Optionen betreffen nur die Antiqua-Bände, siehe `scripts/antiqua/`). Die Skripte setzen die Pfade dort
 voraus: die Quell-PDFs auf dem Forschungsspeicher und den Schlüssel in einer Umgebungsdatei auf tei. Hier liegen
 sie, damit nachvollziehbar ist, wie die Daten entstanden sind.
 
