@@ -1,0 +1,101 @@
+entry_id,volume,page,seq,heading,text,dash_prefix,surname,alliance_name,forename,title,civil_status,occupation,origin,street,building_no,district,phone,old_no,new_no,qa_flags
+basel1912-024-001,basel1912,24,1,,"Hans Abt, Sohn, Unt. Rebgasse 14, Wirtschafts- und Bäckereibetrieb. (Zibelewaie Kasino). E Hans Abt-Schweighauser.",0,Abt,,Hans,,,Wirtschafts- und Bäckereibetrieb,,Unt. Rebgasse,14,,,,,nachtrag
+basel1912-024-002,basel1912,24,2,,"Affolter, Christen & Cie., Prokura von Jakob Schädle ist erloschen.",0,Affolter,,Christen,,,,,,,,,,,nachtrag
+basel1912-024-003,basel1912,24,3,,"A.-G. Phönix Basel, Aeschenvorstadt 55, Kauf der Liegenschaft Aeschenvorst. 55 und Betrieb des daselbst eingerichteten Gasthofes und Restaurants.",0,A.-G. Phönix Basel,,,,,"Kauf der Liegenschaft, Betrieb des Gasthofes und Restaurants",,Aeschenvorstadt,55,,,,,nachtrag
+basel1912-024-004,basel1912,24,4,,Allgemeine Droschkenanstalt Gebrüder Keller ist erloschen.,0,Allgemeine Droschkenanstalt Gebrüder Keller,,,,,,,,,,,,,nachtrag
+basel1912-024-005,basel1912,24,5,,"Annoncen-Expedition Haasenstern & Vogler A.-G., Filiale Basel nunmehr Gerbergasse 44.",0,Annoncen-Expedition Haasenstern & Vogler A.-G.,,,,,,,Gerbergasse,44,,,,,nachtrag
+basel1912-024-006,basel1912,24,6,,Atelier für Raumkunst und Kunstgewerbe O. Kienzle & F. Seifert ist erloschen.,0,Atelier für Raumkunst und Kunstgewerbe O. Kienzle & F. Seifert,,,,,,,,,,,,,nachtrag
+basel1912-024-007,basel1912,24,7,,"Badalli-Habegger Frau, Inh. e. Weisswarengeschäftes; †Gesch.: jetzt 24a Falknerstr.",0,Badalli,Habegger,,,Frau,Inh. e. Weisswarengeschäftes,,Falknerstr.,24a,,,,,surname_split nachtrag
+basel1912-024-008,basel1912,24,8,,"Balmer Nilka, Filialleiterin, 10 Erasmusplatz.",0,Balmer,,Nilka,,,Filialleiterin,,Erasmusplatz,10,,,,,nachtrag
+basel1912-024-009,basel1912,24,9,,A. Banholzer ist erloschen.,0,Banholzer,,A.,,,,,,,,,,,nachtrag
+basel1912-024-010,basel1912,24,10,,"Basler Chokoladenhaus O. Klingelfuss-Graf, Gerbergasse 80, Schokoladen- und Confiseriegeschäft. E. Wwe. Ottlie Klingelfuss-Graf.",0,Basler Chokoladenhaus O. Klingelfuss,Graf,O.,,,Schokoladen- und Confiseriegeschäft,,Gerbergasse,80,,,,,surname_split nachtrag
+basel1912-024-011,basel1912,24,11,,Basler Eisgesellschaft in Liquid. ist erloschen.,0,Basler Eisgesellschaft in Liquid.,,,,,,,,,,,,,nachtrag
+basel1912-024-012,basel1912,24,12,,"Baumann Thomas, Geschäftsführer, 53 Nonnenweg.",0,Baumann,,Thomas,,,Geschäftsführer,,Nonnenweg,53,,,,,nachtrag
+basel1912-024-013,basel1912,24,13,,"Bechtel-Schwarzwälder Gust., Bohrermeister, 146 Oetlingerstr.",0,Bechtel,Schwarzwälder,Gust.,,,Bohrermeister,,Oetlingerstr.,146,,,,,surname_split nachtrag
+basel1912-024-014,basel1912,24,14,,"Benz Arnold, Prokurist jetzt 53 Therwilerstr.",0,Benz,,Arnold,,,Prokurist,,Therwilerstr.,53,,,,,nachtrag
+basel1912-024-015,basel1912,24,15,,"Biehli-Thommen Herm., Part., 35 Burgweg.",0,Biehli,Thommen,Herm.,,,Part.,,Burgweg,35,,,,,surname_split nachtrag
+basel1912-024-016,basel1912,24,16,,"A. Blum, R. Blum succr., Eulerstr. 29, Handel in Seidenbändern und Seidenstoffen en gros. E. Abraham Blum-Lang.",0,Blum,,A.,,,Handel in Seidenbändern und Seidenstoffen en gros,,Eulerstr.,29,,,,,nachtrag
+basel1912-024-017,basel1912,24,17,,R. Blum ist erloschen.,0,Blum,,R.,,,,,,,,,,,nachtrag
+basel1912-024-018,basel1912,24,18,,"Böhm Wilh., Ingenieur, 12 Eulerstr.",0,Böhm,,Wilh.,,,Ingenieur,,Eulerstr.,12,,,,,nachtrag
+basel1912-024-019,basel1912,24,19,,"Bornstein Ber, Kaufmann, 33 Ahornstr.",0,Bornstein,,Ber,,,Kaufmann,,Ahornstr.,33,,,,,nachtrag
+basel1912-024-020,basel1912,24,20,,"Bots-Dalang Dr. phil., Chemiker jetzt 26 Grenz-acherstrasse.",0,Bots,Dalang,,Dr. phil.,,Chemiker,,Grenz-acherstrasse,26,,,,,hyphen surname_split nachtrag
+basel1912-024-021,basel1912,24,21,,†Brandversicherungsanstalt jetzt Münsterplatz 15.,0,Brandversicherungsanstalt,,,,,,,Münsterplatz,15,,,,,nachtrag
+basel1912-024-022,basel1912,24,22,,"Brenneisen-Volk Friedr., Schuhmacherstr. 19 Utengasse, soll heissen Schuhhändler, 166 Oetlingerstr.",0,Brenneisen,Volk,Friedr.,,,Schuhhändler,,Oetlingerstr.,166,,,,,surname_split nachtrag
+basel1912-024-023,basel1912,24,23,,Heinrich Buchsbaum ist erloschen.,0,Buchsbaum,,Heinrich,,,,,,,,,,,nachtrag
+basel1912-024-024,basel1912,24,24,,"Bürgi Joh., Maschineningenieur SBB, 12 Rüti-meyerstr.",0,Bürgi,,Joh.,,,Maschineningenieur SBB,,Rüti-meyerstr.,12,,,,,hyphen nachtrag
+basel1912-024-025,basel1912,24,25,,"Bürstner-Strasser Friedr., Geschäftsführer, 109 Horburgstr.",0,Bürstner,Strasser,Friedr.,,,Geschäftsführer,,Horburgstr.,109,,,,,surname_split nachtrag
+basel1912-024-026,basel1912,24,26,,"Wilh. Bufleb, Natur des Geschäftes nur noch Versicherungsagenturen verschiedener Branchen.",0,Bufleb,,Wilh.,,,Versicherungsagenturen verschiedener Branchen,,,,,,,,nachtrag
+basel1912-024-027,basel1912,24,27,,"Burckhardt, Wenk & Cie. erteilt Einzelprokura an Christoph Hamel. Kollektivprokura der Wwe. Olga Bernoulli-Vischer ist erloschen.",0,"Burckhardt, Wenk & Cie.",,,,,,,,,,,,,nachtrag
+basel1912-024-028,basel1912,24,28,,"Chemische Fabrik E. Stickelberger, der Gesellschafter Ludwig Strasser ist zu streichen.",0,Chemische Fabrik E. Stickelberger,,,,,,,,,,,,,nachtrag
+basel1912-024-029,basel1912,24,29,,Courvoisier-Burckhardt Ed. jetzt Direktor der Zinstragenden Ersparniskasse.,0,Courvoisier,Burckhardt,Ed.,,,Direktor der Zinstragenden Ersparniskasse,,,,,,,,surname_split nachtrag
+basel1912-024-030,basel1912,24,30,,"A. Dankner, Magazin zur Stadt St. Gallen verzeichnet nunmehr als Natur des Geschäftes: Handel in Schürzen und Strumpfwaren, Triktagen, Weisswaren u. Bijouterien.",0,Dankner,,A.,,,"Handel in Schürzen und Strumpfwaren, Triktagen, Weisswaren u. Bijouterien",,Magazin zur Stadt St. Gallen,,,,,,nachtrag
+basel1912-024-031,basel1912,24,31,,"de Montet-Beck Alb., Part., 1 Albangraben.",0,de Montet,Beck,Alb.,,,Part.,,Albangraben,1,,,,,surname_split nachtrag
+basel1912-024-032,basel1912,24,32,,"Dettwiler Johanna, jetzt Aktuarin der Vormundschaftsbehörde.",0,Dettwiler,,Johanna,,,Aktuarin der Vormundschaftsbehörde,,,,,,,,nachtrag
+basel1912-024-033,basel1912,24,33,,"Domeisen Alois, Kommis, 39 Spalenberg.",0,Domeisen,,Alois,,,Kommis,,Spalenberg,39,,,,,nachtrag
+basel1912-024-034,basel1912,24,34,,"Dreifus-Heimendinger Alb., Part., 71 Spalenring.",0,Dreifus,Heimendinger,Alb.,,,Part.,,Spalenring,71,,,,,surname_split nachtrag
+basel1912-024-035,basel1912,24,35,,"Julius Dreyfus, jetzt Marktgasse 23.",0,Dreyfus,,Julius,,,,,Marktgasse,23,,,,,nachtrag
+basel1912-024-036,basel1912,24,36,,"Droschkenanstalt Keller A.-G., Margarethenstr. 79.",0,Droschkenanstalt Keller A.-G.,,,,,,,Margarethenstr.,79,,,,,nachtrag
+basel1912-024-037,basel1912,24,37,,"Eckert Ernst jetzt Bäckermeister, 44 Kannen-feldstrasse.",0,Eckert,,Ernst,,,Bäckermeister,,Kannenfeldstrasse,44,,,,,hyphen nachtrag
+basel1912-024-038,basel1912,24,38,,"†Ehrlich-Hofmann Willy, Kaufmann, 25 Dorn-acherstr.",0,Ehrlich,Hofmann,Willy,,,Kaufmann,,Dorn-acherstr.,25,,,,,hyphen surname_split nachtrag
+basel1912-024-039,basel1912,24,39,,"Einkaufsgenossenschaft des Bäckermeistervereins Basel, Spalenvorstadt 20.",0,Einkaufsgenossenschaft des Bäckermeistervereins Basel,,,,,,,Spalenvorstadt,20,,,,,nachtrag
+basel1912-024-040,basel1912,24,40,,"Ernst Gottl., Lehrer, 22 Bruderholzweg.",0,Ernst,,Gottl.,,,Lehrer,,Bruderholzweg,22,,,,,nachtrag
+basel1912-024-041,basel1912,24,41,,"Fasnacht-Langenwalder Adolf, Zimmermstr., 180 Albanrheinweg (Werkpl.: 34 Hochstr.)",0,Fasnacht,Langenwalder,Adolf,,,Zimmermstr.,,Albanrheinweg,180,,,,,surname_split nachtrag
+basel1912-024-042,basel1912,24,42,,"Fehrenbach-Joos Otto, Schmiedges., 30 Neuen-steinerstr.",0,Fehrenbach,Joos,Otto,,,Schmiedges.,,Neuensteinerstr.,30,,,,,hyphen surname_split nachtrag
+basel1912-024-043,basel1912,24,43,,"Feldmann & Weingarten, Socinstr. 11, Handel in Papierwaren. E. Jos. Feldmann (ausw.); Aron Weingarten.",0,Feldmann & Weingarten,,,,,Handel in Papierwaren,,Socinstr.,11,,,,,nachtrag
+basel1912-024-044,basel1912,24,44,,Charles Ferrali ändert die Natur des Geschäftes in Galanteriewaren en gros. Geschäftlokal jetzt Margarethenstr. 51.,0,Ferrali,,Charles,,,Galanteriewaren en gros,,Margarethenstr.,51,,,,,nachtrag
+basel1912-024-045,basel1912,24,45,,"Ferrali Frères, Greifengasse 18, Handel in Quin-cailleriewaren. E. Alcide Ferrali; Emil Ferrali (ausw.)",0,Ferrali Frères,,,,,Handel in Quincailleriewaren,,Greifengasse,18,,,,,hyphen nachtrag
+basel1912-024-046,basel1912,24,46,,"Finkl-Sebastian Alois, Zollaufseher, 67 Hegen-heimerstr.",0,Finkl,Sebastian,Alois,,,Zollaufseher,,Hegenheimerstr.,67,,,,,hyphen surname_split nachtrag
+basel1912-024-047,basel1912,24,47,,"K. Fischer, Barfüssergasse 14, Wirtschaftsbetrieb (Wiener Restaurant). E. Karl Fischer-Mitterbauer.",0,Fischer,,K.,,,Wirtschaftsbetrieb (Wiener Restaurant),,Barfüssergasse,14,,,,,nachtrag
+basel1912-024-048,basel1912,24,48,,Wwe. Gassler-Häner in Riehen ist erloschen.,0,Gassler,Häner,,,Wwe.,,Riehen,,,,,,,surname_split nachtrag
+basel1912-024-049,basel1912,24,49,,"G. Gengenbach & Cie. erteilt Prokura an Gustav Gengenbach, Sohn.",0,Gengenbach & Cie.,,G.,,,,,,,,,,,nachtrag
+basel1912-024-050,basel1912,24,50,,"P. Geymüller erteilt Prokura an Paul Geymüller, Sohn.",0,Geymüller,,P.,,,,,,,,,,,nachtrag
+basel1912-024-051,basel1912,24,51,,"Wilhelm Gieseler, Centralbahnstr. 15, Hotel und Restaurant (Hotel Bristol). E. Wilh. Gieseler-Enders.",0,Gieseler,,Wilhelm,,,Hotel und Restaurant (Hotel Bristol),,Centralbahnstr.,15,,,,,nachtrag
+basel1912-024-052,basel1912,24,52,,"†Glühstrumpffabrik Basel Albert Scheidegger, Baumgartenweg 7, Fabrikation, Vertrieb und Export des geflochtenen Remie-Seiden-Rippen-Glühkörpers Kohinoor sowie des patentierten Glühkörperhalters „Tadellos“ etc. E. Albert Scheidegger-Wenger.",0,Glühstrumpffabrik Basel Albert Scheidegger,,,,,"Fabrikation, Vertrieb und Export",,Baumgartenweg,7,,,,,nachtrag
+basel1912-024-053,basel1912,24,53,,"Goll-Hérolde René, Kaufmann jetzt 94 Gotthelf-strasse.",0,Goll,Hérolde,René,,,Kaufmann,,Gotthelfstrasse,94,,,,,hyphen surname_split nachtrag
+basel1912-024-054,basel1912,24,54,,"Gonschor Franz, Apothekergeh., 17 Steinenvorst.",0,Gonschor,,Franz,,,Apothekergeh.,,Steinenvorst.,17,,,,,nachtrag
+basel1912-024-055,basel1912,24,55,,"Hersche-Gräser Franz, Apothekergeh., 10 Enten-weidstr.",0,Hersche,Gräser,Franz,,,Apothekergeh.,,Entenweidstr.,10,,,,,hyphen surname_split nachtrag
+basel1912-024-056,basel1912,24,56,,Hofmann & Helfenberger ist erloschen.,0,Hofmann & Helfenberger,,,,,,,,,,,,,nachtrag
+basel1912-024-057,basel1912,24,57,,"Hoinkis-Walz Karl, Zollaufseher, 4 Entenweidstr.",0,Hoinkis,Walz,Karl,,,Zollaufseher,,Entenweidstr.,4,,,,,surname_split nachtrag
+basel1912-025-001,basel1912,25,1,,Jacques Jauslin ist erloschen.,0,Jauslin,,Jacques,,,,,,,,,,,nachtrag
+basel1912-025-002,basel1912,25,2,,Jenny Karolina jetzt Mitinhaberin eines Weisswarengeschäfts; ☎Gesch.: 24a Falknerstr.,0,Jenny,,Karolina,,,Mitinhaberin eines Weisswarengeschäfts,,Falknerstr.,24a,,1,,,nachtrag
+basel1912-025-003,basel1912,25,3,,"☎InternationaleSpeditions-Gesellschaft Schneider&Cie., Totentanz 18, Spedition, Kommission u. Internationale Transporte. E. Wwe. Josephine Wilhelmine Schneider Sacher; P. Karl Theophil Rohr; Karl Paul Wilh. Bühler.",0,Schneider,Cie.,Cie.,,,"Spedition, Kommission u. Internationale Transporte",,Totentanz,18,,1,,,nachtrag
+basel1912-025-004,basel1912,25,4,,"Käll Marg., Turnlehrerin jetzt 46 Jungstr.",0,Käll,,Marg.,,,Turnlehrerin,,Jungstr.,46,,,,,nachtrag
+basel1912-025-005,basel1912,25,5,,"U. Kapp, Albanvorstadt 74, Wirtschaftsbetrieb. E. Ulr. Kapp-Huber.",0,Kapp,,U.,,,Wirtschaftsbetrieb,,Albanvorstadt,74,,,,,nachtrag
+basel1912-025-006,basel1912,25,6,,"Kennel-Stooss Eug., Schneidermstr. jetzt 4 Leonhardsgraben.",0,Kennel,Stooss,Eug.,,,Schneidermstr.,,Leonhardsgraben,4,,,,,nachtrag
+basel1912-025-007,basel1912,25,7,,"Kiendl-Fest Ludw., Fuhrhalter, 58 Gasstr.",0,Kiendl,Fest,Ludw.,,,Fuhrhalter,,Gasstr.,58,,,,,nachtrag
+basel1912-025-008,basel1912,25,8,,"☎Kienzle & Seifert Atelier für Raumkunst und Kunstgewerbe, Gundeldingerstr. 99. E. Otto Kienzle-Wirz; Fritz Seifert.",0,Kienzle,Seifert,& Seifert,,,Atelier für Raumkunst und Kunstgewerbe,,Gundeldingerstr.,99,,1,,,nachtrag
+basel1912-025-009,basel1912,25,9,,"Ernst Klees, Klingelbergstr. 89, Photographische Kunst- und Verlagsanstalt, Spezialität in Ansichtskarten. E. Ernst Klees.",0,Klees,,Ernst,,,"Photographische Kunst- und Verlagsanstalt, Spezialität in Ansichtskarten",,Klingelbergstr.,89,,,,,nachtrag
+basel1912-025-010,basel1912,25,10,,Kopfmann-Meier Wilh. jetzt 100 Hegenheimerstr.,0,Kopfmann,Meier,Wilh.,,,,,Hegenheimerstr.,100,,,,,nachtrag
+basel1912-025-011,basel1912,25,11,,"Auguste Letulé, ist erloschen.",0,Letulé,,Auguste,,,,,,,,,,,nachtrag
+basel1912-025-012,basel1912,25,12,,"☎Lichti-Knus Edmund, Apotheker, 20 Greifeng.",0,Lichti,Knus,Edmund,,,Apotheker,,Greifeng.,20,,1,,,nachtrag
+basel1912-025-013,basel1912,25,13,,"☎Ed. Lichti, Greifengasse 20, Apotheke (Löwenapotheke). E. Edm. Lichti-Knus.",0,Lichti,,Ed.,,,Apotheke (Löwenapotheke),,Greifengasse,20,,1,,,nachtrag
+basel1912-025-014,basel1912,25,14,,"M. Lindemann A. Letulé's Nachf., Freiestrasse 36, Korsettengeschäft. E. Frau Margaretha Lindemann-Poppelauer; P. Arthur Lindemann-Poppelauer.",0,Lindemann,,M.,,,Korsettengeschäft,,Freiestrasse,36,,,,,nachtrag
+basel1912-025-015,basel1912,25,15,,☎Linder Otto jetzt 85 Spalenring.,0,Linder,,Otto,,,,,Spalenring,85,,1,,,nachtrag
+basel1912-025-016,basel1912,25,16,,"Mayer Karl, Kaufmann, 5 Schillerstr.",0,Mayer,,Karl,,,Kaufmann,,Schillerstr.,5,,,,,nachtrag
+basel1912-025-017,basel1912,25,17,,"☎A. Niebergall & Cie., Schützenmattstr. 83, Handel in Thee und Kolonialprodukten. E. Aug. Niebergall-Siegfried.",0,Niebergall,Cie.,A.,,,Handel in Thee und Kolonialprodukten,,Schützenmattstr.,83,,1,,,nachtrag
+basel1912-025-018,basel1912,25,18,,C. Niebergall & Cie. ist erloschen.,0,Niebergall,Cie.,C.,,,,,,,,,,,nachtrag
+basel1912-025-019,basel1912,25,19,,Casimir Nienhaus Wwe. ist erloschen.,0,Nienhaus,,Casimir,,Wwe.,,,,,,,,,nachtrag
+basel1912-025-020,basel1912,25,20,,G. Oswald-Kopp ist erloschen.,0,Oswald,Kopp,G.,,,,,,,,,,,nachtrag
+basel1912-025-021,basel1912,25,21,,"S. Picard-Hammel, Küchengasse 3, Depot der Firma Weill frères Société Vosgienne in Remiremont (Frankreich) für Schuhwaren. E. Samuel Picard-Hammel.",0,Picard,Hammel,S.,,,Depot der Firma Weill frères Société Vosgienne in Remiremont (Frankreich) für Schuhwaren,,Küchengasse,3,,,,,nachtrag
+basel1912-025-022,basel1912,25,22,,Pregger-Kleiner Friedr. jetzt 40 Drahtzugstr.,0,Pregger,Kleiner,Friedr.,,,,,Drahtzugstr.,40,,,,,nachtrag
+basel1912-025-023,basel1912,25,23,,"☎Reber Dr. Max, Arzt, 7 Schützengr.",0,Reber,,Max,Dr.,,Arzt,,Schützengr.,7,,1,,,nachtrag
+basel1912-025-024,basel1912,25,24,,"Achilles Ruffio, Gerbergasse 45, Geschäftsbureau, Verwaltungen und Vermietungen. E. Achilles Ruffio.",0,Ruffio,,Achilles,,,"Geschäftsbureau, Verwaltungen und Vermietungen",,Gerbergasse,45,,,,,nachtrag
+basel1912-025-025,basel1912,25,25,,Albert Scheidegger ist erloschen.,0,Scheidegger,,Albert,,,,,,,,,,,nachtrag
+basel1912-025-026,basel1912,25,26,,"J. Schiesser, Rümelinbachweg 9, Handel in Gasbeleuchtungsartikeln. E. Joh. Jak. Fridolin Schiesser.",0,Schiesser,,J.,,,Handel in Gasbeleuchtungsartikeln,,Rümelinbachweg,9,,,,,nachtrag
+basel1912-025-027,basel1912,25,27,,Erhard Schneider & Cie. ist erloschen.,0,Schneider,Cie.,Erhard,,,,,,,,,,,nachtrag
+basel1912-025-028,basel1912,25,28,,"L. Schmid, Natur des Geschäftes nur noch Zigarrenhandlung. Geschäftsdomicil jetzt 1 Centralbahnplatz.",0,Schmid,,L.,,,Zigarrenhandlung,,Centralbahnplatz,1,,,,,nachtrag
+basel1912-025-029,basel1912,25,29,,Verein für populäre Kunstpflege jetzt Präsident: Dr. Hermann Siegrist; Vizepräsident: Prof. Dr. Ernst Heidrich in Arlesheim.,0,Verein für populäre Kunstpflege,,,,,Präsident: Dr. Hermann Siegrist; Vizepräsident: Prof. Dr. Ernst Heidrich,,Arlesheim,,,,,,nachtrag
+basel1912-025-030,basel1912,25,30,,Vest-Greppin Rud. jetzt 35 Burgunderstr.,0,Vest,Greppin,Rud.,,,,,Burgunderstr.,35,,,,,nachtrag
+basel1912-025-031,basel1912,25,31,,"Vogt-Göpfert Jak., Gipsmeister, 15 Allschwilerstr. (Dom.)",0,Vogt,Göpfert,Jak.,,,Gipsmeister,,Allschwilerstr.,15,,,,,nachtrag
+basel1912-025-032,basel1912,25,32,,"— Vogt L., Malermstr., 85 Allschwilerstr. (Dom.)",1,Vogt,,L.,,,Malermstr.,,Allschwilerstr.,85,,,,,nachtrag
+basel1912-025-033,basel1912,25,33,,☎A. Wezstein jetzt Marktgasse 11.,0,Wezstein,,A.,,,,,Marktgasse,11,,1,,,nachtrag
+basel1912-025-034,basel1912,25,34,,"Wohlfart & Eberhard, Theaterstr. 2, Gasthofbetrieb und Restaurant (Hotel Habsburg) E. Max Wohlfart; Anna Maria Eberhard.",0,Wohlfart,Eberhard,& Eberhard,,,Gasthofbetrieb und Restaurant (Hotel Habsburg),,Theaterstr.,2,,,,,nachtrag
+basel1912-025-035,basel1912,25,35,,"☎Zinstragende Ersparniskasse, Albangraben 3, Annahme von Ersparnissen bis zu einer mässig bemessenen Höchstsumme. Förderung des Sparsinnes und Anlage sicherer Ersparnisse. Stiftung der Gesellschaft zur Beförderung des Guten mit Gemeinnützigkeit. (☎Filiale: 162 Claragr.)",0,Zinstragende Ersparniskasse,,,,,Annahme von Ersparnissen bis zu einer mässig bemessenen Höchstsumme. Förderung des Sparsinnes und Anlage sicherer Ersparnisse. Stiftung der Gesellschaft zur Beförderung des Guten mit Gemeinnützigkeit.,,Albangraben,3,,1,,,nachtrag
+basel1912-025-036,basel1912,25,36,,"Zündorf-Birkhofer Ernst, Zivilingenieur, 21 Holbeinstr. (Bureau: 3 Nadelberg.)",0,Zündorf,Birkhofer,Ernst,,,Zivilingenieur,,Holbeinstr.,21,,,,,nachtrag
+basel1912-025-037,basel1912,25,37,Telephon (☎) haben ferner:,"☎Chemigraphische Kunstanstalt A. Steiner, Johannisring 51.",0,Steiner,,A.,,,Chemigraphische Kunstanstalt,,Johannisring,51,,1,,,nachtrag
+basel1912-025-038,basel1912,25,38,Telephon (☎) haben ferner:,"☎Damsöhn-Ried Christ., Wirt, 123 Mülhauserstr.",0,Damsöhn,Ried,Christ.,,,Wirt,,Mülhauserstr.,123,,1,,,nachtrag
+basel1912-025-039,basel1912,25,39,Telephon (☎) haben ferner:,"☎Gieseler-Enders Wilh., Gastw., 15 Centralbahnstr.",0,Gieseler,Enders,Wilh.,,,Gastw.,,Centralbahnstr.,15,,1,,,nachtrag
+basel1912-025-040,basel1912,25,40,Telephon (☎) haben ferner:,"☎Heck-Nägeli Karl, Metzgermstr., 41 Klingentalstr.",0,Heck,Nägeli,Karl,,,Metzgermstr.,,Klingentalstr.,41,,1,,,nachtrag
+basel1912-025-041,basel1912,25,41,Telephon (☎) haben ferner:,"☎Meyer-Seifert Camille, Malermstr., 30 Burgfelderstr.",0,Meyer,Seifert,Camille,,,Malermstr.,,Burgfelderstr.,30,,1,,,nachtrag
+basel1912-025-042,basel1912,25,42,Telephon (☎) haben ferner:,"☎Muntwyler-Bots Wilh., Schmiedmstr., 24 Hochstr.",0,Muntwyler,Bots,Wilh.,,,Schmiedmstr.,,Hochstr.,24,,1,,,nachtrag
+basel1912-025-043,basel1912,25,43,Telephon (☎) haben ferner:,"☎Urscheler-Schenker Rob., 18 Nadelberg.",0,Urscheler,Schenker,Rob.,,,,,Nadelberg,18,,1,,,nachtrag

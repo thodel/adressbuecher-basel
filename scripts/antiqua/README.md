@@ -11,8 +11,8 @@ stehen sie, damit nachvollziehbar ist, wie `data/qwen/<Jahr>/entries.csv.gz` ent
 3. `collect.py --fix-allianz` (`basel_allianz.py`, Tests in `tests/test_basel_allianz.py`): Allianznamen in Folgeeinträgen
    ergänzt (`alliance_dash`, 30 775), falsche ersetzt (`alliance_korr`, 7117) oder geleert (`alliance_leer`, 9305).
 4. `bereinigen.py`: einmalig, 4.12.2026. 629 Zeilen entfernt, die keine Einträge sind (Anzeigen, Behörden und Strassen von
-   Riehen, Rand der Nachbarseite, Hinweise). Die Seiten stehen im Skript. `data/qwen/` (Commit ad331cc) ist älter als dieser
-   Schritt: 1908 Bild 360 und 1910 Bild 280 enthalten dort noch Zeilen vom Rand der Nachbarseite.
+   Riehen, Rand der Nachbarseite, Hinweise). Die Seiten stehen im Skript. In `data/qwen/`
+   seit der Übernahme von 1911–1914 enthalten.
 
 Die Lesungen vor jeder Änderung liegen auf tei und auf dem Forschungsspeicher in `full/basel<Jahr>/korrektur/`.
 

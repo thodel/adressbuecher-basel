@@ -1,5 +1,7 @@
 # Auftrag: gelesene Basler Antiqua-Bände übernehmen
 
+**Erledigt am 4.12.2026:** Alle Bände 1877–1914 sind übernommen. Die Anleitung bleibt für spätere Nachlesungen.
+
 Anleitung für den geplanten Claude-Auftrag (1908–1914). Auf tei liest `bs_weekly.py` (cron in
 `/home/dh/adressbuch_qwen/weekly_basel`) einen Band nach dem anderen mit qwen3.8, rund 6 Stunden je Band. Zeiten in MEZ.
 

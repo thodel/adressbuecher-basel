@@ -1,6 +1,6 @@
 # adressbuecher-basel
 
-Auswertung der Adressbücher der Stadt Basel 1841–1910 (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei;
+Auswertung der Adressbücher der Stadt Basel 1841–1914 (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei;
 1911–1914 werden gelesen).
 
 Nebengeleis zu [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau) mit
@@ -38,7 +38,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 - **1900 liegt unter der Schwelle** (Ziehung 2: 31 von 40, 78 %) und ist auf Entscheid von Tobias vom 02.12.2026 trotzdem
   übernommen: Etwa jeder fünfte Eintrag hat einen Fehler in mindestens einem Feld.
 - **Bekannte Lücke:** Rund 3 % der Einträge (1908–1910 in der Stichprobe 6 von 119) tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
-  also nicht vollständig (12 601 Zeichen sind aus den Nachbarbänden ergänzt, unten). Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
+  also nicht vollständig (18 386 Zeichen sind aus den Nachbarbänden ergänzt, unten). Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
   Bände» (`81_baende.py`) gibt es nur für 1841–1862.
 - **Grenze zum Berufsregister:** In 15 Bänden (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907) zählten bis 03.12.2026 die
   ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4500 Einträge ohne Rubrik. Berichtigt;
@@ -58,23 +58,26 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   berichtigt (`residual` nennt «nachtrag»). Wer umgezogen ist, steht darum 1910 zweimal, mit alter und neuer Adresse. Meldungen ohne
   Adresse («ist erloschen», Prokura) und der Bankrat der Kantonalbank auf Bild 23 fehlen.
 
-- **1911 ist gelesen, aber nicht übernommen** (`HOLD` in `04_antiqua.py`): Ziehung 1 ergab 29 von 37 voll korrekt (78 %), Ziehung 2 nach
-  den neuen Strassenregeln 29 von 40 (73 %). 9 der 19 Fehler sind allein ein fehlendes Telefonzeichen, meist im Berufsregister. Die Nachträge
-  (Bild 22/23) und die letzte Seite des Berufsregisters (Bild 597) liegen am Bild geprüft in `data/qwen/1911/nachtrag.csv` bereit. Bild 492–501
-  ist ein eigenes Verzeichnis der Gemeinde Riehen und gehört nicht zur Stadt; es ist nicht umgewandelt.
+- **1911–1914** sind seit 04.12.2026 übernommen. 1911 war zurückgestellt (29 von 37, dann 29 von 40; 9 der 19 Fehler waren allein fehlende Telefonzeichen).
+  Mit dem Band 1912 als Nachbar liessen sich die Zeichen ergänzen, und auf Entscheid von Tobias gab es eine dritte Ziehung: 32 von 37. 1914 bestand in der zweiten
+  Ziehung (33 von 39). Nach dem Z der Stadt folgen eigene Verzeichnisse der Gemeinden Riehen und Bettingen; sie sind gelesen (in `data/qwen/`), aber nicht umgewandelt.
+  Die Nachträge vor dem Verzeichnis gehören dazu (1911 Bild 22/23, 1912 Bild 24/25, 1913 Bild 26, 1914 Bild 24/25); jene von 1911 sind am Bild geprüft, die übrigen nur gelesen.
+- **Systematische Verlesungen** (04.12.2026, gefunden im Jahresvergleich, am Seitenbild bestätigt, berichtigt in allen Bänden): «Johannisring», «Johannisvorst.» sind immer
+  «Johannsring», «Johannsvorst.» (bis 1898 «Johannvorst.»); «Hünigerstr.» → «Hüningerstr.», «Bärswilerstr.» → «Bärschwilerstr.», «Rüttimeyerstr.» → «Rütimeyerstr.»,
+  «Metzgerstr.» → «Metzerstr.», «Kemptserweg» → «Kembserweg» und weitere (`MISREAD`); im Beruf «Feger» → «Ferger». «— Leopold, Kaufm.» ist ein Vorname, kein Allianzname.
 - **Letzte Seite des Berufsregisters:** 1895 (Bild 505) und 1909 (Bild 811) fehlte sie, zusammen 5 Einträge; am Bild gelesen in
   `data/qwen/<Jahr>/nachtrag.csv`.
 - **Prüfung auf Lesefehler** (`scripts/70_jahresvergleich.py`, rund 1 Minute): Die Einträge ändern sich von Jahr zu Jahr kaum. Das Skript
   verkettet dieselbe Person über die Bände und meldet, was nicht dazu passt; die Regeln stehen im Kopf. Ergebnis (04.12.2026, Bände
-  1877–1910): `data/review/jahresvergleich.csv.gz` (je Verdacht eine Zeile mit der Form der Nachbarbände) und
+  1877–1914): `data/review/jahresvergleich.csv.gz` (je Verdacht eine Zeile mit der Form der Nachbarbände) und
   `jahresvergleich_baende.csv` (Zahlen je Band). Es wird nichts berichtigt.
-  - 977 902 von 1 109 470 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 21 523 (2 %) sind stark verdächtig. Vor den Berichtigungen vom 03.12. waren es
+  - 1 192 327 von 1 343 322 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 21 980 (2 %) sind stark verdächtig. Vor den Berichtigungen vom 03.12. waren es
     44 800, darunter 14 000 fehlende Telefonzeichen (nächster Punkt): Die häufigsten so gefundenen Strassen («Steinenvorstr.» → «Steinenvorst.», «Ochseg.» → «Ochseng.», «Johanningweg» →
     «Johannringweg») berichtigt `04_antiqua.py` jetzt (`MISREAD`, `VORSTR`), dazu Trennstriche im Strassennamen («Alban-vorst.»).
-  - **Telefonzeichen ergänzt** (Entscheid von Tobias, 03.12.2026): 12 601 Einträge haben im Band davor und danach ein Telefonzeichen und in
+  - **Telefonzeichen ergänzt** (Entscheid von Tobias, 03.12.2026): 18 386 Einträge haben im Band davor und danach ein Telefonzeichen und in
     mindestens einem der beiden Nachbarbände, hier aber las qwen keines. `phone_flag` ist dort gesetzt, `residual` nennt «Telefonzeichen
-    ergänzt»; die Liste steht in `data/qwen/telefon_ergaenzt.csv`. Am Seitenbild 42 von 43 richtig. Als Beleg zählen nur gelesene Zeichen. Für
-    1910 fehlt noch der Band danach (1911 ist zurückgestellt). Nach neuen oder nachgelesenen Bänden: `04_antiqua.py`,
+    ergänzt»; die Liste steht in `data/qwen/telefon_ergaenzt.csv`. Am Seitenbild 42 von 43 richtig. Als Beleg zählen nur gelesene Zeichen. Im
+    letzten Band (1914) muss das Zeichen im Band davor und in einem weiteren der drei Bände davor stehen, an der gleichen Adresse: 809 Einträge, am Bild 26 von 29 richtig. Nach neuen oder nachgelesenen Bänden: `04_antiqua.py`,
     `70_jahresvergleich.py`, `04_antiqua.py`.
   - **Trefferquote am Seitenbild** (`jahresvergleich_stichprobe.csv`, 146 Fälle, beurteilt von Claude; ohne die nicht sichtbaren):
     Stufe stark: einzelne Form 10 von 11, verlesenes Wort 11 von 11. Stufe mittel: Telefonzeichen 5 von 7,
@@ -117,9 +120,13 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 | 1905 | 41421 | 7800 | 15/18 |  |
 | 1906 | 42208 | 7873 | 17/19 |  |
 | 1907 | 43458 | 7988 | 18/20 |  |
-| 1908 | 44746 | 8130 | 33/40 |  |
-| 1909 | 45839 | 8427 | 32/39 |  |
-| 1910 | 46569 | 8562 | 34/40 |  |
+| 1908 | 44709 | 8130 | 33/40 |  |
+| 1909 | 45839 | 8411 | 32/39 |  |
+| 1910 | 46525 | 8562 | 34/40 |  |
+| 1911 | 47751 | 8684 | 29/37 | 29/40, dritte 32/37 |
+| 1912 | 48841 | 8980 | 35/40 |  |
+| 1913 | 49980 | 9478 | 31/36 |  |
+| 1914 | 51392 | 9625 | 29/39 | 33/39 |
 
 Neuen Band übernehmen: Lesung nach `data/qwen/<Jahr>/`, Bereiche in `sections.csv`, `python3 scripts/04_antiqua.py`, Stichprobe,
 Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die übrigen Bände (`korrektur/data/*.json.gz`) beim Wählen.

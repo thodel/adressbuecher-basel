@@ -28,7 +28,8 @@ oder den Beruf wechselt, bleibt beim neuen Stand (A A B B). Ein Lesefehler steht
 
 4. **Telefonzeichen ergänzen** (Entscheid von Tobias, 03.12.2026): Die Fälle der Stufe `ergänzt` stehen in data/qwen/telefon_ergaenzt.csv.
    04_antiqua.py setzt dort `phone_flag` und vermerkt «Telefonzeichen ergänzt» in `residual`. Als Beleg zählen hier nur gelesene Zeichen,
-   nie ergänzte. Nach neuen oder nachgelesenen Bänden: 04_antiqua.py, 70_jahresvergleich.py, 04_antiqua.py. Am Bild 42 von 43 richtig.
+   nie ergänzte. Im letzten Band (1914) gibt es kein «danach»: Dort muss das Zeichen im Band davor und in einem weiteren der drei Bände
+   davor stehen, an der gleichen Adresse. Nach neuen oder nachgelesenen Bänden: 04_antiqua.py, 70_jahresvergleich.py, 04_antiqua.py. Am Bild 42 von 43 richtig.
 
 Sonst ist das Ergebnis eine Verdachtsliste mit der Form der Nachbarn. Es wird nichts weiter berichtigt: Auch die Nachbarn können verlesen sein, und der
 Druck hat eigene Fehler. Was in allen Bänden gleich verlesen ist, oder wer nur in einem Band steht, bleibt unentdeckt.
@@ -59,6 +60,7 @@ LEARN = 2              # Personen, bei denen ein Wort als verlesen belegt sein m
 SHARE = 1 / 3          # höchster Anteil einer verlesenen Form neben der richtigen im selben Band
 STABLE = 0.2           # Personen mit der anderen Form, gemessen an denen, bei denen das Wort gleich bleibt
 VARIANT = 0.1          # Form mindestens so häufig (Anteil an der Nachbarform): Schreibvariante
+LAST = max((p.stem[-4:] for p in CSV_DIR.glob("04_entries_1[89][0-9][0-9].csv")), default="")     # letzter Band: kein Nachfolger als Beleg
 FIELDS = ("surname", "alliance_name", "forename", "occupation", "street", "building_no", "phone", "eintrag")
 SUFFIX = (("strasse", "str"), ("str", "str"), ("gasse", "g"), ("graben", "gr"), ("platz", "pl"), ("vorstadt", "vorst"),
           ("vorst", "vorst"), ("berg", "bg"), ("anlage", "anl"), ("anl", "anl"), ("weg", "w"), ("gässlein", "gässl"), ("gässl", "gässl"),
@@ -302,6 +304,9 @@ def compare(e: dict, ch: list[dict], freq: dict, learned: dict) -> list[dict]:
         if near_b and near_a:
             next_to = side["davor"][-1]["phone"] or side["danach"][0]["phone"]
             hit("phone", "telefon", "ergänzt" if next_to else "mittel", "", "☎ davor und danach" if next_to else "☎ davor und danach, nicht in den Nachbarbänden")
+        elif v0 == LAST and side["davor"] and side["davor"][-1] in home and side["davor"][-1]["phone"] \
+                and sum(n in home and bool(n["phone"]) for n in side["davor"][-3:]) >= 2:
+            hit("phone", "telefon", "ergänzt", "", "☎ im Band davor und noch einmal davor, gleiche Adresse (letzter Band)")
         elif any(n["phone"] for n in side["gleich"] if n in home):
             hit("phone", "telefon", "mittel", "", "☎ im anderen Verzeichnis")
         elif near_b and any(n["phone"] for n in side["davor"] if n in home):

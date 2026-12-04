@@ -2192,7 +2192,7 @@ entry_id,volume,page,section,line_from,line_to,entry_type,owner_flag,dash_prefix
 1877-berufe-273-E049,1877,273,berufe,,,person,,,Hartmann,,Maurer,,Wilh.,,,,,,,1,,Petersg.,2,neu,,,Schmiede,qwen3.8-27b,high,,"Hartmann-Maurer Wilh., 2 Petersg."
 1877-berufe-273-E050,1877,273,berufe,,,person,,,Hausammann,,Bührer,,Joh.,,,,,,,1,,Spalenberg,8,neu,,,Schmiede,qwen3.8-27b,high,,"Hausammann-Bührer Joh., 8 Spalenberg."
 1877-berufe-273-E051,1877,273,berufe,,,person,,,Hauser,,Lenzi,,Ant.,,,,,,,1,,Greifeng.,23,neu,,,Schmiede,qwen3.8-27b,high,,"Hauser-Lenzi Ant., 23 Greifeng."
-1877-berufe-273-E052,1877,273,berufe,,,person,,1,Hauser,1,Merz,,Ignaz,,,,,,,1,,Leonhardsstapelberg,2,neu,,,Schmiede,qwen3.8-27b,medium,street_rare,"— -Merz Ignaz, 2 Leonhardsstapelberg."
+1877-berufe-273-E052,1877,273,berufe,,,person,,1,Hauser,1,Merz,,Ignaz,,,,,,,1,,Leonhardsstapfelberg,2,neu,,,Schmiede,qwen3.8-27b,high,Strasse gelesen «Leonhardsstapelberg.»; street_rare,"— -Merz Ignaz, 2 Leonhardsstapelberg."
 1877-berufe-273-E053,1877,273,berufe,,,person,,,Heitz,,Knecht,,Ludw.,,,,,,,1,,Clarastr.,21,neu,,,Schmiede,qwen3.8-27b,high,,"Heitz-Knecht Ludw., 21 Clarastr."
 1877-berufe-273-E054,1877,273,berufe,,,person,,1,Heitz,1,Schneiter,,Thomas,,,,,,,1,,Schneiderg.,32,neu,,,Schmiede,qwen3.8-27b,high,,"— -Schneiter Thomas, 32 Schneiderg."
 1877-berufe-273-E055,1877,273,berufe,,,person,,,Henke,,Hog,,Joh.,,,,,,,1,,Schwaneng.,10,neu,,,Schmiede,qwen3.8-27b,high,,"Henke-Hog Joh., 10 Schwaneng."

@@ -1,0 +1,62 @@
+entry_id,volume,page,seq,heading,text,dash_prefix,surname,alliance_name,forename,title,civil_status,occupation,origin,street,building_no,district,phone,old_no,new_no,qa_flags
+basel1914-024-001,basel1914,24,1,,"Aktiengesellschaft zum Eichbaum, Freiestr. 107. Erwerb und Verwaltung der Liegenschaft zum Eichbaum.",0,Aktiengesellschaft zum Eichbaum,,,,,Erwerb und Verwaltung der Liegenschaft zum Eichbaum,,Freiestr.,107,,,,,nachtrag
+basel1914-024-002,basel1914,24,2,,"Amerikanisches Konsulat (Konsulat der Vereinig. Staaten von Nord-Amerika), jetzt Dufour-strasse 53.",0,Amerikanisches Konsulat,,,,,Konsulat der Vereinig. Staaten von Nord-Amerika,,Dufour-strasse,53,,,,,hyphen nachtrag
+basel1914-024-003,basel1914,24,3,,"Angst-Ziegler Heinr., Schneiderges., 40 Steinentorstr.",0,Angst,Ziegler,Heinr.,,,Schneiderges.,,Steinentorstr.,40,,,,,surname_split nachtrag
+basel1914-024-004,basel1914,24,4,,"Anilinfarben- und Extract-Fabriken vormals Joh. Rud. Geigy, ändert ab in J. R. Geigy A.-G.",0,Anilinfarben- und Extract-Fabriken,,,,,,,,,,,,,nachtrag
+basel1914-024-005,basel1914,24,5,,"Athenstaedt Heinr., bad. Regierungsassessor, 18 Missionsstr.",0,Athenstaedt,,Heinr.,,,bad. Regierungsassessor,,Missionsstr.,18,,,,,nachtrag
+basel1914-024-006,basel1914,24,6,,"Au Printemps H. Bodenheimer, jetzt Freiestr. 29.",0,Au Printemps,,H. Bodenheimer,,,,,Freiestr.,29,,,,,nachtrag
+basel1914-024-007,basel1914,24,7,,"Baader-Rimsberger Hugo, Metzger, 87 Lothringerstr.",0,Baader,Rimsberger,Hugo,,,Metzger,,Lothringerstr.,87,,,,,surname_split nachtrag
+basel1914-024-008,basel1914,24,8,,"Balsiger Adolf, Reisender, 9 Davidsbodenstr.",0,Balsiger,,Adolf,,,Reisender,,Davidsbodenstr.,9,,,,,nachtrag
+basel1914-024-009,basel1914,24,9,,"Barbey-Cazzaniga Paul, Malerges., 100 Riehenteichstr.",0,Barbey,Cazzaniga,Paul,,,Malerges.,,Riehenteichstr.,100,,,,,surname_split nachtrag
+basel1914-024-010,basel1914,24,10,,Basler Bürsten- und Pinselfabrik Steib & Cie. erteilt Prokura an Wilhelm Strasser.,0,Basler Bürsten- und Pinselfabrik Steib & Cie.,,,,,erteilt Prokura an Wilhelm Strasser,,,,,,,,nachtrag
+basel1914-024-011,basel1914,24,11,,"Basler Unterrichts-Kontor G. Walz, die Prokura von Theodor Walz-Seiser ist erloschen; Domizil jetzt 74 Freiestr.",0,Basler Unterrichts-Kontor G. Walz,,,,,die Prokura von Theodor Walz-Seiser ist erloschen,,Freiestr.,74,,,,,nachtrag
+basel1914-024-012,basel1914,24,12,,"Baumann-Ramey Emil, Part., 85 Johannisring.",0,Baumann,Ramey,Emil,,,Part.,,Johannisring.,85,,,,,surname_split nachtrag
+basel1914-024-013,basel1914,24,13,,"Baumstark David, 8 Gempenstr., jetzt Direktor.",0,Baumstark,,David,,,jetzt Direktor,,Gempenstr.,8,,,,,nachtrag
+basel1914-024-014,basel1914,24,14,,"Karl Bayer-Schmidt, Gärtnerstr. 55, Wirtschaftsbetrieb (zum Tramhof). E. Karl Bayer-Schmidt.",0,Karl Bayer,Schmidt,,,,Wirtschaftsbetrieb (zum Tramhof),,Gärtnerstr.,55,,,,,surname_split nachtrag
+basel1914-024-015,basel1914,24,15,,"Beck-Stoll Wilh., Malerges., 9 Lindenberg.",0,Beck,Stoll,Wilh.,,,Malerges.,,Lindenberg.,9,,,,,surname_split nachtrag
+basel1914-024-016,basel1914,24,16,,"Becker-Gasser Cosmos, Ingenieur, 96 Güterstr.",0,Becker,Gasser,Cosmos,,,Ingenieur,,Güterstr.,96,,,,,surname_split nachtrag
+basel1914-024-017,basel1914,24,17,,"Begelsbacher-Ernst Bernhard, Bankmeister, 56 Feldbergstr.",0,Begelsbacher,Ernst,Bernhard,,,Bankmeister,,Feldbergstr.,56,,,,,surname_split nachtrag
+basel1914-024-018,basel1914,24,18,,"Benz-Steiner Gottfr., Farbarb., 151 Mauerstr.",0,Benz,Steiner,Gottfr.,,,Farbarb.,,Mauerstr.,151,,,,,surname_split nachtrag
+basel1914-024-019,basel1914,24,19,,"Bollag Markus, Schriftsteller, 5 Klingelbergstr.",0,Bollag,,Markus,,,Schriftsteller,,Klingelbergstr.,5,,,,,nachtrag
+basel1914-024-020,basel1914,24,20,,"Bräuninger Ed., Apothekergeh., 81 Steinvorstr.",0,Bräuninger,,Ed.,,,Apothekergeh.,,Steinvorstr.,81,,,,,nachtrag
+basel1914-024-021,basel1914,24,21,,"Braun-Eichenberger gesch. Schönholzer Marie, 36 Florastr.",0,Braun,Eichenberger,Marie,,gesch. Schönholzer,,,Florastr.,36,,,,,surname_split nachtrag
+basel1914-024-022,basel1914,24,22,,"F. Briden, Inselstr. 51, Apotheke und Drogerie (Kleinhüningerapotheke). E. Franz Briden-Jundt.",0,F. Briden,,,,,Apotheke und Drogerie (Kleinhüningerapotheke),,Inselstr.,51,,,,,nachtrag
+basel1914-024-023,basel1914,24,23,,"Brockmann Ernst, Phot.-Geh., 29 Clarastr.",0,Brockmann,,Ernst,,,Phot.-Geh.,,Clarastr.,29,,,,,nachtrag
+basel1914-024-024,basel1914,24,24,,"Bröcker Elisab., Verkäuferin, 3 Hammerstr.",0,Bröcker,,Elisab.,,,Verkäuferin,,Hammerstr.,3,,,,,nachtrag
+basel1914-024-025,basel1914,24,25,,"Bruder-Hafner Hch., Buchbindergeh., 83 Sperrstr.",0,Bruder,Hafner,Hch.,,,Buchbindergeh.,,Sperrstr.,83,,,,,surname_split nachtrag
+basel1914-024-026,basel1914,24,26,,"Brunschwig B., ist erloschen.",0,Brunschwig,,B.,,,ist erloschen,,,,,,,,nachtrag
+basel1914-024-027,basel1914,24,27,,"David Brunschwig ändert ab in David Brunschwig & Sohn, Schützengraben 23. Handel u. Export in Seidenstoffen, Seidenbändern, Seidentüchern und Stickereien en gros. E. David Brunschwig-Bernheim; Gaston Brunschwig-Weyl.",0,David Brunschwig,,,,,"Handel u. Export in Seidenstoffen, Seidenbändern, Seidentüchern und Stickereien en gros",,Schützengraben,23,,,,,nachtrag
+basel1914-024-028,basel1914,24,28,,"Burckhardt-Zoeller Walter, Buchhalter, 104 Voltastr.",0,Burckhardt,Zoeller,Walter,,,Buchhalter,,Voltastr.,104,,,,,surname_split nachtrag
+basel1914-024-029,basel1914,24,29,,"Burger-Kehl & Cie., ist erloschen.",0,Burger-Kehl & Cie.,,,,,ist erloschen,,,,,,,,nachtrag
+basel1914-024-030,basel1914,24,30,,"J. Burghardt-Strub ändert ab in J. Burghardt-Strub Wwe., Nadelberg 36, Handel in Cigarren, Tabak, Pfeifen und Spazierstöcken. E. Wwe. Berta Burghardt-Strub.",0,J. Burghardt,Strub,,,Wwe.,"Handel in Cigarren, Tabak, Pfeifen und Spazierstöcken",,Nadelberg,36,,,,,surname_split nachtrag
+basel1914-024-031,basel1914,24,31,,"Buser Jak., Fabrikant elektrotechnischer Isoliermaterialien, 149 Holeestr.",0,Buser,,Jak.,,,Fabrikant elektrotechnischer Isoliermaterialien,,Holeestr.,149,,,,,nachtrag
+basel1914-024-032,basel1914,24,32,,"Coletti-Coletti Biondo, Südfruchthändler, 4 Glockengasse.",0,Coletti,Coletti,Biondo,,,Südfruchthändler,,Glockengasse.,4,,,,,surname_split nachtrag
+basel1914-024-033,basel1914,24,33,,"E. Conrath, jetzt Schneidergasse 7.",0,E. Conrath,,,,,,,Schneidergasse,7,,,,,nachtrag
+basel1914-024-034,basel1914,24,34,,"Cordone Marcellino, Chemiker, 104 Unt. Rheinw.",0,Cordone,,Marcellino,,,Chemiker,,Unt. Rheinw.,104,,,,,nachtrag
+basel1914-024-035,basel1914,24,35,,"Dasgupta Dr. phil. Jnanendra, Chemiker, 71 Rosentalstr.",0,Dasgupta,,Jnanendra,Dr. phil.,,Chemiker,,Rosentalstr.,71,,,,,nachtrag
+basel1914-024-036,basel1914,24,36,,"Dewern Hanna, Opernsängerin, 1 Neuensteinerstr.",0,Dewern,,Hanna,,,Opernsängerin,,Neuensteinerstr.,1,,,,,nachtrag
+basel1914-024-037,basel1914,24,37,,"Dietrich-Näf Emma, Damenschneiderin, 69 Pfefferstr.",0,Dietrich,Näf,Emma,,,Damenschneiderin,,Pfefferstr.,69,,,,,surname_split nachtrag
+basel1914-024-038,basel1914,24,38,,"Dorner Emil, 45 Fürstensteinerstr., jetzt Kaufmann.",0,Dorner,,Emil,,,jetzt Kaufmann,,Fürstensteinerstr.,45,,,,,nachtrag
+basel1914-024-039,basel1914,24,39,,Dorner & Cie. ist erloschen.,0,Dorner & Cie.,,,,,ist erloschen,,,,,,,,nachtrag
+basel1914-024-040,basel1914,24,40,,"Dorner & Co., Reinacherstr. 10, Handel in Weinen und Spirituosen, Brennerei, Import und Export etc. E. Albert Dorner-Fierz; Daniel Emil Dorner und Charles Schmutz-Vandelle (auswärts); KP. Peter Mansbendel (auswärts); Richard Kopp.",0,Dorner & Co.,,,,,"Handel in Weinen und Spirituosen, Brennerei, Import und Export etc.",,Reinacherstr.,10,,,,,nachtrag
+basel1914-024-041,basel1914,24,41,,"Eger-Grauwiler Samuel, Drechslermeister, 12 Elsässerstr. (Dom.)",0,Eger,Grauwiler,Samuel,,,Drechslermeister,,Elsässerstr.,12,,,,,surname_split nachtrag
+basel1914-024-042,basel1914,24,42,,"Enderlin-Soland gesch. Büchi Emma, 12 Maulbeerstr.",0,Enderlin,Soland,Emma,,gesch. Büchi,,,Maulbeerstr.,12,,,,,surname_split nachtrag
+basel1914-024-043,basel1914,24,43,,"Etter-Müller Jak., Metzger, 51 Hammerstr.",0,Etter,Müller,Jak.,,,Metzger,,Hammerstr.,51,,,,,surname_split nachtrag
+basel1914-024-044,basel1914,24,44,,"Exportmagazin Union J. Seifried, Spalenring 10, Export in Uhren und Bijouterien. E. Johann Seifried.",0,Exportmagazin Union J. Seifried,,,,,Export in Uhren und Bijouterien,,Spalenring,10,,,,,nachtrag
+basel1914-024-045,basel1914,24,45,,"Faber-Hufschmied Ant., Zolldeklarant, 30 Burgfelderstr.",0,Faber,Hufschmied,Ant.,,,Zolldeklarant,,Burgfelderstr.,30,,,,,surname_split nachtrag
+basel1914-024-046,basel1914,24,46,,"E. Ferralli-Ottiker, Wiener Bazar, Steinvorstr. 71 u. 54. E. Elise Ferralli-Ottiker.",0,E. Ferralli,Ottiker,,,,Wiener Bazar,,Steinvorstr.,71 u. 54,,,,,surname_split nachtrag
+basel1914-024-047,basel1914,24,47,,"Festersen-Mieg Fritz, Partik., 19 Thiersteinerallee.",0,Festersen,Mieg,Fritz,,,Partik.,,Thiersteinerallee.,19,,,,,surname_split nachtrag
+basel1914-024-048,basel1914,24,48,,Emil Fischer zum Wolf erteilt Prokura an Louis Ronca.,0,Emil Fischer zum Wolf,,,,,erteilt Prokura an Louis Ronca,,,,,,,,nachtrag
+basel1914-024-049,basel1914,24,49,,"Flüssige Brennstoffe A. G., Aeschenvorstr. 72, Erwerb, Verarbeitung u. Veräusserung von Brennstoffen aller Art, insbesondere von flüssigen Brennstoffen, vor allem von Erdöl.",0,Flüssige Brennstoffe A. G.,,,,,"Erwerb, Verarbeitung u. Veräusserung von Brennstoffen aller Art, insbesondere von flüssigen Brennstoffen, vor allem von Erdöl.",,Aeschenvorstr.,72,,,,,nachtrag
+basel1914-024-050,basel1914,24,50,,"Friedrich Aug., Verkäufer, 17 Metzerstr.",0,Friedrich,,Aug.,,,Verkäufer,,Metzerstr.,17,,,,,nachtrag
+basel1914-024-051,basel1914,24,51,,"Gerster Dr. Joh. Jak., Polikl.-Bezirksarzt, 34 Römergasse.",0,Gerster,,Joh. Jak.,Dr.,,Polikl.-Bezirksarzt,,Römergasse.,34,,,,,nachtrag
+basel1914-024-052,basel1914,24,52,,"Götze-Steilberger Sally, Geschäftsführer, 11 Mostackerstr.",0,Götze,Steilberger,Sally,,,Geschäftsführer,,Mostackerstr.,11,,,,,surname_split nachtrag
+basel1914-024-053,basel1914,24,53,,"Gstaldler-Laurent Franz, Malermeister, 101 Elsässerstr.",0,Gstaldler,Laurent,Franz,,,Malermeister,,Elsässerstr.,101,,,,,surname_split nachtrag
+basel1914-024-054,basel1914,24,54,,"Gurtner-Steidinger Rud., Bäckermeister, 65 Drahtzugstr.",0,Gurtner,Steidinger,Rud.,,,Bäckermeister,,Drahtzugstr.,65,,,,,surname_split nachtrag
+basel1914-024-055,basel1914,24,55,,"Guttmann-Rokowsky Heinrich, Kaufm., 131 Johannisring.",0,Guttmann,Rokowsky,Heinrich,,,Kaufm.,,Johannisring.,131,,,,,surname_split nachtrag
+basel1914-024-056,basel1914,24,56,,"Gyger Gottl., Betriebsinsp. d. SBB, 22 Birsigstr.",0,Gyger,,Gottl.,,,Betriebsinsp. d. SBB,,Birsigstr.,22,,,,,nachtrag
+basel1914-024-057,basel1914,24,57,,"Haerri-Oeschger Alfr., Bankkommis, 33 Bachlettenstr.",0,Haerri,Oeschger,Alfr.,,,Bankkommis,,Bachlettenstr.,33,,,,,surname_split nachtrag
+basel1914-024-058,basel1914,24,58,,"A. Hagin-Käfer, Unt. Rebgasse 24, Wirtschaftsbetrieb. E. Albert Hagin-Käfer.",0,A. Hagin,Käfer,,,,Wirtschaftsbetrieb,,Unt. Rebgasse,24,,,,,surname_split nachtrag
+basel1914-024-059,basel1914,24,59,,"Halsig Joh., Kommis, 278 Güterstr.",0,Halsig,,Joh.,,,Kommis,,Güterstr.,278,,,,,nachtrag
+basel1914-024-060,basel1914,24,60,,"Heitzmann-Gysi Karl, Inh. e. Holzkonstruktionswerkst., 25 Thannerstr.",0,Heitzmann,Gysi,Karl,,,Inh. e. Holzkonstruktionswerkst.,,Thannerstr.,25,,,,,surname_split nachtrag
+basel1914-024-061,basel1914,24,61,,G. Hörig Wwe. ist erloschen.,0,G. Hörig,,,,Wwe.,ist erloschen,,,,,,,,nachtrag

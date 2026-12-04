@@ -209,6 +209,18 @@ class Nachlese(unittest.TestCase):
         rows = [r for r in A.read("1901") if r["page"] == "531"]
         self.assertEqual((len(rows), rows[0]["surname"], rows[37]["alliance_name"], rows[38]["alliance_name"]), (75, "Wydler", "Diringer", "Eggenschwiler"))
 
+    def test_kopfname_ohne_wortabstand(self):
+        """1907 Bild 268: «Clemens» ist mit den Bänden ab 1911 öfter auch Familienname und muss trotzdem Vorname bleiben."""
+        with (A.CSV_DIR / "04_entries_1907.csv").open(encoding="utf-8") as fh:
+            self.assertEqual([(r["surname"], r["forename"]) for r in csv.DictReader(fh) if r["entry_id"] in ("1907-einwohner-268-E005", "1907-einwohner-268-E006")],
+                             [("Jeck", "Clemens"), ("Jeck", "Karl")])
+
+    def test_einzelner_name_vor_dem_beruf(self):
+        """«-Leopold, Kaufm.» (1914 Bild 305): Vorname mit verlorenem Gedankenstrich."""
+        with (A.CSV_DIR / "04_entries_1914.csv").open(encoding="utf-8") as fh:
+            r = next(x for x in csv.DictReader(fh) if x["text"].startswith("-Leopold, Kaufm., 62 Leimenstr"))
+        self.assertEqual((r["surname"], r["alliance_name"], r["forename"]), ("Marx", "", "Leopold"))
+
     def test_allianzname_in_klammern(self):
         with (A.CSV_DIR / "04_entries_1910.csv").open(encoding="utf-8") as fh:
             r = next(x for x in csv.DictReader(fh) if x["text"].startswith("— (Kohler) Adr."))
@@ -249,10 +261,28 @@ class VerleseneStrassen(unittest.TestCase):
         for read, printed in (("Steinvorstr.", "Steinenvorst."), ("Albanvorstr.", "Albanvorst."), ("Ochseg.", "Ochseng."), ("Johanningweg", "Johannringweg"),
                               ("Birmanng.", "Birmannsg."), ("Grelingerstr.", "Grellingerstr."), ("Müllhauserstr.", "Mülhauserstr."),
                               ("Herreng Grabenweg", "Herrengrabenweg"), ("Halingenstr.", "Haltingerstr."), ("Birmanngsg.", "Birmannsg."), ("Alban-vorstr.", "Albanvorst."),
-                              ("Schaurenburgerstr.", "Schauenburgerstr."), ("Thierwilerstr.", "Therwilerstr.")):
+                              ("Schaurenburgerstr.", "Schauenburgerstr."), ("Thierwilerstr.", "Therwilerstr."),
+                              ("Metzgerstr.", "Metzerstr."), ("Schlettsstadterstr.", "Schlettstadterstr."), ("Schletstaderstr.", "Schlettstadterstr."),
+                              ("Kemptserweg", "Kembserweg"), ("Kemberw.", "Kembserw."), ("Hünigerstr.", "Hüningerstr."), ("Rüttimeyerpl.", "Rütimeyerpl."),
+                              ("Rütineyerstr.", "Rütimeyerstr."), ("Ertenstr.", "Erlenstr."), ("Bärswilerstr.", "Bärschwilerstr."), ("Mülheimerstr.", "Müllheimerstr.")):
             self.assertEqual(lex.street_of(read)[0], printed)
-        for ok in ("Steinenvorst.", "Vorstadtgasse", "Müllheimerstr.", "Johannsring", "Birmannsg.", "Ochseng."):
+        for ok in ("Hüningerstr.", "Kleinhüningerstr.", "Kembserweg", "Schlettstadterstr.", "Rütimeyerstr.", "Erlenstr.", "Mülhauserstr.", "Metzerstr.", "Steinenvorst.", "Vorstadtgasse", "Müllheimerstr.", "Johannsring", "Birmannsg.", "Ochseng."):
             self.assertEqual(lex.street_of(ok), (ok, ""))
+
+
+class Johanns(unittest.TestCase):
+    """Gedruckt bis 1898 «Johannvorst.», danach «Johannsvorst.» (16 Fälle am Bild, 04.12.2026)."""
+
+    def test_strasse_beruf_und_kopfname(self):
+        conv = lambda vol, st, **kw: A.convert(vol, row(f"{kw.get('surname', 'Hug')} Karl, {kw.get('occupation', 'Kommis')}, 7 {st}", page=30, forename="Karl", street=st,
+                                                         building_no="7", **{"surname": "Hug", "more": [], **kw}), A.Lexicon({}), {"alle": defaultdict(set)})[0]
+        self.assertEqual(conv("1890", "Johannisplatz")["street_raw"], "Johannplatz")
+        self.assertEqual(conv("1912", "Johannisvorst.")["street_raw"], "Johannsvorst.")
+        self.assertEqual(conv("1912", "Johanniterstr.")["street_raw"], "Johanniterstr.")
+        self.assertIn("Johannisvorst.", conv("1912", "Johannisvorst.")["residual"])
+        self.assertEqual(conv("1913", "Brantg.", occupation="Feger")["occupation_raw"], "Ferger")
+        self.assertEqual(conv("1913", "Brantg.", occupation="Kaminfeger")["occupation_raw"], "Kaminfeger")
+        self.assertEqual(conv("1912", "Inselstr.", surname="Bürin")["surname"], "Bürgin")
 
 
 class VornameOderAllianz(unittest.TestCase):

@@ -1,7 +1,7 @@
 volume,page,seconds,finish_reason,ended,entries
 basel1910,23,118.3,stop,1,78
-basel1910,24,15.0,stop,1,2
-basel1910,25,28.2,stop,1,17
+basel1910,24,15.0,stop,1,0
+basel1910,25,28.2,stop,1,0
 basel1910,26,130.0,stop,1,83
 basel1910,27,278.7,stop,1,103
 basel1910,28,160.6,stop,1,105
@@ -256,7 +256,7 @@ basel1910,276,168.2,stop,1,110
 basel1910,277,160.6,stop,1,100
 basel1910,278,165.0,stop,1,103
 basel1910,279,156.2,stop,1,105
-basel1910,280,194.7,stop,1,153
+basel1910,280,194.7,stop,1,109
 basel1910,281,176.4,stop,1,118
 basel1910,282,162.9,stop,1,107
 basel1910,283,147.5,stop,1,97

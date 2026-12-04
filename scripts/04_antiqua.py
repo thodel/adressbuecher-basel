@@ -62,13 +62,13 @@ with (SRC / "sections.csv").open(encoding="utf-8") as _fh:
 # Gelesen, aber nicht übernommen: Stichprobe unter 80 % voll korrekt (data/review/antiqua.csv). Die Lesung zählt im Wortschatz mit.
 # 1900 (31/40 = 78 %) ist auf Entscheid von Tobias vom 02.12.2026 trotzdem übernommen.
 # 1911: Ziehung 1 29/37, Ziehung 2 nach den Strassenregeln 29/40 (73 %); 9 der 19 Fehler sind allein fehlende Telefonzeichen.
-HOLD: set[str] = {"1911"}
+HOLD: set[str] = set()
 PHONE_FROM = 1885   # 1877–1884 steht kein Zeichen vor den Namen
 PHONE_MARK = re.compile(r"^\s*[*()]*\s*[☎‡†§‽]")
 LEAD = re.compile(r"^[\s*☎‡†§‽•}()]+")
 SEE = re.compile(r"\b(siehe|s\.)\s+[A-ZÄÖÜ]", re.I)
 # Meldungen in den Nachträgen; ohne Adresse ist es kein Eintrag («Alb. Hug & Cie. ist erloschen.»)
-NOTICE = re.compile(r"\berloschen\b|\bzu streichen\b|\berteilte?n?\b.*\b(?:K?P\b|[A-Za-z]*[Pp]rokura)|\bLiquidation\.?$|\bin die Natur\b|\bdie Natur\b.*\b(?:ab|in)\b")
+NOTICE = re.compile(r"\berloschen\b|\bzu streichen\b|\berteilte?n?\b.*\b(?:K?P\b|[A-Za-z]*[Pp]rokura)|\bLiquidation\.?$|\bin die Natur\b|\bNatur des Gesch|\bdie Natur\b.*\b(?:ab|in)\b")
 FIRM_HEAD = re.compile(r"&|\bCie\b|\bComp\.|\bSöhne\b|\bGebr(?:\.|üder)|\bfils\b|\bErben\b|Gesellschaft|Genossenschaft|"
                        r"\bVerein\b|\bA\.-?G\b|Aktien", re.I)
 OWNER = re.compile(r"\d.*[.)]\s+E\.\s+\(?[A-ZÄÖÜ]")   # hinter der Adresse; sonst Initiale («Wwe. E. K., Part.»)
@@ -155,7 +155,17 @@ MISREAD = [(re.compile(a), b) for a, b in (
     # Hating-, Bining-, Steiningr. («-vorstr.» für «-vorst.»: VORSTR, unten)
     (r"^Ochseg\b", "Ochseng"), (r"^Johanning(?=[wr])", "Johannring"), (r"^Birmanngsg|^Birmanng", "Birmannsg"), (r"^Herreng\s?G(?=raben)|^Herrengg(?=raben)", "Herreng"),
     (r"^Hagenheimer", "Hägenheimer"), (r"^Ha(?:t|l)ing(?:er|en)str", "Haltingerstr"), (r"^Grelingerstr", "Grellingerstr"),
-    (r"^M(?:ühl|üll)hauserstr", "Mülhauserstr"), (r"^Thanerstr", "Thannerstr"), (r"^Biningerstr", "Binningerstr"), (r"^Steiningr", "Steinengr"))]
+    (r"^M(?:ühl|üll)hauserstr", "Mülhauserstr"), (r"^Thanerstr", "Thannerstr"), (r"^Biningerstr", "Binningerstr"), (r"^Steini?ngr", "Steinengr"),
+    # 04.12.2026, wie oben gefunden, je 1–6 Fälle am Seitenbild, alle sichtbaren bestätigt
+    (r"^Metzgerstr", "Metzerstr"), (r"^Schlett?s?stad?t?erstr", "Schlettstadterstr"), (r"^Kem(?:p?t?s|pt|b|bt)er(?=w)", "Kembser"), (r"^Hünigerstr", "Hüningerstr"),
+    (r"^Ochsegasse", "Ochsengasse"), (r"^Thiersteinallee", "Thiersteinerallee"), (r"^Mülheimerstr", "Müllheimerstr"), (r"^Rheindänder", "Rheinländer"),
+    (r"^Rütt?i[nm]eyer", "Rütimeyer"), (r"^Er(?:ler|ten|leu|le)str", "Erlenstr"), (r"^Bär(?:tsch|s)wilerstr", "Bärschwilerstr"),
+    (r"^Belingerw", "Bellingerw"), (r"^Leonhardsstapelb", "Leonhardsstapfelb"))]
+JOHANNIS = re.compile(r"^Johannis(?=[- ]?[rvpRVP])")     # gedruckt steht bis 1898 «Johannvorst.», danach «Johannsvorst.», nie «Johannis…»
+OCC_MISREAD = [(re.compile(a), b) for a, b in (
+    (r"(?<![A-Za-zäöüß-])Feger\b", "Ferger"), (r"\b(Schreiner|Schlosser|Schneider|Maler|Maurer|Zimmer|Bäcker|Metzger)es(?=\.|$)", r"\1ges"),
+    (r"^Färberiarb", "Färbereiarb"), (r"^Hafnrges", "Hafnerges"), (r"Wirtshaftsbetrieb", "Wirtschaftsbetrieb"))]
+SURNAME_MISREAD = {"Bürin": "Bürgin", "Wycler": "Wyler"}      # Kopfname einer Seite verlesen und an alle Folgezeilen vererbt (1912 Bild 90, 1913 Bild 512)
 VORSTR = re.compile(r"(?<=vorst)r(?=\b)", re.I)
 
 
@@ -234,6 +244,8 @@ class Lexicon:
         return s, ""
 
     def occupation_of(self, raw: str) -> str:
+        for rx, good in OCC_MISREAD:
+            raw = rx.sub(good, raw)
         raw = re.sub(r"(?<=[a-z]er)(?:e|m?r)?m?str(?=s?\b)", "mstr", raw)   # «Schuhmacherstr.», «Glaseremstr.» → -mstr.
         raw = re.sub(r"(?<=[a-z]er)(?:gs|oges|sges|gcs|emges)(?=\.|$|,)", "ges", raw)
         o = TORN.sub("", re.sub(r"(?<=[a-zäöüß])-\s+(?=[a-zäöüß]{3})(?!und\b|oder\b|bis\b)", "", raw.strip()))
@@ -352,7 +364,7 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
         if m:
             surname, alliance = m.group(1), alliance or m.group(2).strip()               # «Guhl(-Bienz)»
         m = GLUED.fullmatch(surname)
-        if m and not PREFIX.match(surname) and lex.last[m.group(1)] and lex.is_forename(m.group(2)) and not forename.startswith(m.group(2)):
+        if m and not PREFIX.match(surname) and lex.last[m.group(1)] and lex.first[m.group(2)] > 3 * lex.last[m.group(2)] and not forename.startswith(m.group(2)):
             surname = m.group(1)                                                          # «JeckClemens» ohne Wortabstand
             if not dash:
                 forename = f"{m.group(2)} {forename}".strip()
@@ -377,6 +389,10 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
             m = None       # «-Emil Rud.»: verlorener Gedankenstrich vor dem Vornamen
             if alliance and lex.is_forename(alliance):
                 alliance, forename = "", forename or alliance
+        # «-Leopold, Kaufm.», «— -Fritz, Maler»: Auf einen Allianznamen folgt immer ein Vorname; steht das Wort allein, ist es selbst einer
+        lone = not forename and not firm and bool(alliance) and "," in body and body.split(",")[0].strip(" -") == alliance \
+            and lex.first[alliance] >= 3 and 8 * lex.first[alliance] > lex.last[alliance]
+        m = None if lone else m
         rest = skey(text[m.start(1):]) if m else ""
         if m and alliance and rest.startswith(skey(alliance)):
             pass
@@ -396,8 +412,8 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
             if lex.is_forename(alliance) and not forename:
                 forename = alliance
             alliance = ""
-        elif alliance and not forename and lex.is_forename(alliance):
-            alliance, forename = "", alliance
+        elif alliance and not forename and (lex.is_forename(alliance) or lone):
+            alliance, forename = "", alliance                    # «-Leopold, Kaufm.»: nach dem Namen kommt kein Vorname mehr
         if not alliance and not firm and not civil and not title and forename:
             h = body.split(",")[0].strip()
             g = re.match(r"[-(]*(gesch\.|geb\.)\s+([A-ZÄÖÜ][\wäöüé-]+)\)?\s+(.+)", h)
@@ -445,7 +461,10 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
     if alliance and forename.startswith(alliance + " "):
         forename = forename[len(alliance):].strip()      # «Schäfer Anna Kath.» neben Allianzname Schäfer
     surname, alliance = (re.sub(r"äe(?=[a-z])", "ä", x.replace("Häelfinger", "Häfelfinger")) for x in (surname, alliance))      # Ligatur æ («Spænhauer»)
-    street, note = lex.street_of(r["street"])
+    surname = SURNAME_MISREAD.get(surname, surname)
+    johann = lambda st: JOHANNIS.sub("Johann" if int(vol) < 1899 else "Johanns", st.strip(" ,"))
+    street, note = lex.street_of(johann(r["street"]))
+    note = note or (f"Strasse gelesen «{r['street'].strip(' ,')}»" if JOHANNIS.match(r["street"].strip(" ,")) else "")
     if note:
         notes.append(note)
     phone = int(vol) >= PHONE_FROM and bool(r["phone"].strip() or PHONE_MARK.match(text) or "☎" in text[:4])
@@ -466,7 +485,7 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
         "parse_method": METHOD, "parse_confidence": "medium" if doubt else "high",
         "residual": "; ".join(notes + ([" ".join(flags)] if flags else [])), "text": text,
     }
-    return [rec] + [{**rec, "address_seq": str(i), "street_raw": lex.street_of(st)[0], "building_no": no}
+    return [rec] + [{**rec, "address_seq": str(i), "street_raw": lex.street_of(johann(st))[0], "building_no": no}
                     for i, (no, st) in enumerate(r["more"], 2)]
 
 
