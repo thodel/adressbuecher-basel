@@ -189,6 +189,32 @@ class Nachtraege(unittest.TestCase):
         self.assertEqual({A.section_of("1910", p) for p in (24, 25)}, {""})
 
 
+class Nachlese(unittest.TestCase):
+    """Nachgelesene Seiten und Allianznamen vom 04.12.2026."""
+
+    def test_meldung_ohne_adresse_ist_kein_eintrag(self):
+        conv = lambda t, **kw: A.convert("1907", row(t, page=743, surname="Hug", **kw), A.Lexicon({}), {"alle": defaultdict(set)})
+        for t in ("Alb. Hug & Cie. ist erloschen.", "Gebr. Hug erteilt P. an Rud. Gemuseus.", "Hug & Co. tritt in Liquidation.",
+                  "C. Hug erteilt KP. an Albert Fehr und Jos. Baumgartner.", "Louis Hug erteilt Prokura an Frau Jeanne Hug-Lambert."):
+            self.assertEqual(conv(t), [], t)
+        self.assertFalse(A.NOTICE.search("Hug Karl, Naturarzt, Bahnhof."))
+        self.assertFalse(A.NOTICE.search("A. Hug jetzt Haltingerstr. 64."))
+
+    def test_nachtraege_zaehlen_zu_den_einwohnern(self):
+        self.assertEqual({A.section_of("1907", p) for p in (741, 745)} | {A.section_of("1909", p) for p in (702, 703)}, {"einwohner"})
+        self.assertEqual({A.section_of("1907", 746), A.section_of("1909", 701), A.section_of("1909", 704)}, {""})
+
+    def test_linke_spalte_1901(self):
+        """Bild 531: qwen las nur die rechte Spalte; die linke ist vom Bild abgeschrieben."""
+        rows = [r for r in A.read("1901") if r["page"] == "531"]
+        self.assertEqual((len(rows), rows[0]["surname"], rows[37]["alliance_name"], rows[38]["alliance_name"]), (75, "Wydler", "Diringer", "Eggenschwiler"))
+
+    def test_allianzname_in_klammern(self):
+        with (A.CSV_DIR / "04_entries_1910.csv").open(encoding="utf-8") as fh:
+            r = next(x for x in csv.DictReader(fh) if x["text"].startswith("— (Kohler) Adr."))
+        self.assertEqual((r["surname"], r["alliance_name"], r["forename"]), ("Meury", "Kohler", "Adr."))
+
+
 class Namensreste(unittest.TestCase):
     """Reste der Lesung in den Namensfeldern, gefunden mit scripts/70_jahresvergleich.py."""
 
@@ -222,7 +248,8 @@ class VerleseneStrassen(unittest.TestCase):
         lex = A.Lexicon({})
         for read, printed in (("Steinvorstr.", "Steinenvorst."), ("Albanvorstr.", "Albanvorst."), ("Ochseg.", "Ochseng."), ("Johanningweg", "Johannringweg"),
                               ("Birmanng.", "Birmannsg."), ("Grelingerstr.", "Grellingerstr."), ("Müllhauserstr.", "Mülhauserstr."),
-                              ("Herreng Grabenweg", "Herrengrabenweg"), ("Halingenstr.", "Haltingerstr."), ("Birmanngsg.", "Birmannsg."), ("Alban-vorstr.", "Albanvorst.")):
+                              ("Herreng Grabenweg", "Herrengrabenweg"), ("Halingenstr.", "Haltingerstr."), ("Birmanngsg.", "Birmannsg."), ("Alban-vorstr.", "Albanvorst."),
+                              ("Schaurenburgerstr.", "Schauenburgerstr."), ("Thierwilerstr.", "Therwilerstr.")):
             self.assertEqual(lex.street_of(read)[0], printed)
         for ok in ("Steinenvorst.", "Vorstadtgasse", "Müllheimerstr.", "Johannsring", "Birmannsg.", "Ochseng."):
             self.assertEqual(lex.street_of(ok), (ok, ""))

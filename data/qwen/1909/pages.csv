@@ -1,6 +1,6 @@
 volume,page,seconds,finish_reason,ended,entries
 basel1909,18,71.6,stop,1,47
-basel1909,19,106.3,stop,0,73
+basel1909,19,106.3,stop,1,73
 basel1909,20,119.8,stop,1,68
 basel1909,21,122.9,stop,1,69
 basel1909,22,110.6,stop,1,67
@@ -72,7 +72,7 @@ basel1909,87,99.7,stop,1,67
 basel1909,88,129.5,stop,1,68
 basel1909,89,122.7,stop,1,69
 basel1909,90,125.1,stop,1,72
-basel1909,91,110.6,stop,0,69
+basel1909,91,178.8,stop,1,69
 basel1909,92,120.2,stop,1,62
 basel1909,93,140.6,stop,1,72
 basel1909,94,98.0,stop,1,70
@@ -166,7 +166,7 @@ basel1909,181,113.1,stop,1,72
 basel1909,182,109.9,stop,1,72
 basel1909,183,109.1,stop,1,68
 basel1909,184,111.5,stop,1,75
-basel1909,185,110.7,stop,0,69
+basel1909,185,110.7,stop,1,69
 basel1909,186,108.6,stop,1,73
 basel1909,187,95.8,stop,1,63
 basel1909,188,103.8,stop,1,74
@@ -239,7 +239,7 @@ basel1909,254,108.4,stop,1,71
 basel1909,255,100.7,stop,1,70
 basel1909,256,99.5,stop,1,64
 basel1909,257,111.4,stop,1,74
-basel1909,258,104.1,stop,0,68
+basel1909,258,194.5,stop,1,73
 basel1909,259,99.6,stop,1,70
 basel1909,260,109.8,stop,1,80
 basel1909,261,97.0,stop,1,68
@@ -356,7 +356,7 @@ basel1909,371,105.3,stop,1,72
 basel1909,372,105.9,stop,1,70
 basel1909,373,106.3,stop,1,72
 basel1909,374,99.8,stop,1,64
-basel1909,375,115.7,stop,0,66
+basel1909,375,171.9,stop,1,66
 basel1909,376,104.5,stop,1,70
 basel1909,377,112.6,stop,1,63
 basel1909,378,90.3,stop,1,65
@@ -394,7 +394,7 @@ basel1909,409,107.9,stop,1,65
 basel1909,410,103.8,stop,1,70
 basel1909,411,99.8,stop,1,67
 basel1909,412,102.1,stop,1,69
-basel1909,413,108.9,stop,0,76
+basel1909,413,119.7,stop,1,76
 basel1909,414,97.2,stop,1,67
 basel1909,415,96.9,stop,1,65
 basel1909,416,104.7,stop,1,72
@@ -470,7 +470,7 @@ basel1909,485,102.2,stop,1,66
 basel1909,486,99.4,stop,1,65
 basel1909,487,114.4,stop,1,75
 basel1909,488,91.2,stop,1,57
-basel1909,489,109.0,stop,0,63
+basel1909,489,104.3,stop,1,63
 basel1909,490,101.4,stop,1,68
 basel1909,491,108.1,stop,1,77
 basel1909,492,113.0,stop,1,72
@@ -496,7 +496,7 @@ basel1909,511,118.9,stop,1,83
 basel1909,512,111.3,stop,1,74
 basel1909,513,109.3,stop,1,73
 basel1909,514,91.2,stop,1,59
-basel1909,515,104.8,stop,0,70
+basel1909,515,189.9,stop,1,70
 basel1909,516,114.8,stop,1,73
 basel1909,517,102.0,stop,1,60
 basel1909,518,108.9,stop,1,65
@@ -536,7 +536,7 @@ basel1909,551,104.7,stop,1,70
 basel1909,552,75.4,stop,1,47
 basel1909,553,86.9,stop,1,53
 basel1909,554,97.9,stop,1,67
-basel1909,555,108.7,stop,0,70
+basel1909,555,108.7,stop,1,70
 basel1909,556,90.3,stop,1,63
 basel1909,557,105.0,stop,1,70
 basel1909,558,103.5,stop,1,69
@@ -671,6 +671,8 @@ basel1909,686,94.8,stop,1,66
 basel1909,687,97.2,stop,1,60
 basel1909,688,93.2,stop,1,58
 basel1909,689,83.5,stop,1,53
+basel1909,702,130.0,stop,1,57
+basel1909,703,119.3,stop,1,49
 basel1909,706,111.7,stop,1,75
 basel1909,707,116.7,stop,1,76
 basel1909,708,68.9,stop,1,39
@@ -776,3 +778,4 @@ basel1909,807,128.2,stop,1,94
 basel1909,808,135.5,stop,1,96
 basel1909,809,130.3,stop,1,82
 basel1909,810,102.5,stop,1,61
+basel1909,811,87.3,stop,1,7

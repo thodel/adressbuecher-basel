@@ -30,7 +30,7 @@ Was gegenüber der Lesung geändert wird (die gelesene Zeile bleibt unverändert
   Seitenbild geprüft und wo nötig berichtigt; `residual` nennt «nachtrag». Meldungen ohne Adresse (Firma erloschen, Prokura) fehlen.
 - Reste der Lesung in den Namensfeldern (gefunden mit 70_jahresvergleich.py): «-Hug» im Vornamen neben dem Allianznamen Hug,
   «Guhl(-Bienz)» im Familiennamen, zusammengeklebte Namen («JeckClemens»).
-- Querverweise («siehe …») und Zeilen ohne Namen fallen weg.
+- Querverweise («siehe …»), Meldungen ohne Adresse in den Nachträgen («ist erloschen», «erteilt P. an …») und Zeilen ohne Namen fallen weg.
 """
 from __future__ import annotations
 
@@ -67,6 +67,8 @@ PHONE_FROM = 1885   # 1877–1884 steht kein Zeichen vor den Namen
 PHONE_MARK = re.compile(r"^\s*[*()]*\s*[☎‡†§‽]")
 LEAD = re.compile(r"^[\s*☎‡†§‽•}()]+")
 SEE = re.compile(r"\b(siehe|s\.)\s+[A-ZÄÖÜ]", re.I)
+# Meldungen in den Nachträgen; ohne Adresse ist es kein Eintrag («Alb. Hug & Cie. ist erloschen.»)
+NOTICE = re.compile(r"\berloschen\b|\bzu streichen\b|\berteilte?n?\b.*\b(?:K?P\b|[A-Za-z]*[Pp]rokura)|\bLiquidation\.?$|\bin die Natur\b|\bdie Natur\b.*\b(?:ab|in)\b")
 FIRM_HEAD = re.compile(r"&|\bCie\b|\bComp\.|\bSöhne\b|\bGebr(?:\.|üder)|\bfils\b|\bErben\b|Gesellschaft|Genossenschaft|"
                        r"\bVerein\b|\bA\.-?G\b|Aktien", re.I)
 OWNER = re.compile(r"\d.*[.)]\s+E\.\s+\(?[A-ZÄÖÜ]")   # hinter der Adresse; sonst Initiale («Wwe. E. K., Part.»)
@@ -140,7 +142,7 @@ MISREAD = [(re.compile(a), b) for a, b in (
     (r"^M[üo]rsberger", "Mörsberger"), (r"^Pfef(?:f?er)?f?ingerstr|^Peffingerstr|^Pfefferfingerstr", "Pfeffingerstr"),
     (r"^Ochse(?:ug|nz)\b", "Ochseng"), (r"^Steinvorst", "Steinenvorst"), (r"^Markgräff?erstr", "Markgräflerstr"),
     (r"^Baumleing", "Bäumleing"), (r"^Bäumleng", "Bäumleing"), (r"^Oetligerstr", "Oetlingerstr"),
-    (r"^Scha(?:en|un)burger", "Schauenburger"), (r"^Farnsburgstr", "Farnsburgerstr"), (r"^Istein(?:en)?str", "Isteinerstr"),
+    (r"^Scha(?:en|un|uren|unen)burger", "Schauenburger"), (r"^Thierwilerstr", "Therwilerstr"), (r"^Farnsburgstr", "Farnsburgerstr"), (r"^Istein(?:en)?str", "Isteinerstr"),
     (r"^Angensteinstr", "Angensteinerstr"), (r"^Offenburgstr", "Offenburgerstr"), (r"^Sperm?str\b", "Sperrstr"),
     (r"^Ha(?:lin|ultin|ldin)gerstr", "Haltingerstr"), (r"^Rütistr", "Rütlistr"), (r"^Spalenthornw", "Spalenthorw"),
     (r"^Riehenth[öo]rn?str", "Riehenthorstr"), (r"^C(?:l?l|)aramatt", "Claramatt"), (r"^Sempachestr", "Sempacherstr"),
@@ -312,7 +314,7 @@ def convert(vol: str, r: dict, lex: Lexicon, chain: dict) -> list[dict]:
     sec = section_of(vol, int(r["page"]))
     text = r["text"].strip()
     surname = join_name(LEAD.sub("", r["surname"]).strip(" ,"))
-    if not sec or not surname or (not r["street"].strip() and (SEE.search(text) or re.match(r"[EP]\.\s", text))):
+    if not sec or not surname or (not r["street"].strip() and (SEE.search(text) or NOTICE.search(text) or re.match(r"[EP]\.\s", text))):
         return []
     notes = []
     forename, alliance, civil, relation = (r[k].strip() for k in ("forename", "alliance_name", "civil_status", "civil_status"))

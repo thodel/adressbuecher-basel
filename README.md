@@ -38,13 +38,22 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 - **1900 liegt unter der Schwelle** (Ziehung 2: 31 von 40, 78 %) und ist auf Entscheid von Tobias vom 02.12.2026 trotzdem
   übernommen: Etwa jeder fünfte Eintrag hat einen Fehler in mindestens einem Feld.
 - **Bekannte Lücke:** Rund 3 % der Einträge (1908–1910 in der Stichprobe 6 von 119) tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
-  also nicht vollständig (12 407 Zeichen sind aus den Nachbarbänden ergänzt, unten). Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
+  also nicht vollständig (12 601 Zeichen sind aus den Nachbarbänden ergänzt, unten). Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
   Bände» (`81_baende.py`) gibt es nur für 1841–1862.
 - **Grenze zum Berufsregister:** In 15 Bänden (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907) zählten bis 03.12.2026 die
   ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4500 Einträge ohne Rubrik. Berichtigt;
   die Titelseite ist in allen Bänden am Bild geprüft (`tests/test_antiqua.py`). Die `entry_id` dieser Einträge heisst jetzt `…-berufe-…`.
-- **Nachträge und fehlende Seiten 1908–1910:** Einzelne Seiten blieben ohne vollständige Lesung und kommen mit der Nachlese, ebenso
-  die Nachträge 1909 (Bild 702/703). Die Nachträge 1910 (Bild 22/23, «Nachträge und Aenderungen während
+- **Nachlese (04.12.2026):** 99 Seiten der Bände 1897–1910, deren Lesung ohne Schlusszeile geendet hatte und die deshalb ganz fehlten, und die Nachträge
+  1907 (Bild 741–745) und 1909 (Bild 702/703), zusammen 106 Seiten, sind nachgelesen: rund 7650 Einträge. 26 Seiten endeten auch beim zweiten Mal ohne Schlusszeile; sie reichen
+  trotzdem bis zum Anschluss an die nächste Seite (`residual`: «no_end»). Stichprobe am Seitenbild 37 von 39 voll korrekt, davon 14 von 15 auf Seiten ohne
+  Schlusszeile (`data/review/antiqua.csv`, Ziehung «Nachlese»). 1901 Bild 531: die linke Spalte, die qwen auch beim zweiten Mal ausliess, ist vom Bild
+  abgeschrieben (`data/qwen/1901/nachtrag.csv`, 38 Einträge).
+- **Allianznamen (04.12.2026):** In Folgezeilen («— -Meyer Karl», «— (Wildi) Hch.») fehlte der Allianzname in der Lesung oft im Feld, oder es stand dort der
+  des Haupteintrags. `scripts/antiqua/basel_allianz.py` (auf tei als `collect.py --fix-allianz`) setzt ihn aus der gelesenen Zeile. `04_antiqua.py` tat das für
+  die meisten schon selbst; in den fertigen Daten sind dadurch 589 Allianznamen ergänzt, 76 ersetzt und 590 falsch geerbte geleert, dazu 930 Vornamen bereinigt. `residual`
+  nennt «alliance_dash», «alliance_korr» oder «alliance_leer» für alles, was in der Lesung geändert wurde.
+- **Meldungen in den Nachträgen** ohne Adresse («ist erloschen», «erteilt P. an …») sind keine Einträge und fallen seit 04.12.2026 in allen Bänden weg (205 Zeilen).
+- **Nachträge 1910:** Die Nachträge 1910 (Bild 22/23, «Nachträge und Aenderungen während
   des Druckes») stehen seit 03.12.2026 in `data/qwen/1910/nachtrag.csv`: 103 Einträge, jede Zeile am Seitenbild geprüft und wo nötig
   berichtigt (`residual` nennt «nachtrag»). Wer umgezogen ist, steht darum 1910 zweimal, mit alter und neuer Adresse. Meldungen ohne
   Adresse («ist erloschen», Prokura) und der Bankrat der Kantonalbank auf Bild 23 fehlen.
@@ -56,13 +65,13 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 - **Letzte Seite des Berufsregisters:** 1895 (Bild 505) und 1909 (Bild 811) fehlte sie, zusammen 5 Einträge; am Bild gelesen in
   `data/qwen/<Jahr>/nachtrag.csv`.
 - **Prüfung auf Lesefehler** (`scripts/70_jahresvergleich.py`, rund 1 Minute): Die Einträge ändern sich von Jahr zu Jahr kaum. Das Skript
-  verkettet dieselbe Person über die Bände und meldet, was nicht dazu passt; die Regeln stehen im Kopf. Ergebnis (03.12.2026, Bände
+  verkettet dieselbe Person über die Bände und meldet, was nicht dazu passt; die Regeln stehen im Kopf. Ergebnis (04.12.2026, Bände
   1877–1910): `data/review/jahresvergleich.csv.gz` (je Verdacht eine Zeile mit der Form der Nachbarbände) und
   `jahresvergleich_baende.csv` (Zahlen je Band). Es wird nichts berichtigt.
-  - 969 163 von 1 101 993 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 21 449 (2 %) sind stark verdächtig. Vorher waren es
+  - 977 902 von 1 109 470 Einträgen (88 %) haben mindestens zwei Vergleichsstellen; 21 523 (2 %) sind stark verdächtig. Vor den Berichtigungen vom 03.12. waren es
     44 800, darunter 14 000 fehlende Telefonzeichen (nächster Punkt): Die häufigsten so gefundenen Strassen («Steinenvorstr.» → «Steinenvorst.», «Ochseg.» → «Ochseng.», «Johanningweg» →
     «Johannringweg») berichtigt `04_antiqua.py` jetzt (`MISREAD`, `VORSTR`), dazu Trennstriche im Strassennamen («Alban-vorst.»).
-  - **Telefonzeichen ergänzt** (Entscheid von Tobias, 03.12.2026): 12 407 Einträge haben im Band davor und danach ein Telefonzeichen und in
+  - **Telefonzeichen ergänzt** (Entscheid von Tobias, 03.12.2026): 12 601 Einträge haben im Band davor und danach ein Telefonzeichen und in
     mindestens einem der beiden Nachbarbände, hier aber las qwen keines. `phone_flag` ist dort gesetzt, `residual` nennt «Telefonzeichen
     ergänzt»; die Liste steht in `data/qwen/telefon_ergaenzt.csv`. Am Seitenbild 42 von 43 richtig. Als Beleg zählen nur gelesene Zeichen. Für
     1910 fehlt noch der Band danach (1911 ist zurückgestellt). Nach neuen oder nachgelesenen Bänden: `04_antiqua.py`,
@@ -74,10 +83,9 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
   - **Wie viel sie findet:** von den am Bild beurteilten Einträgen (`antiqua.csv`, daran sind die Regeln eingestellt) 35 von 79
     Lesefehlern und 17 von 27 fehlenden Telefonzeichen (vor diesen Berichtigungen); 12 von 749 voll korrekten schlagen falsch an. Unentdeckt bleibt, was alle Bände
     gleich verlesen haben.
-  - **Fehlende Seiten:** 96 Seiten, nach denen mindestens 10 Einträge fehlen. 92 davon liegen bei den 99 Seiten, die beim Lesen ausgefallen
-    sind und mit der Nachlese kommen. Zwei Lücken sind neu und am Bild bestätigt: Im Band 1904 fehlen im Scan die gedruckten Seiten 76/77
-    (Bürgin bis Burckhardt, zwischen Bild 84 und 85); im Band 1901 hat qwen auf Bild 531 die linke Spalte ausgelassen (Wydler bis Wyss), die
-    Seite aber mit Schlusszeile beendet. Zwei sind Fehlalarm («Gesellschaft …», verschieden zerlegt). Einzelne fehlende Einträge (Stufe schwach)
+  - **Fehlende Seiten:** Vor der Nachlese gab es 96 Stellen, nach denen mindestens 10 Einträge fehlen, jetzt noch drei: Im Band 1904 fehlen im Scan die
+    gedruckten Seiten 76/77 (Bürgin bis Burckhardt, zwischen Bild 84 und 85; nicht nachlesbar), und zweimal ist es Fehlalarm (1906 Bild 175 und 1909 Bild 199,
+    «Gesellschaft …», verschieden zerlegt). Einzelne fehlende Einträge (Stufe schwach)
     sind meist echt weg.
 
 | Band | Einwohner und Firmen | Berufsregister | Ziehung 1 | Ziehung 2 |
@@ -86,32 +94,32 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 | 1880 | 16542 | 4551 | 16/18 |  |
 | 1883 | 18183 | 5009 | 16/19 |  |
 | 1884 | 19270 | 5075 | 16/20 |  |
-| 1885 | 20118 | 5231 | 15/20 | 37/39 |
+| 1885 | 20117 | 5231 | 15/20 | 37/39 |
 | 1886 | 22104 | 5313 | 18/19 |  |
 | 1887 | 22977 | 5265 | 19/20 |  |
-| 1888 | 22443 | 5220 | 16/19 |  |
+| 1888 | 22442 | 5220 | 16/19 |  |
 | 1889 | 23094 | 5293 | 18/19 |  |
-| 1890 | 24089 | 5508 | 16/20 |  |
-| 1891 | 24774 | 5566 | 17/20 |  |
-| 1892 | 25825 | 5595 | 16/19 |  |
-| 1893 | 27094 | 5766 | 15/20 | 32/39 |
-| 1894 | 27999 | 5992 | 19/20 |  |
-| 1895 | 28784 | 6176 | 15/20 | 36/39 |
-| 1896 | 29851 | 6286 | 14/18 | 36/38 |
-| 1897 | 30968 | 6445 | 17/19 |  |
-| 1898 | 32537 | 6723 | 17/20 |  |
-| 1899 | 34075 | 6775 | 13/19 | 35/38 |
-| 1900 | 36059 | 6934 | 11/18 | 31/40 |
-| 1901 | 36858 | 7134 | 20/20 |  |
-| 1902 | 38293 | 7221 | 18/20 |  |
-| 1903 | 38991 | 7170 | 18/19 |  |
-| 1904 | 40674 | 7576 | 18/20 |  |
-| 1905 | 40043 | 7727 | 15/18 |  |
-| 1906 | 41603 | 7694 | 17/19 |  |
-| 1907 | 42502 | 7988 | 18/20 |  |
-| 1908 | 44129 | 8130 | 33/40 |  |
-| 1909 | 45118 | 8427 | 32/39 |  |
-| 1910 | 45941 | 8436 | 34/40 |  |
+| 1890 | 24087 | 5508 | 16/20 |  |
+| 1891 | 24772 | 5566 | 17/20 |  |
+| 1892 | 25814 | 5595 | 16/19 |  |
+| 1893 | 27090 | 5766 | 15/20 | 32/39 |
+| 1894 | 27996 | 5992 | 19/20 |  |
+| 1895 | 28766 | 6176 | 15/20 | 36/39 |
+| 1896 | 29843 | 6286 | 14/18 | 36/38 |
+| 1897 | 31025 | 6445 | 17/19 |  |
+| 1898 | 32523 | 6723 | 17/20 |  |
+| 1899 | 34061 | 6775 | 13/19 | 35/38 |
+| 1900 | 36115 | 7024 | 11/18 | 31/40 |
+| 1901 | 37380 | 7134 | 20/20 |  |
+| 1902 | 38766 | 7221 | 18/20 |  |
+| 1903 | 39738 | 7365 | 18/19 |  |
+| 1904 | 40740 | 7650 | 18/20 |  |
+| 1905 | 41421 | 7800 | 15/18 |  |
+| 1906 | 42208 | 7873 | 17/19 |  |
+| 1907 | 43458 | 7988 | 18/20 |  |
+| 1908 | 44746 | 8130 | 33/40 |  |
+| 1909 | 45839 | 8427 | 32/39 |  |
+| 1910 | 46569 | 8562 | 34/40 |  |
 
 Neuen Band übernehmen: Lesung nach `data/qwen/<Jahr>/`, Bereiche in `sections.csv`, `python3 scripts/04_antiqua.py`, Stichprobe,
 Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die übrigen Bände (`korrektur/data/*.json.gz`) beim Wählen.
