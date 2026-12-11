@@ -1,7 +1,6 @@
 # adressbuecher-basel
 
-Auswertung der Adressbücher der Stadt Basel 1841–1914 (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei;
-1911–1914 werden gelesen).
+Auswertung der Adressbücher der Stadt Basel 1841–1914 (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei).
 
 Nebengeleis zu [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau) mit
 derselben Methode und demselben CSV-Schema (`docs/schema.md`), damit beide Korpora
