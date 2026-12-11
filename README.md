@@ -141,7 +141,21 @@ Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die 
 - Abnahme des Parsers: `make abnahme` vergleicht die Parser-Ausgabe der GT-Seiten mit den
   handgeprüften Gold-Tabellen in `data/gt/entries_*.csv`, `buildings_*.csv`, `residents_*.csv`.
 - `make zuzuege` (`scripts/60_zuzuege.py`): Personen 1841 → 1850 → 1862 über die alte Hausnummer verknüpfen, Zuzüge
-  je Band → `data/csv/60_zuzuege.csv`, `60_zuzuege_stats.csv` (PLAN.md, Abschnitt 7).
+  je Band → `data/csv/60_zuzuege.csv`, `60_zuzuege_stats.csv` (PLAN.md, Abschnitt 7). Gross- und Kleinbasel haben
+  1841/1850 je eigene Nummern (Kleinbasel 1–439); verglichen wird darum im selben Nummernkreis («K:46»).
+- `make wohnorte` (`scripts/61_wohnorte.py`, Issue #1): je Person, ob sie im nächsten Band im selben Haus steht, umgezogen
+  ist oder fehlt → `data/csv/61_wohnorte.csv`, `61_wohnorte_stats.csv`. Stand 11.12.2026:
+
+  | | Personen | wieder gefunden | im selben Haus | umgezogen | davon unabhängig belegt | Anteil im Haus |
+  |---|---|---|---|---|---|---|
+  | 1841 → 1850 | 3 470 | 910 | 586 | 130 | 484 | 73 % |
+  | 1850 → 1862 | 2 826 | 436 | 269 | 160 | 325 | 51 % |
+
+  «Anteil im Haus» rechnet nur mit Paaren, die auch ohne die Hausnummer verknüpft wären (gleicher Allianzname oder
+  Beruf); die Hausnummer ist selbst ein Beleg der Verknüpfung und bevorzugt sonst die Bleibenden. «Nicht wieder
+  gefunden» ist kein Wegzug: 1850 nennt nur Haushaltsvorstände und keine Bänne, dazu kommen Tod, Heirat und
+  verpasste Verknüpfungen (Vornamen oft nur als Initiale, Beruf gewechselt). Die Stichprobe der Umzüge ist am Text
+  durchgesehen, nicht am Bild; Lesefehler in der Hausnummer («343 und 344» → «313-44») erscheinen als Umzug.
 - `web/baende.csv` (`scripts/81_baende.py`, eingecheckt): dieselbe Person in den anderen Bänden (Spalte «Andere Bände»).
 - Spalte «Karte damals»: historische Karte des Jahres bei swisstopo (Zeitreise; vor 1870 die Dufourkarte) am Haus nach
   `05_buildings_geo.csv` (HGB), sonst am Mittelpunkt der Strasse.

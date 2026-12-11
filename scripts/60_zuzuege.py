@@ -3,9 +3,10 @@
 Personen des Einwohnerregisters (`04_entries.csv`) werden von Band zu Band verknüpft, nach dem Vorbild von
 `scripts/zuzuege.py` in thodel/vernetzte-schweiz (Aarau, Zürich, Bern), aber auf die Basler Bände zugeschnitten:
 
-- Die Hausnummer ist der Schlüssel. 1841 und 1850 nummerieren die Häuser über die ganze Stadt («965
-  Sternengäßlein»), 1862 je Strasse; das Häuserverzeichnis 1862 nennt zu den meisten neuen Nummern die alte
-  (`05_buildings.csv`, `house_no_old`). Verglichen wird die alte Nummer.
+- Die Hausnummer ist der Schlüssel. 1841 und 1850 nummerieren die Häuser je Stadtteil («965 Sternengäßlein»;
+  Grossbasel bis rund 1600, Kleinbasel 1–439, 1841 jeder Bann für sich), 1862 je Strasse; das Häuserverzeichnis 1862
+  nennt zu den meisten neuen Nummern die alte und den Stadtteil (`05_buildings.csv`, `house_no_old`, `city_part`).
+  Verglichen wird die alte Nummer im selben Nummernkreis (`part()`, «K:46»; bis 11.12.2026 ohne Nummernkreis).
 - 1850 nennt im Register keine Strasse, nur die Nummer. Die Strasse zählt darum nur zwischen 1841 und 1862.
   Strassenschlüssel wie im Telefonabgleich (`21_phonebook_match.street_key`), dazu die von Hand durchgesehenen
   Kürzungen in `ABK` (27.11.2026).
@@ -78,14 +79,27 @@ def stems(occ: str) -> set[str]:
     return {fold(w)[:5] for w in re.split(r"[\s,;/]+|\bu\.\s", occ or "") if len(fold(w)) >= 4}
 
 
+def part(raw: str) -> str:
+    """Nummernkreis der alten Hausnummer: Gross- und Kleinbasel zählen je ab 1, die Bänne 1841 ebenfalls.
+
+    Ohne ihn wäre «46 Rheingasse» (Kleinbasel) dasselbe Haus wie «46» in Grossbasel.
+    """
+    r = re.sub(r"[^a-zäöüß]", "", (raw or "").lower())
+    if not r or r.startswith(("gross", "groß", "agross", "agroß")):
+        return "G"
+    if r.startswith(("klein", "kleine")):
+        return "K"
+    return "B" + r[:12]
+
+
 def old_numbers(buildings: list[dict]) -> dict[tuple[str, str], str]:
-    """(Strasse, neue Nummer) 1862 → alte Nummer aus dem Häuserverzeichnis."""
+    """(Strasse, neue Nummer) 1862 → Nummernkreis und alte Nummer aus dem Häuserverzeichnis («K:46»)."""
     out = {}
     for b in buildings:
         if b["volume"] != "1862" or not b["house_no_old"]:
             continue
         for n in re.findall(r"\d+\s*[A-Za-z]?(?![a-z])", b["building_nos"] or b["house_no_new"] or ""):
-            out.setdefault((skey(b["street_raw"]), house_no(n)), house_no(b["house_no_old"]))
+            out.setdefault((skey(b["street_raw"]), house_no(n)), f'{part(b.get("city_part", ""))}:{house_no(b["house_no_old"])}')
     return out
 
 
@@ -94,7 +108,7 @@ def prepare(x: dict, old: dict[tuple[str, str], str]) -> dict:
     no = house_no(x["building_no"])
     return {"id": x["entry_id"], "vol": x["volume"], "sk": fold(x["surname"]), "fn": x["forename"],
             "stems": stems(x["occupation_raw"]), "street": street,
-            "house": old.get((street, no), "") if x["volume"] == "1862" else no,
+            "house": old.get((street, no), "") if x["volume"] == "1862" else (f'{part(x.get("city_part", ""))}:{no}' if no else ""),
             "widow": bool(WIDOW.search(" ".join([x["forename"], x["civil_status"], x["text"]]))),
             "maiden": fold(x["maiden_name"]), "alliance": fold(x["alliance_name"]), "row": x}
 

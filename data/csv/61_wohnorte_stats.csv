@@ -1,0 +1,8 @@
+volume_from,volume_to,city_part,personen,wieder_gefunden,verschwunden,fehlt_1850,stabil,umzug,umzug_strasse,haus_unbekannt,unabhaengig_belegt,unabhaengig_stabil,anteil_stabil
+1841,1850,alle,3470,910,2560,193,586,130,0,1,484,354,0.731
+1841,1850,Bänne,358,26,332,24,0,2,0,0,2,0,0.000
+1841,1850,Grossbasel,2563,728,1835,132,485,110,0,1,398,288,0.724
+1841,1850,Kleinbasel,549,156,393,37,101,18,0,0,84,66,0.786
+1850,1862,alle,2826,436,2390,0,269,160,0,7,325,165,0.508
+1850,1862,Grossbasel,2345,372,1973,0,237,131,0,4,283,152,0.537
+1850,1862,Kleinbasel,481,64,417,0,32,29,0,3,42,13,0.310

@@ -45,6 +45,10 @@ probe-parse:  ## Welle 2 auf den Probeseiten
 zuzuege:  ## Personen 1841 → 1850 → 1862 verknüpfen, Zuzüge zählen → 60_zuzuege.csv, 60_zuzuege_stats.csv
 	$(PY) scripts/60_zuzuege.py
 
+.PHONY: wohnorte
+wohnorte: zuzuege  ## Wer bleibt im Haus, wer zieht um, wer verschwindet (1841 → 1850 → 1862) → 61_wohnorte*.csv
+	$(PY) scripts/61_wohnorte.py
+
 .PHONY: geo
 geo:  ## Gebäude über das HGB verorten → 05_buildings_geo.csv
 	$(PY) scripts/10_geo_hgb.py --buildings data/csv/05_buildings.csv --out data/csv/05_buildings_geo.csv
