@@ -144,12 +144,18 @@ Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die 
   je Band → `data/csv/60_zuzuege.csv`, `60_zuzuege_stats.csv` (PLAN.md, Abschnitt 7). Gross- und Kleinbasel haben
   1841/1850 je eigene Nummern (Kleinbasel 1–439); verglichen wird darum im selben Nummernkreis («K:46»).
 - `make wohnorte` (`scripts/61_wohnorte.py`, Issue #1): je Person, ob sie im nächsten Band im selben Haus steht, umgezogen
-  ist oder fehlt → `data/csv/61_wohnorte.csv`, `61_wohnorte_stats.csv`. Stand 11.12.2026:
+  ist oder fehlt → `data/csv/61_wohnorte.csv`, `61_wohnorte_stats.csv`. Stand 12.12.2026:
 
   | | Personen | wieder gefunden | im selben Haus | umgezogen | davon unabhängig belegt | Anteil im Haus |
   |---|---|---|---|---|---|---|
-  | 1841 → 1850 | 3 470 | 910 | 586 | 130 | 484 | 73 % |
+  | 1841 → 1850 | 3 470 | 910 | 588 | 128 | 484 | 74 % |
   | 1850 → 1862 | 2 826 | 436 | 269 | 160 | 325 | 51 % |
+
+  Eigentümer (Familienname unter den Eigentümern des eigenen Hauses im Nummernbuch, auch Angehörige) bleiben zu 87 %
+  (1841 → 1850) und 59 % (1850 → 1862), Nicht-Eigentümer zu 47 % und 22 %. Die alten Nummern blieben 1841 → 1850 stabil:
+  derselbe Eigentümer steht in 828 von 941 Fällen unter derselben Nummer, kein Abschnitt verschoben. Über die
+  HGB-Dossiers (Spalte `dossier`) stimmt der Befund in 98,7 % der Paare; die 16 Abweichungen sind Nachbarhäuser in einem
+  Dossier, ein Zahlendreher und Teilhäuser. «1058 u. 1059» zählt beide Nummern. Darstellung im Reiter Analysen.
 
   «Anteil im Haus» rechnet nur mit Paaren, die auch ohne die Hausnummer verknüpft wären (gleicher Allianzname oder
   Beruf); die Hausnummer ist selbst ein Beleg der Verknüpfung und bevorzugt sonst die Bleibenden. «Nicht wieder

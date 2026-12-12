@@ -41,6 +41,23 @@ class Wohnorte(unittest.TestCase):
         out = w.classify(rows, {}, {"a": "rheingasse", "A": "rheingasse"})
         self.assertEqual(out[0]["status"], "fehlt_1850:umzug_strasse")
 
+    def test_two_houses_with_und(self):
+        """«1058 u. 1059 Tiefe» → 1850 «1059»: kein Umzug (house_old machte daraus «G:1058U»)."""
+        a = z("a", "1841", "G:1058U") | {"building_no": "1058 u. 1059"}
+        b = z("b", "1850", "G:1059", "a", "vorname+3 beruf") | {"building_no": "1059"}
+        out = {r["entry_id"]: r for r in w.classify([a, b], {})}
+        self.assertEqual(out["a"]["status"], "stabil")
+
+    def test_dossier_and_owner(self):
+        doss = w.dossier_index([{"volume": "1841", "space": "gb", "house_no_old": "1670", "dossier_id": "HGB_1"},
+                                {"volume": "1850", "space": "gb", "house_no_old": "1760", "dossier_id": "HGB_1"}])
+        a, b = z("a", "1841", "G:1670"), z("b", "1850", "G:1760", "a", "vorname+3 beruf")
+        self.assertEqual(w.dossier_status(a, b, doss), "gleiches_dossier")  # Zahlendreher, gleiches Haus
+        owners = w.owner_index([{"volume": "1841", "city_part": "Große Stadt", "house_no_old": "1670",
+                                 "building_no": "1670", "owner_surname": "X"}])
+        self.assertEqual(w.is_owner(a, owners), "ja")
+        self.assertEqual(w.is_owner(z("c", "1841", "G:9"), owners), "")
+
     def test_city_part(self):
         self.assertEqual([w.city_part(x) for x in ("", "Kleinbasel", "Klein-Basel", "C. Riehen-Bann")],
                          ["Grossbasel", "Kleinbasel", "Kleinbasel", "Bänne"])

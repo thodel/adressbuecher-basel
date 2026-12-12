@@ -272,6 +272,10 @@ def analyses(data: dict) -> dict:
     if (CSV_DIR / "20_phonebook_summary.csv").exists():
         with (CSV_DIR / "20_phonebook_summary.csv").open(encoding="utf-8") as fh:
             out["phone"] = [{k: (int(v) if v.isdigit() else v) for k, v in r.items()} for r in csv.DictReader(fh)]
+    out["wohnorte"] = []  # scripts/61_wohnorte.py (Issue #1)
+    if (CSV_DIR / "61_wohnorte_stats.csv").exists():
+        with (CSV_DIR / "61_wohnorte_stats.csv").open(encoding="utf-8") as fh:
+            out["wohnorte"] = list(csv.DictReader(fh))
     return out
 
 
@@ -375,6 +379,8 @@ td.act a { color: var(--muted); font-size: 12px; margin-left: 6px; }
 .bars .lbl { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 24ch; }
 .bars .bar { height: 12px; background: var(--accent); border-radius: 2px; min-width: 1px; }
 .bars .val { font-family: var(--font-data); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+table.wo { border-collapse: collapse; font-size: 0.9rem; margin: 6px 0; } table.wo th, table.wo td { padding: 3px 8px; border-bottom: 1px solid var(--line); text-align: left; } table.wo td.n { text-align: right; font-variant-numeric: tabular-nums; }
+.wobar { display: inline-flex; width: 160px; height: 11px; border: 1px solid var(--line); vertical-align: -1px; } .wobar span { background: var(--accent-2, #2f5f8f); } .wobar span.um { background: var(--accent, #7a2e2e); }
 .kpi { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 6px 0 10px; }
 .kpi div { font-size: 0.9rem; color: var(--muted); } .kpi b { display: block; font-size: 1.3rem; color: var(--fg); font-variant-numeric: tabular-nums; }
 .panel[hidden], .wrap[hidden] { display: none; }
@@ -589,6 +595,17 @@ function renderAnalysen() {
     for (const b of B) h += `<div><b>${(A.by_vol[b] || 0).toLocaleString('de-CH')}</b>Einträge ${b}</div>`;
     h += '</div><div class="charts">' + bars('Stufen aller Treffer', Object.entries(A.tiers)) + bars('HLS-Prüfung über den MCP (Einträge)', Object.entries(A.checked)) + '</div>';
   }
+  if (ANA.wohnorte && ANA.wohnorte.length) {
+    h += '<h2>Wohnorte: wer bleibt im Haus, wer zieht um?</h2><p>Je Person eines Bands der nächste Band, in dem sie wieder vorkommt (Verknüpfung von <code>60_zuzuege.py</code>), verglichen über die alte Hausnummer im selben Nummernkreis (Gross-/Kleinbasel; 1862 über das Häuserverzeichnis). Die alten Nummern blieben 1841 → 1850 stabil: steht derselbe Eigentümer in beiden Bänden, dann zu 88 % unter derselben Nummer, ohne verschobene Abschnitte. Über die HGB-Dossiers verglichen stimmt der Befund in 98,7 % der Paare. <b>Im selben Haus</b> zählt nur Paare, die auch über Beruf oder Allianznamen verknüpft sind, denn die gleiche Nummer ist selbst ein Beleg der Verknüpfung. <b>Eigentümer</b>: der Familienname steht unter den Eigentümern des eigenen Hauses im Nummernbuch (auch Angehörige). «Verschwunden» heisst nicht Wegzug: 1850 nennt nur Haushaltsvorstände und keine Bänne; dazu Tod, Heirat, verpasste Verknüpfungen. Daten: <code>data/csv/61_wohnorte.csv</code>.</p>';
+    h += '<table class="wo"><thead><tr><th>Bände</th><th>Gruppe</th><th>Personen</th><th>wieder gefunden</th><th>im Haus / Umzug</th><th>im selben Haus*</th></tr></thead><tbody>';
+    for (const r of ANA.wohnorte) {
+      const st = +r.stabil, um = +r.umzug, tot = Math.max(1, st + um);
+      h += `<tr><td>${r.volume_from} → ${r.volume_to}</td><td>${esc(r.city_part)}</td><td class="n">${(+r.personen).toLocaleString('de-CH')}</td><td class="n">${(+r.wieder_gefunden).toLocaleString('de-CH')}</td>`
+        + `<td><span class="wobar"><span style="width:${(100 * st / tot).toFixed(1)}%" title="im Haus ${st}"></span><span class="um" style="width:${(100 * um / tot).toFixed(1)}%" title="Umzug ${um}"></span></span> ${st} / ${um}</td>`
+        + `<td class="n">${r.anteil_stabil ? Math.round(100 * r.anteil_stabil) + ' %' : '–'} <span class="muted">(${r.unabhaengig_belegt})</span></td></tr>`;
+    }
+    h += '</tbody></table><p class="muted">* Anteil unter den unabhängig belegten Paaren (Zahl in Klammern). Stichprobe am Seitenbild (12.12.2026): drei Paare, zwei echte Umzüge; der dritte («1058 u. 1059» → 1059) war keiner, die Regel ist seither berichtigt.</p>';
+  }
   h += '<h2>Sterne und Stadtteile</h2><p>Der Stern bedeutet in Basel kein Bürgerrecht: im Nummernbuch 1841 markiert er Gebäude, die nicht vom Eigentümer bewohnt sind (Berichtigung im Band); im Register 1850 steht er vor Kleinbasler Hausnummern. Ein Bürgeranteil lässt sich aus diesen Bänden nicht ablesen.</p><div class="kpi">';
   for (const b of B) if (ANA.star[b] && ANA.star[b].n) h += `<div><b>${ANA.star[b].star.toLocaleString('de-CH')} von ${ANA.star[b].n.toLocaleString('de-CH')}</b>${b}: Gebäude mit Stern (${(100 * ANA.star[b].star / ANA.star[b].n).toFixed(1)} %)</div>`;
   if (ANA.kleinbasel_1850 && ANA.kleinbasel_1850.Kleinbasel) h += `<div><b>${ANA.kleinbasel_1850.Kleinbasel.toLocaleString('de-CH')} von ${(ANA.kleinbasel_1850.Kleinbasel + ANA.kleinbasel_1850.Grossbasel).toLocaleString('de-CH')}</b>1850: Registereinträge in Kleinbasel (${(100 * ANA.kleinbasel_1850.Kleinbasel / (ANA.kleinbasel_1850.Kleinbasel + ANA.kleinbasel_1850.Grossbasel)).toFixed(1)} %)</div>`;
@@ -599,7 +616,7 @@ try { const t = localStorage.getItem('basel.tab'); if (!location.hash && !P.get(
 if (P.get('vol')) vol.value = P.get('vol');
 if (P.get('conf')) conf.value = P.get('conf');
 if (P.get('q')) q.value = P.get('q');
-FS.init({ cols: () => DATA[tab].cols, skip: ['telefon', 'other_volume', 'zeitreise', 'authority'], labels: LABELS, tx: FSTX, first: 'surname', onChange: () => { shown = PAGE; render(); fsUrl(); } });
+FS.init({ cols: () => (DATA[tab] || { cols: [] }).cols, skip: ['telefon', 'other_volume', 'zeitreise', 'authority'], labels: LABELS, tx: FSTX, first: 'surname', onChange: () => { shown = PAGE; render(); fsUrl(); } });
 ensure(vol.value).then(render);
 </script>
 """
