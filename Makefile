@@ -95,5 +95,6 @@ authorities:  ## Normdaten: Kandidaten (Behörden, Titel), Wikidata-Abgleich wie
 	$(PY) scripts/30_authority_candidates.py
 	$(PY) scripts/11_authorities.py fetch
 	$(PY) scripts/11_authorities.py link
+	$(PY) scripts/83_geprueft.py
 	$(PY) scripts/11_authorities.py metagrid
 	$(PY) scripts/31_metagrid_match.py

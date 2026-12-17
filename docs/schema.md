@@ -195,7 +195,8 @@ Eine Zeile je Adressbuch-Eintrag mit mindestens einem verträglichen Wikidata-Ka
 | `surname`, `forename`, `occupation`, `origin` | aus dem Eintrag (`surname` mit Allianzname, `occupation` bei Behörden = Ämter) |
 | `qid`, `label`, `birth`, `death`, `hls_id`, `gnd`, `wd_description`, `wd_occupations` | bester Wikidata-Kandidat |
 | `evidence`, `score`, `n_candidates` | Belege (Basel-Bezug, Basler Amt, Allianzname, Heimatort, Beruf), Punktzahl, Zahl verträglicher Kandidaten |
-| `tier` | `wahrscheinlich` (verlinkt) oder `möglich` |
+| `tier` | `wahrscheinlich` (verlinkt), `möglich` oder `verworfen` |
+| `hls_check` | Urteil am HLS-Artikel mit Grund (je Eintrag aus `34_hls_entries.csv`, sonst je Person aus `32_hls_check.csv`) |
 | `metagrid` | Metagrid-Konkordanz zur HLS-Nummer (JSON Anbieter → URL) |
 
 ## 30_authority_candidates.csv, 31_links_metagrid.csv, 32_hls_check.csv (Basel)
@@ -203,6 +204,17 @@ Eine Zeile je Adressbuch-Eintrag mit mindestens einem verträglichen Wikidata-Ka
 - `30_authority_candidates.csv`: Amtsträger der Behördenverzeichnisse 1850/1862 und Registereinträge mit Titel oder gehobenem Stand, je Person zusammengeführt (`cand_id`, Name, Ämter, Bände, Nennungen).
 - `31_links_metagrid.csv`: unabhängige Gegenprobe über die Metagrid-Namenssuche (`level` sicher/wahrscheinlich/mehrdeutig/unsicher/kein, Lebensdaten, HLS/GND/Wikidata).
 - `32_hls_check.csv`: Prüfung jedes HLS-Treffers am HLS-Artikel über den HLS-MCP (`verdict` bestätigt/plausibel/zweifelhaft/falsch, `note`).
+
+## 34_hls_entries.csv — Prüfung je Eintrag am HLS-Artikel (Basel, 1841–1914; `scripts/83_geprueft.py`)
+
+`32_hls_check.csv` urteilt je Person, diese Tabelle je Eintrag; sie geht vor. Eine Zeile je HLS-Person und Urteil.
+
+| Spalte | Inhalt |
+|---|---|
+| `hls_id`, `qid`, `gnd`, `name`, `birth`, `death` | Person (HLS-Nummer sechsstellig; QID und GND über Wikidata P902) |
+| `verdict` | `bestätigt` (Beruf, Amt, Ehefrau oder Elternhaus stimmen), `plausibel` (nichts widerspricht, ein eigener Beleg fehlt), `zweifelhaft`, `falsch` |
+| `entry_ids` | die Einträge, mit Leerschlag getrennt |
+| `note` | Grund. «Regel:» heisst: über eine Regel am Artikel gefunden (Ehefrau = Allianzname, dazu Vorname und Beruf), nicht einzeln gelesen |
 
 ## 33_eos_review.csv, 33_wikidata_dates.csv — Prüfung gegen EOS-Personen (Basel, von Hand, von `11_authorities.py link` angewandt)
 

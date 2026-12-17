@@ -81,7 +81,7 @@ LABELS = {"other_volume": "Andere Bände", "zeitreise": "Karte damals", "entry_i
           "geo_confidence": "Geo-Konf.", "lat": "Lat", "lon": "Lon", "pb_id": "ID", "year": "Jahr", "batch": "Batch",
           "match_level": "Treffer 1862", "n_refs": "Anz.", "match_refs": "Einträge 1862",
           "kind": "Art", "occupation": "Beruf/Amt", "tier": "Stufe", "label": "Person (Wikidata)", "birth": "geb.", "death": "gest.",
-          "evidence": "Belege", "n_candidates": "Kand.", "hls_check": "HLS-Prüfung (MCP)", "wd_url": "Wikidata", "hls_url": "HLS",
+          "evidence": "Belege", "n_candidates": "Kand.", "hls_check": "HLS-Prüfung", "wd_url": "Wikidata", "hls_url": "HLS",
           "gnd_url": "GND", "wd_description": "Beschreibung",
           "surname": "Name", "alliance_name": "Allianz", "maiden_name": "geb.", "forename": "Vorname",
           "civil_status": "Stand", "relation": "Bezug", "occupation_raw": "Beruf", "origin_raw": "Heimatort",
@@ -92,13 +92,6 @@ LABELS = {"other_volume": "Andere Bände", "zeitreise": "Karte damals", "entry_i
 
 REASONS = ["ATR-Lesefehler", "Parser: Feld falsch", "Parser: Eintrag falsch getrennt", "Abschnitt/Rubrik falsch",
            "Quelle: Druckfehler", "Dublette", "Anderes"]
-
-
-HLS_CHECK: dict[str, str] = {}
-if (CSV_DIR / "32_hls_check.csv").exists():
-    with (CSV_DIR / "32_hls_check.csv").open(encoding="utf-8") as fh:
-        for _r in csv.DictReader(fh):
-            HLS_CHECK[_r["hls_article"].zfill(6)] = _r["verdict"] + (": " + _r["note"] if _r.get("note") else "")
 
 
 def lv95(lat: float, lon: float) -> tuple[int, int]:
@@ -175,7 +168,6 @@ def load(files: list[str], cols: list[str], more: bool = True) -> list[list[str]
                     continue                                   # Telefon-Reiter: nur Namenstreffer
                 if f.startswith("10_authority"):
                     h = (r.get("hls_id") or "").zfill(6) if r.get("hls_id") else ""
-                    r["hls_check"] = HLS_CHECK.get(h, "")
                     r["wd_url"] = f"https://www.wikidata.org/wiki/{r['qid']}" if r.get("qid") else ""
                     r["hls_url"] = f"https://hls-dhs-dss.ch/de/articles/{h}/" if h else ""
                     r["gnd_url"] = f"https://d-nb.info/gnd/{r['gnd']}" if r.get("gnd") else ""
@@ -590,7 +582,7 @@ function renderAnalysen() {
   }
   if (ANA.authority && ANA.authority.persons) {
     const A = ANA.authority;
-    h += '<h2>Normdaten: Wikidata, HLS, GND, Metagrid</h2><p>Abgleich wie in Aarau (Kandidaten aus Wikidata mit Basel-Bezug oder HLS-Nummer, Name + Lebensdaten + Belege), für Basel verschärft: Allianzname als Beleg und Ausschluss, Amtsträger der Behördenverzeichnisse, Mindestalter 21/25, Namensvettern im Band. Jeder HLS-Treffer wurde am HLS-Artikel über den HLS-MCP geprüft; «falsch» wird verworfen. Siehe Reiter «Normdaten».</p><div class="kpi">';
+    h += '<h2>Normdaten: Wikidata, HLS, GND, Metagrid</h2><p>Abgleich wie in Aarau (Kandidaten aus Wikidata mit Basel-Bezug oder HLS-Nummer, Name + Lebensdaten + Belege), für Basel verschärft: Allianzname als Beleg und Ausschluss, Amtsträger der Behördenverzeichnisse, Mindestalter 21/25, Namensvettern im Band. Bände 1841–1914: Jeder Eintrag mit HLS-Nummer hat ein eigenes Urteil nach dem HLS-Artikel (Beruf, Jahre, Ehefrau = Allianzname, Elternhaus; teils per Regel, Urteile von Claude, nicht von Fachleuten); «falsch» wird verworfen. Siehe Reiter «Normdaten».</p><div class="kpi">';
     h += `<div><b>${A.persons.toLocaleString('de-CH')}</b>Personen «wahrscheinlich» verknüpft</div><div><b>${A.persons_hls.toLocaleString('de-CH')}</b>davon mit HLS-Artikel</div>`;
     for (const b of B) h += `<div><b>${(A.by_vol[b] || 0).toLocaleString('de-CH')}</b>Einträge ${b}</div>`;
     h += '</div><div class="charts">' + bars('Stufen aller Treffer', Object.entries(A.tiers)) + bars('HLS-Prüfung über den MCP (Einträge)', Object.entries(A.checked)) + '</div>';

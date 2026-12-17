@@ -47,7 +47,8 @@ CITY = {
     "note": f"Quellen: Adressbücher der Stadt Basel {K.span()} (Staatsarchiv Basel-Stadt, STA H 43, gemeinfrei). Gelesen "
             "mit gemini-3.8-flash (1841–1862), gemini-3.5-flash (1865–1874) und qwen3.8-27b (ab 1877), ungeprüft bis auf "
             "20 Einträge je Band; 1841–1862: Verortung über das Historische Grundbuch "
-            "Basel (HGB); Normdaten, Telefonbuch 1881 ff. und andere Bände automatisch verknüpft, ungeprüft.",
+            "Basel (HGB); Normdaten mit HLS-Nummer je Eintrag am HLS-Artikel geprüft; übrige Normdaten, Telefonbuch 1881 ff. und andere "
+            "Bände automatisch verknüpft, ungeprüft.",
     "page_note": "Seitenbilder im Digitalen Lesesaal des Staatsarchivs Basel-Stadt; der Link öffnet den Band, "
                  "«PDF-S.» ist die Seite darin.",
     "parts": {"einwohner": "Einwohner", "gebaeude": "Gebäude", "bewohner": "Bewohner nach Häusern", "berufe": "Berufe"},
@@ -98,11 +99,12 @@ def authority() -> dict[str, list]:
             if r["tier"] == "verworfen" or not r["qid"]:
                 continue
             life = "–".join(x for x in (r["birth"], r["death"]) if x)
-            note = " · ".join(x for x in (life, r["wd_description"], f"{r['tier']}, ungeprüft") if x)
+            chk = r.get("hls_check", "")
+            state = "am HLS-Artikel geprüft" if chk.startswith(("bestätigt", "plausibel")) else f"{r['tier']}, ungeprüft"
+            note = " · ".join(x for x in (life, r["wd_description"], state) if x)
             ls = [["wd", r["label"] or r["qid"], f"https://www.wikidata.org/wiki/{r['qid']}", note]]
             if r["hls_id"]:
                 h = r["hls_id"].zfill(6)
-                chk = K.HLS_CHECK.get(h, r.get("hls_check", ""))
                 ls.append(["hls", f"HLS {h}", f"https://hls-dhs-dss.ch/de/articles/{h}/",
                            "Historisches Lexikon der Schweiz" + (f" · Prüfung: {chk}" if chk else "")])
             if r["gnd"]:

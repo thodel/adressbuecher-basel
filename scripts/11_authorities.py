@@ -411,6 +411,7 @@ def metagrid() -> None:
     with OUT.open(encoding="utf-8") as fh:
         rows = list(csv.DictReader(fh))
     cache_p = EXT / "metagrid_cache.json"
+    EXT.mkdir(parents=True, exist_ok=True)
     cache = json.loads(cache_p.read_text(encoding="utf-8")) if cache_p.exists() else {}
     ids = sorted({r["hls_id"] for r in rows if r["tier"] == "wahrscheinlich" and r["hls_id"]})
     for h in ids:

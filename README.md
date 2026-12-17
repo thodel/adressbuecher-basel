@@ -19,6 +19,24 @@ Schwesterprojekt Aarau: Kontrollseite https://thodel.github.io/adressbuecher-aar
 Karte https://thodel.github.io/adressbuecher-aarau/karte.html ·
 Repo https://github.com/thodel/adressbuecher-aarau
 
+## Normdaten und Prüfung am HLS-Artikel
+
+`data/csv/10_authority_links.csv` verknüpft Einträge mit Wikidata, HLS, GND und Metagrid. `11_authorities.py` schlägt für 1841, 1850 und 1862 vor;
+seit 17.12.2026 hat jeder Eintrag mit HLS-Nummer ein eigenes Urteil nach dem HLS-Artikel, und die Bände 1865–1914 sind dazugekommen (`data/csv/34_hls_entries.csv`, `scripts/83_geprueft.py`).
+
+- **Ergebnis:** 6516 Einträge von 599 Personen belegt (6411 «bestätigt», 105 «plausibel»), davon 527 Personen in Bänden ab 1865. Alle belegten Einträge
+  tragen die Stufe «wahrscheinlich»; das Urteil mit Grund steht in `hls_check`. 1137 Einträge sind «verworfen»: Namensvettern, zum grossen Teil per Regel erkannt (der Artikel nennt Basel nicht, anderer Vorname, andere Ehefrau).
+- **Weg:** Kandidaten aus HLS-Personen und Wikidata nach Name, Lebensdaten und Allianzname; die Einträge aller Bände sind vorher nach Name, Beruf und Adresse
+  gruppiert. 287 Personen (3979 Einträge) hat eine Regel am Artikeltext zugeordnet (Ehefrau = Allianzname, dazu Vorname und Beruf; diese Artikel sind nicht einzeln gelesen), 341 sind am Artikel einzeln beurteilt, 89 mit abweichender
+  Schreibung des Allianznamens oder vielen Gruppen in einem Nachtrag.
+- **Urteil je Eintrag statt je Person:** `32_hls_check.csv` (1841–1862) sagte nur, dass jemand in Basel lebte. Dadurch trugen auch Namensvettern «bestätigt», etwa der
+  Tuchscherer Bachofen den Altertumsforscher. Über 100 solche Verknüpfungen sind jetzt «verworfen».
+- **Gegenprobe:** 40 zufällig gezogene Zuordnungen, alle 40 richtig. Die Stichprobe findet seltene Fehler aber nicht: Eine gezielte Suche nach Vater und Sohn mit gleichem Namen
+  (Sprung in Beruf, Adresse oder Allianzname) fand danach bei vier Personen Einträge des Vaters oder Sohns (Mangold, Paravicini, Clavel, Kurz); sie sind verworfen, ein fünfter Fall (Reber) ist nur noch «plausibel».
+- **Grenzen:** Die Urteile stammen von Claude, nicht von Fachleuten. Fehlen können Personen, deren HLS-Artikel keine Ehefrau nennt und deren Name häufig ist. Verknüpfungen
+  mit Wikidata ohne HLS-Nummer sind weiterhin ungeprüft und stehen nur in den Bänden 1841–1862. In Basel trägt ein Verheirateter fast immer den Allianznamen; ein Eintrag gleichen Namens ohne
+  Allianznamen an derselben Adresse ist meist ein lediger Sohn.
+
 ## Bände ab 1865
 
 Die Startseite zeigt seit 02.12.2026 alle übernommenen Bände. 1841, 1850 und 1862 haben dazu Häuser und Bewohner; ab 1865
