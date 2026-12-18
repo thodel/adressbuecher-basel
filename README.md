@@ -180,6 +180,8 @@ Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die 
   gefunden» ist kein Wegzug: 1850 nennt nur Haushaltsvorstände und keine Bänne, dazu kommen Tod, Heirat und
   verpasste Verknüpfungen (Vornamen oft nur als Initiale, Beruf gewechselt). Die Stichprobe der Umzüge ist am Text
   durchgesehen, nicht am Bild; Lesefehler in der Hausnummer («343 und 344» → «313-44») erscheinen als Umzug.
-- `web/baende.csv` (`scripts/81_baende.py`, eingecheckt): dieselbe Person in den anderen Bänden (Spalte «Andere Bände»).
+- `web/baende.csv` (`scripts/81_baende.py --baende 1841,1850,1862`, eingecheckt): dieselbe Person in den anderen Bänden (Spalte «Andere Bände»).
+  Seit 18.12.2026 prüft `scripts/baende_netz.py` jeden Verweis (wie in Zürich, braucht numpy): 3116 → 2452 Verweise; an HLS-geprüften
+  Personen 6 von 96 → 0 von 75 falsch.
 - Spalte «Karte damals»: historische Karte des Jahres bei swisstopo (Zeitreise; vor 1870 die Dufourkarte) am Haus nach
   `05_buildings_geo.csv` (HGB), sonst am Mittelpunkt der Strasse.
