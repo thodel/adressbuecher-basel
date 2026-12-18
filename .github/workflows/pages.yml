@@ -14,7 +14,7 @@ on:
       - "fonts/**"
       - "data/geo/**"
       - "web/telefon.csv"
-      - "web/baende.csv"
+      - "web/baende/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 

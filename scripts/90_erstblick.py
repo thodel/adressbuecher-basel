@@ -21,7 +21,9 @@ from __future__ import annotations
 import argparse
 import csv
 import gzip
+import io
 import json
+from collections import defaultdict
 from datetime import date
 from pathlib import Path
 import sys
@@ -102,23 +104,67 @@ def lv95(lat: float, lon: float) -> tuple[int, int]:
     return round(e), round(n)
 
 
-def load_links() -> tuple[dict, dict]:
-    """web/telefon.csv (80_telefon.py) und web/baende.csv (81_baende.py) → je entry_id ein Zellwert."""
-    phone, other = {}, {}
+def load_links() -> dict:
+    """web/telefon.csv (80_telefon.py) → je entry_id ein Zellwert. Die anderen Bände: other_rows() und write_other()."""
+    phone = {}
     if Path("web/telefon.csv").exists():
         for r in csv.DictReader(Path("web/telefon.csv").open(encoding="utf-8")):
             phone[r["entry_id"]] = "|".join(r[k].replace("|", "/") for k in ("how", "ptt_year", "ptt_name", "ptt_street", "ptt_phone", "entity_id", "image"))
-    if Path("web/baende.csv").exists():
-        by = {}
-        for r in csv.DictReader(Path("web/baende.csv").open(encoding="utf-8")):
-            by.setdefault(r["entry_id"], []).append(r)
-        for k, rs in by.items():
-            other[k] = ";;".join("|".join(x[f].replace("|", "/").replace(";;", ";") for f in ("other_volume", "tier", "other_id", "other_text", "evidence"))
-                                 for x in sorted(rs, key=lambda x: x["other_volume"]))
-    return phone, other
+    return phone
 
 
-PHONE, OTHER = load_links()
+PHONE = load_links()
+BAENDE_CSV, BAENDE_DIR = Path("web/baende.csv"), Path("web/baende")  # aus scripts/81_baende.py
+
+
+def pack_other() -> None:
+    """web/baende.csv (nicht im Repo) → web/baende/<Band>.csv.gz, je Band des Eintrags (entry_id beginnt mit dem Band).
+
+    Seit 18.12.2026 sind alle Bände verknüpft (17 Mio. Verweise); eine Datei wäre für GitHub zu gross. Gepackt wird nur,
+    wenn die .csv neuer ist als alle Teile; Teile ohne Zeilen werden gelöscht. mtime=0: gleiche Daten, gleiche Bytes.
+    Wie pack_other in adressbuecher-zuerich/scripts/90_seite.py."""
+    parts = sorted(BAENDE_DIR.glob("*.csv.gz"))
+    if not BAENDE_CSV.exists() or (parts and BAENDE_CSV.stat().st_mtime <= max(q.stat().st_mtime for q in parts)):
+        return
+    with BAENDE_CSV.open(encoding="utf-8", newline="") as fh:
+        rd = csv.reader(fh)
+        head = next(rd)
+        rows: dict[str, list[list[str]]] = defaultdict(list)
+        for r in rd:
+            rows[r[0][:4]].append(r)
+    BAENDE_DIR.mkdir(parents=True, exist_ok=True)
+    for q in parts:
+        if q.name.split(".")[0] not in rows:
+            q.unlink()
+    for vol, rs in rows.items():
+        with gzip.GzipFile(BAENDE_DIR / f"{vol}.csv.gz", "wb", mtime=0) as gz, \
+                io.TextIOWrapper(gz, encoding="utf-8", newline="") as dst:
+            w = csv.writer(dst)  # \r\n wie DictWriter in 81_baende.py
+            w.writerow(head)
+            w.writerows(rs)
+
+
+def other_rows(gz: Path):
+    """Eine Datei web/baende/<Band>.csv.gz → dict je Treffer."""
+    with gzip.open(gz, "rt", encoding="utf-8", newline="") as fh:
+        yield from csv.DictReader(fh)
+
+
+def write_other(ddir: Path) -> list[str]:
+    """Andere Bände → data/<Band>-andere.json.gz ({entry_id: «Band|Stufe|ID|Text|Belege» durch «;;»}), Band für Band, damit
+    nie alle Treffer zugleich im Speicher liegen; die Seite lädt die Datei mit dem Band. → die Bände mit Treffern."""
+    pack_other()
+    vols = []
+    for gz in sorted(BAENDE_DIR.glob("*.csv.gz")):
+        by: dict[str, list] = defaultdict(list)
+        for x in other_rows(gz):
+            by[x["entry_id"]].append(x)
+        cell = {k: ";;".join("|".join(x[f].replace("|", "/").replace(";;", ";") for f in ("other_volume", "tier", "other_id", "other_text", "evidence"))
+                             for x in sorted(rs, key=lambda x: x["other_volume"])) for k, rs in by.items()}
+        v = gz.name.split(".")[0]
+        (ddir / f"{v}-andere.json.gz").write_bytes(gzip.compress(json.dumps(cell, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))
+        vols.append(v)
+    return vols
 
 
 def load_geo() -> tuple[dict, dict]:
@@ -172,7 +218,7 @@ def load(files: list[str], cols: list[str], more: bool = True) -> list[list[str]
                     r["hls_url"] = f"https://hls-dhs-dss.ch/de/articles/{h}/" if h else ""
                     r["gnd_url"] = f"https://d-nb.info/gnd/{r['gnd']}" if r.get("gnd") else ""
                 if "zeitreise" in cols:
-                    r["other_volume"] = OTHER.get(r.get("entry_id", ""), "")
+                    r["other_volume"] = ""  # nachgeladen: data/<Band>-andere.json.gz (write_other)
                     r["zeitreise"] = zeitreise(r)
                 row = [r.get(c, "") for c in cols]
                 if cols[0] == "entry_id" and r.get("address_seq") and r["address_seq"] not in ("", "1"):
@@ -431,9 +477,21 @@ const $ = id => document.getElementById(id);
 const tabsEl = $('tabs'), q = $('q'), vol = $('vol'), conf = $('conf'), onlyflag = $('onlyflag');
 const thead = document.querySelector('#t thead'), tbody = document.querySelector('#t tbody'), more = $('more'), count = $('count');
 const vols = new Set(); for (const k in DATA) if (k !== 'telefon') for (const r of DATA[k].rows) vols.add(r[1]);
-const LATER = __LATER__, loaded = {};
+const LATER = __LATER__, loaded = {}, ANDERE_VOLS = new Set(__ANDERE__), ANDERE = {};
 for (const v in LATER) vols.add(v);
-async function ensure(v) {   // Band nachladen: hängt seine Zeilen an die Reiter
+async function andere(v) {   // «Andere Bände» des Bandes nachladen
+  if (!ANDERE_VOLS.has(v) || ANDERE[v]) return;
+  ANDERE[v] = {};
+  try {
+    const res = await fetch(`data/${v}-andere.json.gz`); if (!res.ok) throw new Error(res.status);
+    ANDERE[v] = await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).json();
+  } catch (e) { delete ANDERE[v]; toast(`Andere Bände zu ${v} konnten nicht geladen werden`); }
+}
+async function ensure(v) {   // Band und seine «Andere Bände» nachladen; ohne Band die der geladenen Bände
+  await ensureRows(v);
+  for (const w of (v ? [v] : [...vols].filter(x => !LATER[x] || loaded[x]))) await andere(w);
+}
+async function ensureRows(v) {   // Band nachladen: hängt seine Zeilen an die Reiter
   if (!LATER[v] || loaded[v]) return;
   loaded[v] = 1; count.textContent = `Band ${v} wird geladen …`;
   try {
@@ -459,6 +517,7 @@ function issueUrl(k, r) {
 }
 function cell(k, col, v, r) {
   if (col === 'other_volume') {
+    v = (ANDERE[r[1]] || {})[String(r[0]).split('#')[0]] || '';
     if (!v) return '<td></td>';
     return '<td>' + v.split(';;').map(x => { const [ov, tier, oid, otext, ev] = x.split('|');
       return `<a href="?tab=einwohner&vol=${esc(ov)}&q=${encodeURIComponent(oid.split('#')[0])}" title="${esc(otext + ' · ' + tier + ' · ' + ev)}" class="ov ${tier === 'sicher' ? 'hi' : ''}">${esc(ov)}</a>`; }).join(' ') + '</td>';
@@ -638,7 +697,8 @@ def main() -> None:
                 later.setdefault(v, []).append(key)
                 (ddir / f"{v}-{key}.json.gz").write_bytes(gzip.compress(
                     json.dumps(rows, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))
-    print(f"{len(later)} nachgeladene Bände, {sum(p.stat().st_size for p in ddir.glob('*.gz')) / 1e6:.0f} MB")
+    andere = write_other(ddir)
+    print(f"{len(later)} nachgeladene Bände, andere Bände für {len(andere)}, {sum(p.stat().st_size for p in ddir.glob('*.gz')) / 1e6:.0f} MB")
     reported = load_flags()
     html = (TEMPLATE.replace("__CITYBAR__", site_nav.city_bar('basel')).replace("__CITYNAV__", site_nav.city_nav(f'Basel {span()}', REPO_URL, "entries", map_label='Karte: Gebäude und Strassen'))
             .replace("__NAVCSS__", site_nav.CSS).replace("__FSPANEL__", site_nav.search_panel())
@@ -649,7 +709,7 @@ def main() -> None:
             .replace("__LABELS__", json.dumps(LABELS, ensure_ascii=False))
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
             .replace("__REPORTED__", json.dumps(reported, ensure_ascii=False))
-            .replace("__LATER__", json.dumps(later)).replace("__SPAN__", span())
+            .replace("__LATER__", json.dumps(later)).replace("__ANDERE__", json.dumps(andere)).replace("__SPAN__", span())
             .replace("__REPO__", REPO_URL)
             .replace("__DLS__", json.dumps(DLS))
             .replace("__DATE__", date.today().strftime("%d.%m.%Y")))

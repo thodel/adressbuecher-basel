@@ -2,7 +2,7 @@
 
     python scripts/89_suche.py --out _site
 
-Nimmt die Tabellen der Kontrollseite (scripts/90_erstblick.py: TABS und load(), mit «Andere Bände» aus web/baende.csv)
+Nimmt die Tabellen der Kontrollseite (scripts/90_erstblick.py: TABS und load(), «Andere Bände» aus web/baende/<Band>.csv.gz)
 ohne die Reiter Telefonbuch, Normdaten und Verortung; diese drei hängen hier am Eintrag:
 
 - Normdaten (10_authority_links.csv, ohne «verworfen») → Wikidata, HLS, GND, Metagrid je entry_id.
@@ -140,6 +140,21 @@ def phone() -> dict[str, list]:
     return out
 
 
+def load_related() -> dict[str, list]:
+    """web/baende/<Band>.csv.gz (81_baende.py) → entry_id → [(Band, Stufe, entry_id), …], nach Band.
+
+    Nur diese drei Spalten (17 Mio. Verweise seit 18.12.2026); den Text des anderen Eintrags zeigt dessen eigene Seite."""
+    K.pack_other()
+    out = defaultdict(list)
+    for gz in sorted(K.BAENDE_DIR.glob("*.csv.gz")):
+        for x in K.other_rows(gz):
+            out[sys.intern(x["entry_id"])].append((sys.intern(x["other_volume"]), sys.intern(x["tier"]),
+                                                   sys.intern(x["other_id"].split("#")[0])))
+    for v in out.values():
+        v.sort(key=lambda x: x[0])
+    return out
+
+
 def zuzuege() -> tuple[dict[str, list], dict[str, str]]:
     """60_zuzuege.csv → related in beide Richtungen und der Status je Eintrag."""
     rel, status = defaultdict(list), {}
@@ -165,6 +180,7 @@ def main() -> None:
     by_id, by_addr, by_old, street_pt = geo_tables()
     auth, tel = authority(), phone()
     zrel, zstat = zuzuege()
+    rel = load_related()
     labels = {**site_nav.LABELS["de"], **K.LABELS, **EXTRA_LABELS}
     recs = []
     for key, _label, files, _id, cols in K.TABS:
@@ -202,6 +218,7 @@ def main() -> None:
                 forename, occ = own.get("forename", ""), own.get("occupation_raw", "")
             links, related = site_search.std_links(r)
             links += tel.get(eid, []) + auth.get(eid, [])
+            related += rel.get(eid, [])  # auch die zweite Adresse («#2») eines Eintrags
             have = {x[2] for x in related}
             related += [x for x in zrel.get(eid, []) if x[2] not in have]
             if g:

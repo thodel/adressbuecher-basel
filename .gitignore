@@ -232,3 +232,5 @@ _site/
 data/csv/20_phonebook_basel.csv
 data/ext/metagrid_cache.json
 data/ext/wikidata/
+# gepackt im Repo: web/baende/<Band>.csv.gz (90_erstblick.py pack_other)
+web/baende.csv

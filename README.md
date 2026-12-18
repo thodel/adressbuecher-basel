@@ -55,8 +55,7 @@ gibt es nur das Einwohner- und Firmenverzeichnis und (1874, ab 1877) das Berufsr
 - **1900 liegt unter der Schwelle** (Ziehung 2: 31 von 40, 78 %) und ist auf Entscheid von Tobias vom 02.12.2026 trotzdem
   übernommen: Etwa jeder fünfte Eintrag hat einen Fehler in mindestens einem Feld.
 - **Bekannte Lücke:** Rund 3 % der Einträge (1908–1910 in der Stichprobe 6 von 119) tragen im Druck ein Telefonzeichen, das qwen gar nicht gelesen hat; `phone_flag` ist
-  also nicht vollständig (18 386 Zeichen sind aus den Nachbarbänden ergänzt, unten). Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt. «Andere
-  Bände» (`81_baende.py`) gibt es nur für 1841–1862.
+  also nicht vollständig (18 386 Zeichen sind aus den Nachbarbänden ergänzt, unten). Strassen der Bände ab 1865 sind nur auf der Karte, wenn ihre Schreibung 1841–1862 vorkommt.
 - **Grenze zum Berufsregister:** In 15 Bänden (1880, 1883, 1888, 1889, 1891–1893, 1897–1899, 1903–1907) zählten bis 03.12.2026 die
   ersten 1–8 Seiten des Berufsregisters (Advokaten, Aerzte, Agenturen …) zu den Einwohnern, rund 4500 Einträge ohne Rubrik. Berichtigt;
   die Titelseite ist in allen Bänden am Bild geprüft (`tests/test_antiqua.py`). Die `entry_id` dieser Einträge heisst jetzt `…-berufe-…`.
@@ -180,8 +179,12 @@ Zeile in dieser Tabelle. Die Kontrollseite bettet 1841–1862 ein und lädt die 
   gefunden» ist kein Wegzug: 1850 nennt nur Haushaltsvorstände und keine Bänne, dazu kommen Tod, Heirat und
   verpasste Verknüpfungen (Vornamen oft nur als Initiale, Beruf gewechselt). Die Stichprobe der Umzüge ist am Text
   durchgesehen, nicht am Bild; Lesefehler in der Hausnummer («343 und 344» → «313-44») erscheinen als Umzug.
-- `web/baende.csv` (`scripts/81_baende.py --baende 1841,1850,1862`, eingecheckt): dieselbe Person in den anderen Bänden (Spalte «Andere Bände»).
-  Seit 18.12.2026 prüft `scripts/baende_netz.py` jeden Verweis (wie in Zürich, braucht numpy): 3116 → 2452 Verweise; an HLS-geprüften
-  Personen 6 von 96 → 0 von 75 falsch.
+- `web/baende/<Band>.csv.gz` (`scripts/81_baende.py` schreibt `web/baende.csv`, nicht im Repo; `90_erstblick.py` packt sie je Band,
+  wenn die .csv neuer ist): dieselbe Person in den anderen Bänden (Spalte «Andere Bände», auf der Eintragsseite «In anderen Bänden»).
+  Seit 18.12.2026 alle 41 Bände 1841–1914 (vorher nur 1841–1862), geprüft mit `scripts/baende_netz.py` wie in Zürich (braucht numpy und
+  rund 7 GB Speicher; auf idhefix `--prozesse 24`, 3 Min.): 16,7 Mio. Verweise. Widersprechende Allianznamen 5,4 % → 2,7 %, 98,4 % der
+  richtigen bleiben (`81_baende.py --blind`); an HLS-geprüften Personen 545 von 88 404 falsch (0,6 %). Bekannt: Ehefrau oder Witwe unter
+  dem Namen des Mannes («A. M., Hebamme») hängt mit der Initiale als «möglich» am Mann. Die Kontrollseite lädt die Verweise mit dem Band
+  (`data/<Band>-andere.json.gz`).
 - Spalte «Karte damals»: historische Karte des Jahres bei swisstopo (Zeitreise; vor 1870 die Dufourkarte) am Haus nach
   `05_buildings_geo.csv` (HGB), sonst am Mittelpunkt der Strasse.
